@@ -1,0 +1,100 @@
+/* ===== VARIABLES - Editorial & Humanist ===== */
+:root {
+  /* ---------- BRAND ---------- */
+  --brand: #9f2b2b;
+  --brand-hover: #7f1d1d;
+  --brand-2: #2d3748;
+  --brand-soft: #fbf0f0;
+  --brand-rgb: 159, 43, 43;
+  --brand-2-rgb: 45, 55, 72;
+
+  /* ---------- NEUTRAL ---------- */
+  --bg: #f7f5f0;
+  --bg-rgb: 247, 245, 240;
+  --bg-soft: #edeae1;
+  --surface: #ffffff;
+  --text: #1c1917;
+  --text-soft: #57534e;
+  --text-article: #292524;
+  --line: #e2ddd3;
+
+  /* ---------- BASE ---------- */
+  --white: #ffffff;
+  --white-rgb: 255, 255, 255;
+
+  /* ---------- OVERLAYS ---------- */
+  --overlay-10: rgba(28, 25, 23, .04);
+  --overlay-15: rgba(28, 25, 23, .08);
+  --overlay-50: rgba(28, 25, 23, .40);
+  --overlay-80: rgba(247, 245, 240, .80);
+  --overlay-90: rgba(247, 245, 240, .90);
+  --overlay-92: rgba(247, 245, 240, .92);
+
+  /* ---------- HEADER ---------- */
+  --header-bg: rgba(247, 245, 240, .85);
+
+  /* ---------- DECOR BLOBS ---------- */
+  --blob-1: #e7dfd3;
+  --blob-2: #f3ece1;
+
+  /* ---------- STATUS ---------- */
+  --status-online: #2e7d32;
+  --status-online-rgb: 46, 125, 50;
+
+  /* ---------- CODE WINDOW ---------- */
+  --code-bg: #1c1917;
+  --code-bg-bar: #292524;
+  --code-border: #44403c;
+  --code-text: #e7e5e4;
+  --code-key: #fca5a5;
+  --code-str: #86efac;
+  --code-bool: #fde047;
+  --code-num: #fde047;
+  --code-com: #78716c;
+  --code-type: #93c5fd;
+  --code-fn: #f472b6;
+  --code-dot-red: #ef4444;
+  --code-dot-yellow: #eab308;
+  --code-dot-green: #22c55e;
+
+  /* ---------- SHADOWS (дуже м’які) ---------- */
+  --shadow-rgb: 28, 25, 23;
+  --shadow-brand-rgb: var(--brand-rgb);
+
+  --shadow-xs: 0 2px 4px rgba(var(--shadow-rgb), .03);
+  --shadow: 0 6px 16px rgba(var(--shadow-rgb), .04);
+  --shadow-lg: 0 16px 36px rgba(var(--shadow-rgb), .06);
+  --shadow-brand: 0 4px 12px rgba(var(--shadow-brand-rgb), .15);
+  --shadow-eyebrow: 0 0 0 2px var(--brand-soft);
+  --shadow-status: 0 0 0 3px rgba(var(--status-online-rgb), .15);
+
+  /* ---------- GRADIENTS ---------- */
+  --gradient-brand: linear-gradient(135deg, #9f2b2b, #7f1d1d);
+  --gradient-progress: linear-gradient(90deg, #9f2b2b, #b91c1c);
+  --gradient-cta: linear-gradient(135deg, #1c1917, #292524);
+  --gradient-hero-glow: linear-gradient(
+    135deg,
+    rgba(159, 43, 43, .08),
+    rgba(45, 55, 72, .05)
+  );
+
+  /* ---------- RADIUS (строгі, злегка заокруглені) ---------- */
+  --radius-sm: 4px;
+  --radius-md: 6px;
+  --radius-lg: 10px;
+  --radius-xl: 14px;
+  --radius-2xl: 16px;
+  --radius-pill: 999px;
+
+  /* ---------- BLUR & LAYOUT ---------- */
+  --blur-sm: 4px;
+  --blur-md: 6px;
+  --blur-lg: 10px;
+  --blur-xl: 14px;
+  --blur-blob: 40px;
+
+  --container: 1080px;
+  --header-h: 64px;
+  --ease: cubic-bezier(.25, 1, .5, 1);
+  --font: 'Newsreader', 'Georgia', serif;
+}

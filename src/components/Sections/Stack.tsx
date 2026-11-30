@@ -49,12 +49,6 @@ export default async function Stack({ locale, dict, data }: PropsSection<'stack'
 
 								<ul className="tag-list tag-list--lg">
 									{tagsBackend.map((tag, i) => {
-										// return (
-										// 	<li key={i} className="tag">
-										// 		{tag.title}
-										// 	</li>
-										// )
-
 										switch (tag.title) {
 											case 'Shopware':
 												return null

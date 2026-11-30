@@ -6,6 +6,8 @@ import Marquee from './Marquee'
 import Services from './Services'
 import Cases from './Cases'
 import Stack from './Stack'
+import About from './About'
+import Cta from './Cta'
 
 type Props = {
 	locale: Locale
@@ -27,6 +29,10 @@ export default async function DynamicSections({ locale, sections }: Props) {
 				return <Cases key={i} locale={locale} dict={dict} data={section} />
 			case 'stack':
 				return <Stack key={i} locale={locale} dict={dict} data={section} />
+			case 'about':
+				return <About key={i} locale={locale} dict={dict} data={section} />
+			case 'cta':
+				return <Cta key={i} locale={locale} dict={dict} data={section} />
 			case 'contacts':
 				return <Contacts key={i} locale={locale} dict={dict} data={section} />
 

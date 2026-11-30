@@ -1,0 +1,101 @@
+/* =====  VARIABLES ===== */
+:root {
+  /* ---------- BRAND ---------- */
+  --brand: #5457f0;
+  --brand-hover: #4447d8;
+  --brand-2: #a855f7;
+  --brand-soft: #eef0ff;
+  --brand-rgb: 84, 87, 240;
+  --brand-2-rgb: 168, 85, 247;
+
+  /* ---------- NEUTRAL ---------- */
+  --bg: #f7f8fc;
+  --bg-rgb: 247, 248, 252;
+  --bg-soft: #eef0f8;
+  --surface: #ffffff;
+  --text: #101223;
+  --text-soft: #5b5f75;
+  --text-article: #2a2d45;
+  --line: #e4e6f0;
+
+  /* ---------- BASE ---------- */
+  --white: #ffffff;
+  --white-rgb: 255, 255, 255;
+
+  /* ---------- OVERLAYS (alpha helpers) ---------- */
+  --overlay-10: rgba(var(--white-rgb), .10);
+  --overlay-15: rgba(var(--white-rgb), .15);
+  --overlay-50: rgba(var(--white-rgb), .50);
+  --overlay-80: rgba(var(--white-rgb), .80);
+  --overlay-90: rgba(var(--white-rgb), .90);
+  --overlay-92: rgba(var(--white-rgb), .92);
+
+  /* ---------- HEADER (translucent) ---------- */
+  --header-bg: rgba(var(--bg-rgb), .80);
+
+  /* ---------- DECOR BLOBS ---------- */
+  --blob-1: #c7c9ff;
+  --blob-2: #e9d5ff;
+
+  /* ---------- STATUS ---------- */
+  --status-online: #22c55e;
+  --status-online-rgb: 34, 197, 94;
+
+  /* ---------- CODE WINDOW ---------- */
+  --code-bg: #0f1226;
+  --code-bg-bar: #171a35;
+  --code-border: #23264a;
+  --code-text: #c9cdf5;
+  --code-key: #8b8eff;
+  --code-str: #7ee2a8;
+  --code-bool: #fbbf24;
+  --code-num: #fbbf24;
+  --code-com: #6b7095;
+  --code-type: #7dd3fc;
+  --code-fn: #f9a8d4;
+  --code-dot-red: #ff5f57;
+  --code-dot-yellow: #febc2e;
+  --code-dot-green: #28c840;
+
+  /* ---------- SHADOWS ---------- */
+  --shadow-rgb: 16, 18, 35;
+  --shadow-brand-rgb: var(--brand-rgb);
+
+  --shadow-xs: 0 8px 30px rgba(var(--shadow-rgb), .05);
+  --shadow: 0 10px 30px rgba(var(--shadow-rgb), .06);
+  --shadow-lg: 0 24px 60px rgba(var(--shadow-rgb), .10);
+  --shadow-brand: 0 10px 24px rgba(var(--shadow-brand-rgb), .25);
+  --shadow-eyebrow: 0 0 0 4px var(--brand-soft);
+  --shadow-status: 0 0 0 4px rgba(var(--status-online-rgb), .15);
+
+  /* ---------- GRADIENTS ---------- */
+  --gradient-brand: linear-gradient(135deg, var(--brand), var(--brand-2));
+  --gradient-progress: linear-gradient(90deg, var(--brand), var(--brand-2));
+  --gradient-cta: linear-gradient(135deg, var(--brand), var(--brand-2));
+  --gradient-hero-glow: linear-gradient(
+    135deg,
+    rgba(var(--brand-rgb), .25),
+    rgba(var(--brand-2-rgb), .20)
+  );
+
+  /* ---------- RADIUS ---------- */
+  --radius-sm: 12px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-2xl: 28px;
+  --radius-pill: 999px;
+
+  /* ---------- BLUR ---------- */
+  --blur-sm: 6px;
+  --blur-md: 8px;
+  --blur-lg: 14px;
+  --blur-xl: 20px;
+  --blur-blob: 80px;
+
+  /* ---------- LAYOUT ---------- */
+  --container: 1180px;
+  --header-h: 72px;
+  --ease: cubic-bezier(.22, 1, .36, 1);
+  --font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+}

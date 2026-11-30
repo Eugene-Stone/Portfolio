@@ -1,0 +1,100 @@
+/* ===== VARIABLES - Nordic Organic ===== */
+:root {
+  /* ---------- BRAND ---------- */
+  --brand: #2a5b46;
+  --brand-hover: #1e4233;
+  --brand-2: #7c9082;
+  --brand-soft: #eaf0ec;
+  --brand-rgb: 42, 91, 70;
+  --brand-2-rgb: 124, 144, 130;
+
+  /* ---------- NEUTRAL ---------- */
+  --bg: #f3f4f1;
+  --bg-rgb: 243, 244, 241;
+  --bg-soft: #e5e7e1;
+  --surface: #ffffff;
+  --text: #19201d;
+  --text-soft: #55605a;
+  --text-article: #27312c;
+  --line: #d8dcd5;
+
+  /* ---------- BASE ---------- */
+  --white: #ffffff;
+  --white-rgb: 255, 255, 255;
+
+  /* ---------- OVERLAYS ---------- */
+  --overlay-10: rgba(25, 32, 29, .03);
+  --overlay-15: rgba(25, 32, 29, .06);
+  --overlay-50: rgba(25, 32, 29, .40);
+  --overlay-80: rgba(243, 244, 241, .80);
+  --overlay-90: rgba(243, 244, 241, .90);
+  --overlay-92: rgba(243, 244, 241, .92);
+
+  /* ---------- HEADER ---------- */
+  --header-bg: rgba(243, 244, 241, .85);
+
+  /* ---------- DECOR BLOBS ---------- */
+  --blob-1: #d2dad4;
+  --blob-2: #e1e7e2;
+
+  /* ---------- STATUS ---------- */
+  --status-online: #3b7a57;
+  --status-online-rgb: 59, 122, 87;
+
+  /* ---------- CODE WINDOW ---------- */
+  --code-bg: #141a17;
+  --code-bg-bar: #1f2622;
+  --code-border: #2d3731;
+  --code-text: #e2e7e4;
+  --code-key: #8fb9a8;
+  --code-str: #a3c9a8;
+  --code-bool: #e6c594;
+  --code-num: #e6c594;
+  --code-com: #6c7a72;
+  --code-type: #9bb7d4;
+  --code-fn: #d6a2a8;
+  --code-dot-red: #d96b6b;
+  --code-dot-yellow: #e6c594;
+  --code-dot-green: #7ca982;
+
+  /* ---------- SHADOWS ---------- */
+  --shadow-rgb: 25, 32, 29;
+  --shadow-brand-rgb: var(--brand-rgb);
+
+  --shadow-xs: 0 2px 8px rgba(var(--shadow-rgb), .03);
+  --shadow: 0 8px 20px rgba(var(--shadow-rgb), .05);
+  --shadow-lg: 0 20px 40px rgba(var(--shadow-rgb), .08);
+  --shadow-brand: 0 6px 18px rgba(var(--shadow-brand-rgb), .18);
+  --shadow-eyebrow: 0 0 0 3px var(--brand-soft);
+  --shadow-status: 0 0 0 3px rgba(var(--status-online-rgb), .15);
+
+  /* ---------- GRADIENTS ---------- */
+  --gradient-brand: linear-gradient(135deg, #2a5b46, #3b7a57);
+  --gradient-progress: linear-gradient(90deg, #2a5b46, #7c9082);
+  --gradient-cta: linear-gradient(135deg, #2a5b46, #1e4233);
+  --gradient-hero-glow: linear-gradient(
+    135deg,
+    rgba(42, 91, 70, .10),
+    rgba(124, 144, 130, .08)
+  );
+
+  /* ---------- RADIUS ---------- */
+  --radius-sm: 10px;
+  --radius-md: 12px;
+  --radius-lg: 16px;
+  --radius-xl: 20px;
+  --radius-2xl: 24px;
+  --radius-pill: 999px;
+
+  /* ---------- BLUR & LAYOUT ---------- */
+  --blur-sm: 6px;
+  --blur-md: 10px;
+  --blur-lg: 16px;
+  --blur-xl: 24px;
+  --blur-blob: 70px;
+
+  --container: 1160px;
+  --header-h: 70px;
+  --ease: cubic-bezier(.25, .8, .25, 1);
+  --font: 'General Sans', system-ui, sans-serif;
+}

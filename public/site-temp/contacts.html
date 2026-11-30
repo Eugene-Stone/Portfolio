@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="uk">
+
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Євген — Frontend / Fullstack розробник</title>
+	<meta name="description"
+		content="Frontend та Fullstack розробник. Next.js 16, React 19, TypeScript, Strapi 5, PostgreSQL.">
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+	<link rel="stylesheet" href="css/base.css">
+	<link rel="stylesheet" href="css/components.css">
+	<link rel="stylesheet" href="css/pages.css">
+</head>
+
+<body>
+
+	<a class="skip-link" href="#main">Перейти до вмісту</a>
+
+	<header class="site-header" data-header>
+		<div class="scroll-progress" data-scroll-progress></div>
+		<div class="container header__inner">
+			<a class="logo" href="index.html">
+				<span class="logo__mark">ES</span>
+				<span class="logo__text">Eugene<em>Stone</em></span>
+			</a>
+
+			<nav class="nav" id="primary-nav" aria-label="Основна навігація" data-nav>
+				<ul class="nav__list">
+					<li><a class="nav__link is-active" href="index.html">Головна</a></li>
+					<li><a class="nav__link" href="portfolio.html">Проєкти</a></li>
+					<li><a class="nav__link" href="blog.html">Блог</a></li>
+					<li><a class="nav__link" href="contacts.html">Контакти</a></li>
+				</ul>
+				<div class="nav__footer">
+					<a class="nav__footer-link" href="https://t.me/LINK_TELEGRAM" target="_blank" rel="noopener">Telegram</a>
+					<a class="nav__footer-link" href="http://github.com/Eugene-Stone" target="_blank"
+						rel="noopener">GitHub</a>
+					<a class="nav__footer-link" href="https://www.linkedin.com/in/LINKEDIN_LINK/" target="_blank"
+						rel="noopener">LinkedIn</a>
+				</div>
+			</nav>
+
+			<div class="header__actions">
+				<a class="btn btn--primary btn--sm header__cta" href="contacts.html">Обговорити проєкт</a>
+				<button class="burger" type="button" aria-label="Відкрити меню" aria-expanded="false"
+					aria-controls="primary-nav" data-burger>
+					<span></span><span></span><span></span>
+				</button>
+			</div>
+		</div>
+	</header>
+
+	<main id="main">
+		<section class="page-hero">
+				<div class="container">
+						<h1 class="page-hero__title reveal">Контакти</h1>
+						<p class="page-hero__text reveal" style="--reveal-delay:80ms">
+								Розкажіть про проєкт — відповім протягом дня.
+						</p>
+				</div>
+		</section>
+
+		<section class="section" style="padding-top:0">
+				<div class="container">
+						<div class="contacts-grid">
+								<div>
+										<div class="contact-card reveal">
+												<h3>Зв'язатися напряму</h3>
+												<ul class="contact-list">
+														<li>Telegram: <a href="https://t.me/LINK_TELEGRAM" target="_blank" rel="noopener">@LINK_TELEGRAM</a></li>
+														<li>GitHub: <a href="http://github.com/Eugene-Stone" target="_blank" rel="noopener">Eugene-Stone</a></li>
+														<li>LinkedIn: <a href="https://www.linkedin.com/in/LINKEDIN_LINK/" target="_blank" rel="noopener">LINKEDIN_LINK</a></li>
+												</ul>
+										</div>
+
+										<div class="contact-card reveal" style="--reveal-delay:100ms">
+												<h3>Розташування</h3>
+												<p>Україна · Працюю віддалено</p>
+										</div>
+								</div>
+
+								<div class="contact-card reveal" style="--reveal-delay:160ms">
+										<h3>Залишити заявку</h3>
+										<form class="form" data-contact-form>
+												<div class="form__row">
+														<div>
+																<label for="name">Ім'я</label>
+																<input id="name" name="name" type="text" placeholder="Ваше ім'я" required>
+														</div>
+														<div>
+																<label for="email">Email</label>
+																<input id="email" name="email" type="email" placeholder="you@example.com" required>
+														</div>
+												</div>
+												<div>
+														<label for="message">Повідомлення</label>
+														<textarea id="message" name="message" placeholder="Опишіть задачу" required></textarea>
+												</div>
+												<button class="btn btn--primary btn--lg" type="submit">Надіслати</button>
+										</form>
+								</div>
+						</div>
+				</div>
+		</section>
+	</main>
+
+	<footer class="site-footer">
+		<div class="container">
+			<div class="footer__top">
+				<div class="footer__brand">
+					<a class="logo logo--footer" href="index.html">
+						<span class="logo__mark">ES</span>
+						<span class="logo__text">Eugene<em>Stone</em></span>
+					</a>
+					<p class="footer__desc">Frontend та Fullstack розробник.<br>Next.js, React, TypeScript, Strapi.</p>
+				</div>
+				<nav class="footer__nav" aria-label="Навігація в нижній частині">
+					<h3 class="footer__title">Розділи</h3>
+					<ul>
+						<li><a href="index.html">Головна</a></li>
+						<li><a href="portfolio.html">Проєкти</a></li>
+						<li><a href="blog.html">Блог</a></li>
+						<li><a href="contacts.html">Контакти</a></li>
+					</ul>
+				</nav>
+				<div class="footer__contacts">
+					<h3 class="footer__title">Контакти</h3>
+					<ul>
+						<li><a href="https://t.me/LINK_TELEGRAM" target="_blank" rel="noopener">t.me/LINK_TELEGRAM</a></li>
+						<li><a href="http://github.com/Eugene-Stone" target="_blank"
+								rel="noopener">github.com/Eugene-Stone</a></li>
+						<li><a href="https://www.linkedin.com/in/LINKEDIN_LINK/" target="_blank"
+								rel="noopener">linkedin.com/in/LINKEDIN_LINK</a></li>
+					</ul>
+				</div>
+			</div>
+			<div class="footer__bottom">
+				<p>© <span data-year>2025</span> Eugene Stone. Усі права захищено.</p>
+				<p>Україна · Працюю віддалено</p>
+			</div>
+		</div>
+	</footer>
+
+	<button class="to-top" type="button" aria-label="Догори" data-to-top>↑</button>
+	<script src="js/main.js" defer></script>
+</body>
+
+</html>
