@@ -1,176 +1,140 @@
-# Portfolio
+# Портфоліо
 
-A modern portfolio website built with **React**, **Next.js 16**, and **Payload CMS 3.0**. This template includes a fully dynamic content structure, dark/light mode toggle, contact form with email validation, SEO optimization, and multi-language support using i18n.
+Багатомовний сайт-портфоліо на Next.js і Payload CMS. Вміст сайту, проєкти, категорії та форми редагуються в адмін-панелі Payload, а фронтенд отримує опубліковані дані на сервері.
 
-## Features
-- 📱 Fully responsive design for all devices (mobile, tablet, desktop)
-- 🌓 Dark/light mode toggle with system preference detection
-- 🎨 Interactive portfolio sections with smooth animations and transitions
-- ✉️ Contact form with email validation and spam protection
-- 🔍 SEO optimization with structured data (JSON-LD) and Open Graph tags
-- 🌐 Built-in multi-language translation support via i18n
-- 📦 Dynamic content management with Payload CMS admin panel
-- 🎯 Next.js 16 App Router with server components
-- ♿ Accessibility-friendly (ARIA labels, semantic HTML)
+## Можливості
 
-## Technologies
-### Core
-- **React** (19.2.6) - UI library
-- **Next.js** (16.3.3) - Framework and routing
-- **Payload CMS** (3.91.0) - Headless CMS for content management
+- Публічні сторінки українською та англійською мовами (`/uk`, `/en`); мова за замовчуванням — українська.
+- Головна сторінка складається із секцій, налаштованих у Payload: Hero, About, Services, Cases, Stack, Marquee, CTA і Contacts.
+- Каталог проєктів із категоріями, сторінками окремих кейсів і rich text-вмістом.
+- Адмін-панель Payload для сторінок, проєктів, медіафайлів, форм і загальних налаштувань сайту.
+- Форми зворотного зв’язку з перевіркою обов’язкових полів, origin і частоти надсилання. Заявки зберігаються в CMS.
+- SEO-метадані, Open Graph, Twitter Cards, canonical і alternate-посилання для мовних версій.
+- Анімація появи елементів під час прокручування, адаптивні стилі й інтерфейсні компоненти на власному CSS.
 
-### Styling & UX
-- **Tailwind CSS** - Utility-first CSS framework
-- **TypeScript** - Type-safe development
+## Технології
 
-### Payload CMS Integrations
-- **@payloadcms/db-postgres** - PostgreSQL database adapter
-- **@payloadcms/next** - Next.js adapter
-- **@payloadcms/plugin-seo** - SEO plugin for meta tags and sitemaps
-- **@payloadcms/richtext-lexical** - Rich text editor (Lexical)
-- **@payloadcms/ui** - Admin UI components
-- **@focus-reactive/payload-plugin-translator** - Translation plugin
+- Next.js 16 App Router, React 19, TypeScript
+- Payload CMS 3 із PostgreSQL
+- Lexical rich text editor, Payload SEO і перекладач
+- CSS, Sharp, Vitest і Playwright
+- Docker Compose для локального запуску застосунку, PostgreSQL і Adminer
 
-### Additional Dependencies
-- **Tiptap** (v3.32.0) - Collaborative rich-text editor stack
-- **Sanitize HTML** - Content sanitization
-- **Sharp** - Image processing library
+## Вимоги
 
-### Dev & Testing
-- **Playwright** - End-to-end testing
-- **Vitest** - Unit testing framework
-- **ESLint + Next ESLint config** - Code linting
-- **Prettier** - Code formatting
+- Node.js `22.23.4` або сумісна версія, зазначена в `package.json`
+- pnpm 9 або новіша версія
+- PostgreSQL 17 для локальної розробки з CMS
 
-## Project Structure
+## Швидкий запуск
+
+1. Встановіть залежності:
+
+   ```bash
+   pnpm install
+   ```
+
+2. Створіть локальний файл `.env` на основі `.env.example` і вкажіть рядок підключення до PostgreSQL та секрет Payload. Приклад для PostgreSQL із `docker-compose.yml`:
+
+   ```env
+   DATABASE_URL=postgresql://root:root@localhost:5432/portfolio
+   PAYLOAD_SECRET=replace-with-a-long-random-secret
+   NEXT_PUBLIC_SITE_URL=http://localhost:3000
+   ```
+
+3. Запустіть PostgreSQL (наприклад, через Docker Compose, див. нижче), а потім застосунок:
+
+   ```bash
+   pnpm dev
+   ```
+
+4. Відкрийте [http://localhost:3000/uk](http://localhost:3000/uk). Адмін-панель доступна за адресою [http://localhost:3000/admin](http://localhost:3000/admin).
+
+Щоб увійти до адмін-панелі, створіть користувача доступним сценарієм реєстрації Payload або налаштуйте користувача відповідно до правил проєкту. Щоб наповнити сайт, додайте дані до `homePage`, `generalData`, колекцій `pages`, `cases`, `casesCategory`, `media` і `forms`.
+
+## Змінні середовища
+
+| Змінна | Призначення |
+| --- | --- |
+| `DATABASE_URL` | Рядок підключення до PostgreSQL; потрібен для роботи Payload і CMS. |
+| `PAYLOAD_SECRET` | Секрет Payload для сесій і захищених операцій; задайте довге випадкове значення. |
+| `NEXT_PUBLIC_SITE_URL` | Публічна URL-адреса сайту; використовується для генерації SEO-посилань. Типове значення — `http://localhost:3000`. |
+| `NEXT_PUBLIC_BACKEND_URL` | Базова URL-адреса backend, яку використовують серверні завантажувачі даних. Типово задано адресу мережі розробки; для локального запуску зазвичай вкажіть `http://localhost:3000`. |
+| `NEXT_PUBLIC_SITE_TITLE` | Назва сайту; типове значення — `Portfolio`. |
+| `OPENROUTER_API_KEY` | Необов’язковий ключ для перекладу через OpenRouter у Payload. |
+| `GEMINI_API_KEY` | Необов’язковий ключ для перекладу через Gemini у Payload. |
+
+Docker Compose читає окремий файл `.env.docker`, якого немає в репозиторії. Створіть його з налаштуваннями для контейнера застосунку. Hostname бази даних у Docker-мережі — `db`, порт — `5432`, база — `portfolio`, користувач і пароль із compose-файлу — `root`.
+
+## Запуск через Docker Compose
+
+Команда `docker:dev` запускає PostgreSQL і Adminer, а потім dev-контейнер застосунку:
+
+```bash
+pnpm docker:dev
 ```
+
+Adminer буде доступний за адресою [http://localhost:8080](http://localhost:8080). Для підключення виберіть сервер `db` з контейнера Adminer або `localhost` з хоста, порт `5432`, базу `portfolio`, користувача й пароль `root`.
+
+Зупинити контейнери та переглянути журнали застосунку можна командами:
+
+```bash
+pnpm docker:down
+pnpm docker:logs
+```
+
+## Команди
+
+| Команда | Призначення |
+| --- | --- |
+| `pnpm dev` | Запустити Next.js у режимі розробки. |
+| `pnpm devsafe` | Видалити `.next` і повторно запустити dev-сервер. |
+| `pnpm build` | Зібрати production-версію. |
+| `pnpm start` | Запустити production-сервер після збирання. |
+| `pnpm lint` | Запустити ESLint. |
+| `pnpm test:int` | Запустити інтеграційні тести Vitest. |
+| `pnpm test:e2e` | Запустити end-to-end тести Playwright. |
+| `pnpm test` | Послідовно запустити інтеграційні та end-to-end тести. |
+| `pnpm generate:types` | Оновити типи Payload у `src/payload-types.ts`. |
+| `pnpm generate:importmap` | Оновити import map компонентів адмін-панелі Payload. |
+| `pnpm payload` | Викликати CLI Payload. |
+| `pnpm docker:dev` | Запустити середовище розробки через Docker Compose. |
+| `pnpm docker:down` | Зупинити Docker Compose. |
+| `pnpm docker:logs` | Переглядати журнали контейнера застосунку. |
+
+## Маршрути й API
+
+- `/{locale}` — головна сторінка, наприклад `/uk` або `/en`.
+- `/{locale}/cases` — каталог проєктів.
+- `/{locale}/cases/{slug}` — сторінка проєкту.
+- `/{locale}/{slug}` — сторінка з CMS.
+- `/admin` — інтерфейс Payload CMS.
+- `/api/*` — REST API Payload; також налаштовано GraphQL і OpenAPI/Swagger через плагіни Payload.
+- `POST /form-requests` — надсилання заявки з форми, налаштованої в CMS.
+
+Локалі й словники розташовані в `src/i18n/`. Схеми колекцій, блоків і глобальних налаштувань Payload описані в `src/app_payload/`, а конфігурація CMS — у `src/payload.config.ts`.
+
+## Перевірки
+
+Для інтеграційних та e2e-тестів потрібні відповідні налаштування середовища; тести адмін-панелі використовують тестового користувача. Запускайте потрібний набір окремо під час налагодження:
+
+```bash
+pnpm test:int
+pnpm test:e2e
+```
+
+## Основна структура
+
+```text
 src/
-├── app/(frontend)/          # Frontend routes with locale support
-│   ├── (home)/              # Main home page with dynamic sections
-│   └── [locale]/            # Internationalized routing
-├── app_payload/             # Payload CMS admin interface
-├── components/
-│   ├── Sections/            # Dynamic content sections
-│   │   ├── Hero/           # Hero section
-│   │   ├── About/          # About me section
-│   │   ├── Services/       # Services offering
-│   │   ├── Cases/          # Portfolio cases
-│   │   ├── Stack/          # Tech stack display
-│   │   ├── Marquee/        # Moving text animation
-│   │   ├── Cta/            # Call-to-action section
-│   │   └── Contacts/       # Contact form and info
-│   └── _layout/             # Layout components (Header, Footer)
-├── i18n/                    # Internationalization config
-└── types/                   # TypeScript type definitions
+├── app/
+│   ├── (frontend)/[locale]/   # Публічні локалізовані сторінки
+│   ├── (payload)/             # Адмін-панель і API Payload
+│   └── form-requests/          # Endpoint для заявок із сайту
+├── app_payload/                # Колекції, globals, блоки й поля CMS
+├── components/                 # Секції сторінок та UI-компоненти
+├── i18n/                       # Локалі й словники uk/en
+├── styles/                     # Базові стилі та стилі сторінок
+├── api/api-server.ts           # Серверне читання даних Payload і SEO
+└── payload.config.ts           # Конфігурація Payload CMS
 ```
-
-## Sections Available
-The portfolio supports multiple dynamic sections:
-1. **Hero** - Main introduction with personal branding
-2. **About** - Personal bio and background
-3. **Services** - List of professional services offered
-4. **Cases** - Portfolio projects showcase
-5. **Stack** - Technologies and tools expertise
-6. **Marquee** - Animated scrolling text
-7. **Cta** - Call-to-action banner
-8. **Contacts** - Contact information and form
-
-## Getting Started
-
-### Prerequisites
-- Node.js 22.x or higher
-- pnpm package manager (v9, v10, or v11 recommended)
-- PostgreSQL database (for production use)
-
-### Local Development
-```bash
-# Clone the repository
-git clone <repository-url>
-cd Portfolio
-
-# Install dependencies
-pnpm install
-
-# Start development server
-pnpm run dev
-```
-
-### Docker Development
-If you have Docker Compose set up:
-```bash
-# Start Docker containers
-pnpm run docker:dev
-
-# Stop Docker containers
-pnpm run docker:down
-
-# View Docker logs
-pnpm run docker:logs
-```
-
-## Available Scripts
-
-| Command | Description |
-|---------|-------------|
-| `pnpm run dev` | Start development server on `localhost:3000` |
-| `pnpm run build` | Build production version with Next.js |
-| `pnpm run start` | Start production server |
-| `pnpm run test` | Run all tests (unit + e2e) |
-| `pnpm run lint` | Run ESLint linter |
-| `pnpm run generate:importmap` | Generate Payload import map |
-| `pnpm run generate:types` | Generate TypeScript types from Payload schema |
-| `docker:install` | Install dependencies in Docker container |
-
-## Environment Variables
-Configure these before running:
-
-```env
-# Required for Next.js
-NEXT_PUBLIC_BASE_PATH=/
-NEXT_PUBLIC_SITE_URL=https://yourdomain.com
-
-# PostgreSQL (optional - uses SQLite if not set)
-DATABASE_HOST=localhost
-DATABASE_PORT=5432
-DATABASE_NAME=payload
-DATABASE_USER=payload
-DATABASE_PASSWORD=password
-
-# Payload configuration
-PAYLOAD_GRAPHQL_ENDPOINT=http://localhost:3000/graphql
-```
-
-## Configuration
-
-### Payload CMS Setup
-1. Run `pnpm run generate:importmap` to create the import map
-2. Set up your database connection in `.env`
-3. Generate types: `pnpm run generate:types`
-
-### Translation Setup
-The project uses i18n with locale-based routing. Configure supported languages in:
-- `src/i18n/config.ts` - Language configuration
-- Payload plugins handle translation fields automatically
-
-## Contributing
-Contributions are welcome! Here's how you can help:
-
-1. **Fork the repository** and clone it locally
-2. **Create a feature branch**: `git checkout -b feature/amazing-feature`
-3. **Make your changes** following the existing code style
-4. **Run tests** to ensure nothing is broken: `pnpm run test`
-5. **Submit a pull request**
-
-### Code Style Guidelines
-- Use TypeScript for type safety
-- Follow existing component structure patterns
-- Keep components small and focused
-- Add comments for complex logic
-- Run `pnpm run lint` before committing
-
-## License
-MIT License - feel free to use this template for your own projects!
-
----
-
-**Need help?** Check the [Payload CMS docs](https://payloadcms.com/docs) or open an issue in the repository.

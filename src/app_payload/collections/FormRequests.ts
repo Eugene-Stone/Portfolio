@@ -12,6 +12,14 @@ export const FormRequests: CollectionConfig = {
 	},
 	fields: [
 		{
+			name: 'isNew',
+			type: 'checkbox',
+			defaultValue: true,
+			// admin: {
+			// 	hidden: true,
+			// },
+		},
+		{
 			name: 'formTitle',
 			type: 'text',
 			// localized: true,

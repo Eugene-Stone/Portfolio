@@ -52,13 +52,13 @@ export const Forms: CollectionConfig = {
 			name: 'successMessage',
 			type: 'text',
 			localized: true,
-			required: true,
+			// required: true,
 		},
 		{
 			name: 'errorMessage',
 			type: 'text',
 			localized: true,
-			required: true,
+			// required: true,
 		},
 		{
 			name: 'fields',

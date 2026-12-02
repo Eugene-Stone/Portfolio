@@ -380,3 +380,51 @@ p {
 		gap: 20px;
 	}
 }
+
+
+
+
+
+/* ===== form pending ===== */
+form {
+	position: relative;
+}
+
+form.is-pending {
+	position: relative;
+	pointer-events: none;
+}
+
+form.is-pending::before {
+	content: '';
+	position: absolute;
+	inset: -10px;
+	backdrop-filter: blur(3px);
+	z-index: 10;
+}
+
+form.is-pending::after {
+	content: '';
+	position: absolute;
+	top: 50%;
+	left: 50%;
+	width: 44px;
+	height: 44px;
+	margin-top: -22px;
+	margin-left: -22px;
+	border: 6px solid #000000;
+	border-top-color: var(--brand);
+	border-radius: 50%;
+	z-index: 11;
+	animation: spinner 1s linear infinite;
+}
+
+@keyframes spinner {
+	0% {
+		transform: rotate(0deg);
+	}
+
+	100% {
+		transform: rotate(360deg);
+	}
+}

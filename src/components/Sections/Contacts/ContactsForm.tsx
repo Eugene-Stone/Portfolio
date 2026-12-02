@@ -15,8 +15,8 @@ type FormValue = string | string[] | boolean
 type FormValues = Record<string, FormValue>
 
 type SubmitStatus = {
-	type: 'success' | 'error'
-	message: string
+	type: 'success' | 'loading' | 'error'
+	message?: string
 } | null
 
 type ErrorResponse = {
@@ -60,7 +60,8 @@ export default function ContactsForm({ form, locale, dict }: Props) {
 	const [status, setStatus] = useState<SubmitStatus>(null)
 
 	const onSubmit: SubmitHandler<FormValues> = async (values) => {
-		setStatus(null)
+		// setStatus(null)
+		setStatus({ type: 'loading' })
 
 		if (!submitUrl) {
 			setStatus({ type: 'error', message: errorMessage || messages.submitError })
@@ -111,12 +112,13 @@ export default function ContactsForm({ form, locale, dict }: Props) {
 	}
 
 	return (
-		<div
-			className="contact-card reveal"
-			style={{ '--revealDelay': '160ms' } as CSSProperties}
-		>
+		<div className="contact-card reveal" style={{ '--revealDelay': '160ms' } as CSSProperties}>
 			<h3>{title}</h3>
-			<form className="form" onSubmit={handleSubmit(onSubmit)} noValidate>
+			<form
+				className={`form ${status?.type === 'loading' ? 'is-pending' : ''}`}
+				onSubmit={handleSubmit(onSubmit)}
+				noValidate
+			>
 				{fields.map((field, index) => {
 					switch (field.blockType) {
 						case 'formInput':

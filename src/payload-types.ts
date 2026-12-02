@@ -524,8 +524,8 @@ export interface Form {
   generateSlug?: boolean | null;
   slug: string;
   submitUrl: string;
-  successMessage: string;
-  errorMessage: string;
+  successMessage?: string | null;
+  errorMessage?: string | null;
   fields?:
     | (
         | {
@@ -603,6 +603,7 @@ export interface Form {
  */
 export interface FormRequest {
   id: number;
+  isNew?: boolean | null;
   formTitle: string;
   formData?: string | null;
   formDataJSON?:
@@ -1160,6 +1161,7 @@ export interface FormsSelect<T extends boolean = true> {
  * via the `definition` "form-requests_select".
  */
 export interface FormRequestsSelect<T extends boolean = true> {
+  isNew?: T;
   formTitle?: T;
   formData?: T;
   formDataJSON?: T;
