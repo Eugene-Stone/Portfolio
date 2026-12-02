@@ -14,9 +14,9 @@ export default async function Contacts({ locale, dict, data }: PropsSection<'con
 		<section className="contacts" style={{ paddingTop: 0 }} id={id_anchor || undefined}>
 			<div className="container">
 				<div className="page-hero">
-					<h1 className="page-hero__title reveal is-visible">{title}</h1>
+					<h1 className="page-hero__title reveal">{title}</h1>
 					<p
-						className="page-hero__text reveal is-visible"
+						className="page-hero__text reveal"
 						style={{ '--revealDelay': '80ms' } as React.CSSProperties}
 					>
 						{description}
@@ -26,7 +26,7 @@ export default async function Contacts({ locale, dict, data }: PropsSection<'con
 				<div className="contacts-grid">
 					<div>
 						{contactsList && (
-							<div className="contact-card reveal is-visible">
+							<div className="contact-card reveal">
 								<h3>{dict.contacts.direct}</h3>
 								<ul className="contact-list">
 									{contactsList.map((item, i) => {
@@ -47,7 +47,7 @@ export default async function Contacts({ locale, dict, data }: PropsSection<'con
 						)}
 
 						<div
-							className="contact-card reveal is-visible"
+							className="contact-card reveal"
 							style={{ '--revealDelay': '100ms' } as React.CSSProperties}
 						>
 							<h3>{dict.contacts.location}</h3>

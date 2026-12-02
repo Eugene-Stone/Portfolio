@@ -11,7 +11,7 @@ export default async function Cta({ locale, dict, data }: PropsSection<'cta'>) {
 	return (
 		<section className="section" id={id_anchor || undefined}>
 			<div className="container">
-				<div className="cta reveal is-visible">
+				<div className="cta reveal">
 					<div className="cta__glow" aria-hidden="true" />
 					<h2 className="cta__title">{title}</h2>
 					<p className="cta__text">{description}</p>

@@ -6,6 +6,7 @@ import NextTopLoader from 'nextjs-toploader'
 
 import Header from '@/components/_layout/Header/Header'
 import Footer from '@/components/_layout/Footer/Footer'
+import RevealObserver from '@/components/_layout/RevealObserver'
 
 import { MetaProps } from '@/TYPES'
 import { Locale, getDictionary } from '@/i18n/config'
@@ -43,6 +44,7 @@ export default async function RootLayout({ children, params }: RootProps) {
 	return (
 		<html lang={locale}>
 			<body>
+				<RevealObserver />
 				<NextTopLoader
 					color="#2563eb"
 					initialPosition={0.08}

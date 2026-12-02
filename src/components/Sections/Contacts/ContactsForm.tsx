@@ -112,7 +112,7 @@ export default function ContactsForm({ form, locale, dict }: Props) {
 
 	return (
 		<div
-			className="contact-card reveal is-visible"
+			className="contact-card reveal"
 			style={{ '--revealDelay': '160ms' } as CSSProperties}
 		>
 			<h3>{title}</h3>

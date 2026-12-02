@@ -11,15 +11,15 @@ export default async function Services({ locale, dict, data }: PropsSection<'ser
 		<section className="section" id={id_anchor || undefined}>
 			<div className="container">
 				<div className="section-head section-head--center">
-					<p className="eyebrow reveal is-visible">{subTitle}</p>
+					<p className="eyebrow reveal">{subTitle}</p>
 					<h2
-						className="section-title reveal is-visible"
+						className="section-title reveal"
 						style={{ '--reveal-delay': '60ms' } as CSSProperties}
 					>
 						{title}
 					</h2>
 					<p
-						className="section-sub reveal is-visible"
+						className="section-sub reveal"
 						style={{ '--reveal-delay': '120ms' } as CSSProperties}
 					>
 						{description}
@@ -30,7 +30,7 @@ export default async function Services({ locale, dict, data }: PropsSection<'ser
 					<div className="grid grid--4 grid--gap">
 						{servicesCards.map((card, i) => {
 							return (
-								<article key={i} className="service-card reveal is-visible">
+								<article key={i} className="service-card reveal">
 									{card.image && (
 										<span className="service-card__icon">
 											<Image

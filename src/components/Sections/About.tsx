@@ -12,7 +12,7 @@ export default async function About({ locale, dict, data }: PropsSection<'about'
 		<section className="section" id={id_anchor || undefined}>
 			<div className="container">
 				<div className="about">
-					<div className="about__media reveal is-visible">
+					<div className="about__media reveal">
 						{image && (
 							<Image src={imageObj(image).url} alt={imageObj(image).alt} width={640} height={640} />
 						)}
@@ -25,19 +25,19 @@ export default async function About({ locale, dict, data }: PropsSection<'about'
 						)}
 					</div>
 					<div className="about__content">
-						<p className="eyebrow reveal is-visible">{subTitle}</p>
+						<p className="eyebrow reveal">{subTitle}</p>
 						<h2
-							className="section-title reveal is-visible"
+							className="section-title reveal"
 							style={{ '--reveal-delay': '60ms' } as CSSProperties}
 						>
 							{title}
 						</h2>
-						<p className="reveal is-visible" style={{ '--reveal-delay': '120ms' } as CSSProperties}>
+						<p className="reveal" style={{ '--reveal-delay': '120ms' } as CSSProperties}>
 							{description}
 						</p>
 						{paragraph && (
 							<p
-								className="reveal is-visible"
+								className="reveal"
 								style={{ '--reveal-delay': '160ms' } as CSSProperties}
 							>
 								{paragraph}
@@ -46,7 +46,7 @@ export default async function About({ locale, dict, data }: PropsSection<'about'
 
 						{list && list.length > 0 && (
 							<ul
-								className="check-list reveal is-visible"
+								className="check-list reveal"
 								style={{ '--reveal-delay': '200ms' } as CSSProperties}
 							>
 								{list.map((item, i) => {
@@ -56,7 +56,7 @@ export default async function About({ locale, dict, data }: PropsSection<'about'
 						)}
 						{buttons && (
 							<div
-								className="hero__actions reveal is-visible"
+								className="hero__actions reveal"
 								style={{ '--reveal-delay': '240ms' } as CSSProperties}
 							>
 								{buttons?.map((button, i) => {

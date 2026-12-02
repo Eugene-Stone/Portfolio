@@ -30,7 +30,7 @@ export default function CasesFilter({ categories, allLabel, children }: Props) {
 	return (
 		<>
 			<div
-				className="filter reveal is-visible"
+				className="filter reveal"
 				style={{ '--reveal-delay': '140ms' } as CSSProperties}
 			>
 				<button

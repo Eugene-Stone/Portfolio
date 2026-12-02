@@ -17,16 +17,16 @@ export default async function Cases({ locale, dict, data }: PropsSection<'cases'
 			<div className="container">
 				<div className="section-head section-head--split">
 					<div>
-						<p className="eyebrow reveal is-visible">{subTitle}</p>
+						<p className="eyebrow reveal">{subTitle}</p>
 						<h2
-							className="section-title reveal is-visible"
+							className="section-title reveal"
 							style={{ '--reveal-delay': '60ms' } as CSSProperties}
 						>
 							{title}
 						</h2>
 					</div>
 					<a
-						className="btn btn--ghost reveal is-visible"
+						className="btn btn--ghost reveal"
 						style={{ '--reveal-delay': '120ms' } as CSSProperties}
 						href={`/${locale}/cases`}
 					>
@@ -41,7 +41,7 @@ export default async function Cases({ locale, dict, data }: PropsSection<'cases'
 							const tags = getRelationItems(caseItem.tags)
 
 							return (
-								<article key={i} className="project-card reveal is-visible">
+								<article key={i} className="project-card reveal">
 									<a className="project-card__media" href={`/${locale}/cases/${caseItem.slug}`}>
 										<Image
 											src={imageObj(caseItem.image).url}

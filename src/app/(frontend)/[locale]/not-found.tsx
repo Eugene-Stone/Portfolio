@@ -42,7 +42,7 @@ export default async function NotFound() {
 		<main id="main" data-page-is={'not-found'}>
 			<div className="page-hero sect-404">
 				<div className="container">
-					<h1 className="page-hero__title reveal is-visible">{dict.notFound.title}</h1>
+					<h1 className="page-hero__title reveal">{dict.notFound.title}</h1>
 					<br />
 					<div className="btn-more-wrap center">
 						<Link href={`/${locale}`} className="btn btn--primary btn--lg">

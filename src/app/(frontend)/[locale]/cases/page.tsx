@@ -62,9 +62,9 @@ export default async function Page({ params }: PageProps) {
 			<main id="main">
 				<section className="page-hero">
 					<div className="container">
-						<h1 className="page-hero__title reveal is-visible">{heroTitle}</h1>
+						<h1 className="page-hero__title reveal">{heroTitle}</h1>
 						<p
-							className="page-hero__text reveal is-visible"
+							className="page-hero__text reveal"
 							style={{ '--reveal-delay': '80ms' } as CSSProperties}
 						>
 							{heroText}
@@ -81,7 +81,7 @@ export default async function Page({ params }: PageProps) {
 								return (
 									<article
 										key={caseItem.id}
-										className="portfolio-item project-card reveal is-visible"
+										className="portfolio-item project-card reveal"
 										data-category={category?.slug || undefined}
 										style={
 											caseIndex > 0

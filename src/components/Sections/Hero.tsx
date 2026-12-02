@@ -16,17 +16,17 @@ export default async function Hero({ locale, dict, data }: PropsSection<'hero'>)
 			</div>
 			<div className="container hero__inner">
 				<div className="hero__content">
-					<p className="eyebrow reveal is-visible">
+					<p className="eyebrow reveal">
 						<span className="eyebrow__dot" /> {subTitle}
 					</p>
 					<h1
-						className="hero__title reveal is-visible"
+						className="hero__title reveal"
 						style={{ '--reveal-delay': '80ms' } as CSSProperties}
 					>
 						{formatHighlightedText(title)}
 					</h1>
 					<p
-						className="hero__lead reveal is-visible"
+						className="hero__lead reveal"
 						style={{ '--reveal-delay': '160ms' } as CSSProperties}
 					>
 						{description}
@@ -34,7 +34,7 @@ export default async function Hero({ locale, dict, data }: PropsSection<'hero'>)
 
 					{buttons && (
 						<div
-							className="hero__actions reveal is-visible"
+							className="hero__actions reveal"
 							style={{ '--reveal-delay': '240ms' } as CSSProperties}
 						>
 							{buttons?.map((button, i) => {
@@ -61,7 +61,7 @@ export default async function Hero({ locale, dict, data }: PropsSection<'hero'>)
 
 					{stats && (
 						<ul
-							className="hero__stats reveal is-visible"
+							className="hero__stats reveal"
 							style={{ '--reveal-delay': '320ms' } as CSSProperties}
 						>
 							{stats?.map((stat, i) => {
@@ -78,7 +78,7 @@ export default async function Hero({ locale, dict, data }: PropsSection<'hero'>)
 					)}
 				</div>
 				<div
-					className="hero__visual reveal is-visible"
+					className="hero__visual reveal"
 					style={{ '--reveal-delay': '200ms' } as CSSProperties}
 				>
 					<div className="profile-card">

@@ -33,16 +33,16 @@ export default async function Stack({ locale, dict, data }: PropsSection<'stack'
 		<section className="section" id={id_anchor || undefined}>
 			<div className="container">
 				<div className="section-head section-head--center">
-					<p className="eyebrow reveal is-visible">{subTitle}</p>
+					<p className="eyebrow reveal">{subTitle}</p>
 					<h2
-						className="section-title reveal is-visible"
+						className="section-title reveal"
 						style={{ '--reveal-delay': '60ms' } as CSSProperties}
 					>
 						{title}
 					</h2>
 				</div>
 				<div className="stack grid grid--2 grid--gap">
-					<div className="reveal is-visible">
+					<div className="reveal">
 						{tagsBackend && (
 							<>
 								<h3 className="stack__title">{dict.stack.backend}</h3>
@@ -88,7 +88,7 @@ export default async function Stack({ locale, dict, data }: PropsSection<'stack'
 						)}
 					</div>
 					<div
-						className="code-window reveal is-visible"
+						className="code-window reveal"
 						style={{ '--reveal-delay': '140ms' } as CSSProperties}
 					>
 						<div className="code-window__bar">

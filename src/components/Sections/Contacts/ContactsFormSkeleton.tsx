@@ -7,7 +7,7 @@ type Props = {
 export default function ContactsFormSkeleton({ dict }: Props) {
 	return (
 		<div
-			className="contact-card reveal is-visible skeleton"
+			className="contact-card reveal skeleton"
 			style={{ '--revealDelay': '160ms' } as React.CSSProperties}
 		>
 			<h3>{dict.skeleton.title}</h3>

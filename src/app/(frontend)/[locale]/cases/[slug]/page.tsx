@@ -57,9 +57,9 @@ export default async function Case({ params }: PageProps) {
 			<main id="main">
 				<section className="project-hero">
 					<div className="container">
-						<p className="eyebrow reveal is-visible">{category?.title}</p>
+						<p className="eyebrow reveal">{category?.title}</p>
 						<h1
-							className="page-hero__title reveal is-visible"
+							className="page-hero__title reveal"
 							style={{ '--reveal-delay': '60ms' } as CSSProperties}
 						>
 							{title}
@@ -67,7 +67,7 @@ export default async function Case({ params }: PageProps) {
 
 						{tagItems && (
 							<div
-								className="project-hero__meta reveal is-visible"
+								className="project-hero__meta reveal"
 								style={{ '--reveal-delay': '120ms' } as CSSProperties}
 							>
 								{tagItems.map((tag, i) => {
@@ -80,7 +80,7 @@ export default async function Case({ params }: PageProps) {
 							</div>
 						)}
 						<div
-							className="project-cover reveal is-visible"
+							className="project-cover reveal"
 							style={{ '--reveal-delay': '180ms' } as CSSProperties}
 						>
 							<Image
