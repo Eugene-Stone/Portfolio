@@ -27,7 +27,7 @@ export default async function Contacts({ locale, dict, data }: PropsSection<'con
 					<div>
 						{contactsList && (
 							<div className="contact-card reveal is-visible">
-								<h3>Зв'язатися напряму</h3>
+								<h3>{dict.contacts.direct}</h3>
 								<ul className="contact-list">
 									{contactsList.map((item, i) => {
 										const title = item.text ? item.text : ''
@@ -50,11 +50,11 @@ export default async function Contacts({ locale, dict, data }: PropsSection<'con
 							className="contact-card reveal is-visible"
 							style={{ '--revealDelay': '100ms' } as React.CSSProperties}
 						>
-							<h3>Розташування</h3>
+							<h3>{dict.contacts.location}</h3>
 							<p>{footer.copyrightRight}</p>
 						</div>
 					</div>
-					<ContactsForm form={form} locale={locale} />
+					<ContactsForm form={form} locale={locale} dict={dict} />
 				</div>
 			</div>
 		</section>

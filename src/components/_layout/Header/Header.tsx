@@ -68,13 +68,15 @@ export default function Header({ generalData, locale, dict }: Props) {
 					setOpenMenu={setOpenMenu}
 					navigationGeneral={navigationGeneral}
 					contactsList={contactsList}
+					dict={dict}
 				/>
 
 				<div className="header__actions">
-					<nav className="header__language" aria-label="Выбор языка">
+					<nav className="header__language" aria-label={dict.header.languageSwitcher}>
 						{locales.map((language) => {
 							const currentLocale = locales.find(
-								(candidate) => pathname === `/${candidate}` || pathname.startsWith(`/${candidate}/`),
+								(candidate) =>
+									pathname === `/${candidate}` || pathname.startsWith(`/${candidate}/`),
 							)
 							const restOfPath = currentLocale ? pathname.slice(currentLocale.length + 1) : pathname
 							const href = `/${language}${restOfPath}`
@@ -116,7 +118,7 @@ export default function Header({ generalData, locale, dict }: Props) {
 					<button
 						className={`burger ${openMenu && 'is-active'}`}
 						type="button"
-						aria-label="Відкрити меню"
+						aria-label={openMenu ? dict.header.closeMenu : dict.header.openMenu}
 						aria-expanded={openMenu}
 						aria-controls="primary-nav"
 						data-burger

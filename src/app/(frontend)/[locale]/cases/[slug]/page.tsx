@@ -1,5 +1,6 @@
 import { createMetadata, getPageData } from '@/api/api-server'
 import { SITE_TITLE } from '@/CONSTANTS'
+import { getDictionary } from '@/i18n/config'
 import { MetaProps, PageProps } from '@/TYPES'
 import { getRelationItem, getRelationItems } from '@/utils/getRelation'
 import { imageObj } from '@/utils/imageNormalize'
@@ -17,10 +18,13 @@ export const dynamicParams = true
 
 export async function generateMetadata({ params }: MetaProps): Promise<Metadata> {
 	const { locale, slug } = await params
-	const dataPage = await getPageData('cases', slug!, locale)
+	const [dataPage, dict] = await Promise.all([
+		getPageData('cases', slug!, locale),
+		getDictionary(locale),
+	])
 	const meta = dataPage?.meta
 
-	const pageTitle = meta?.title || meta?.ogTitle || SITE_TITLE || 'Site'
+	const pageTitle = meta?.title || meta?.ogTitle || dict.metadata.siteTitle || SITE_TITLE
 	const seo = meta || {}
 
 	return createMetadata(pageTitle, seo, locale, slug)

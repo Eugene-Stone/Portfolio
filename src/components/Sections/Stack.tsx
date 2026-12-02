@@ -45,7 +45,7 @@ export default async function Stack({ locale, dict, data }: PropsSection<'stack'
 					<div className="reveal is-visible">
 						{tagsBackend && (
 							<>
-								<h3 className="stack__title">Backend</h3>
+								<h3 className="stack__title">{dict.stack.backend}</h3>
 
 								<ul className="tag-list tag-list--lg">
 									{tagsBackend.map((tag, i) => {
@@ -73,7 +73,7 @@ export default async function Stack({ locale, dict, data }: PropsSection<'stack'
 						{tagsFrontend && (
 							<>
 								<h3 className="stack__title" style={{ marginTop: 28 }}>
-									Frontend
+									{dict.stack.frontend}
 								</h3>
 								<ul className="tag-list tag-list--lg">
 									{tagsFrontend.map((tag, i) => {
@@ -99,7 +99,7 @@ export default async function Stack({ locale, dict, data }: PropsSection<'stack'
 						</div>
 						<pre className="code-window__body">
 							<code>
-								<span className="c-com">// Типізований доступ до Strapi</span>
+								<span className="c-com">{dict.stack.codeComment}</span>
 								{'\n'}
 								<span className="c-key">import</span> {'{'} <span className="c-type">Project</span>{' '}
 								{'}'} <span className="c-key">from</span>{' '}

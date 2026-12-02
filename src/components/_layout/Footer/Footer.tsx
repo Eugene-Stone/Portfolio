@@ -35,17 +35,17 @@ export default function Footer({ generalData, locale, dict }: Props) {
 							</a>
 							{description && <p className="footer__desc">{description}</p>}
 						</div>
-						<nav className="footer__nav" aria-label="Навігація в нижній частині">
-							<h3 className="footer__title">Розділи</h3>
+						<nav className="footer__nav" aria-label={dict.navigation.footer}>
+							<h3 className="footer__title">{dict.footer.sections}</h3>
 							{navigationGeneral && (
 								<ul>
 									{navigationGeneral.map((link, i) => {
 										let url = '/'
-										let title = 'Link'
+										let title = dict.common.link
 										const relValue = getRelationItem<RelationItem>(link?.relationLink)
 
 										if (relValue) {
-											title = link.title || relValue.title || relValue.slug || 'Link'
+											title = link.title || relValue.title || relValue.slug || dict.common.link
 
 											if (link?.relationLink?.relationTo === 'cases') {
 												url = relValue.slug ? `/cases/${relValue.slug}` : '/cases'
@@ -54,7 +54,7 @@ export default function Footer({ generalData, locale, dict }: Props) {
 											}
 										} else {
 											url = link.url || '/'
-											title = link.title || 'Link'
+											title = link.title || dict.common.link
 										}
 
 										const isActive = detectActiveLink(pathname, url)
@@ -75,7 +75,7 @@ export default function Footer({ generalData, locale, dict }: Props) {
 						</nav>
 
 						<div className="footer__contacts">
-							<h3 className="footer__title">Контакти</h3>
+							<h3 className="footer__title">{dict.footer.contacts}</h3>
 
 							{contactsList && (
 								<ul>
@@ -102,7 +102,7 @@ export default function Footer({ generalData, locale, dict }: Props) {
 				</div>
 			</footer>
 
-			<ButtonScrollTop />
+			<ButtonScrollTop label={dict.scrollTop} />
 		</>
 	)
 }

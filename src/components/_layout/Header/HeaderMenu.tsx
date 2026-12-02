@@ -1,6 +1,6 @@
 'use client'
 
-import { Locale } from '@/i18n/config'
+import { Dictionary, Locale } from '@/i18n/config'
 import { GeneralDatum } from '@/payload-types'
 import { detectActiveLink } from '@/utils/detectActiveLink'
 import { getRelationItem, RelationItem } from '@/utils/getRelation'
@@ -21,6 +21,7 @@ type Props = {
 
 	navigationGeneral?: GeneralDatum['navigationGeneral']
 	contactsList?: GeneralDatum['contactsList']
+	dict: Dictionary
 }
 
 export default function HeaderMenu({
@@ -29,6 +30,7 @@ export default function HeaderMenu({
 	setOpenMenu,
 	navigationGeneral,
 	contactsList,
+	dict,
 }: Props) {
 	const pathname = usePathname()
 
@@ -36,18 +38,18 @@ export default function HeaderMenu({
 		<nav
 			className={`nav ${openMenu ? 'is-open' : ''}`}
 			id="primary-nav"
-			aria-label="Основна навігація"
+			aria-label={dict.navigation.primary}
 			data-nav
 		>
 			{navigationGeneral && (
 				<ul className="nav__list">
 					{navigationGeneral.map((link, i) => {
 						let url = '/'
-						let title = 'Link'
+						let title = dict.common.link
 						const relValue = getRelationItem<RelationItem>(link?.relationLink)
 
 						if (relValue) {
-							title = link.title || relValue.title || relValue.slug || 'Link'
+							title = link.title || relValue.title || relValue.slug || dict.common.link
 
 							if (link?.relationLink?.relationTo === 'cases') {
 								url = relValue.slug ? `/cases/${relValue.slug}` : '/cases'
@@ -56,7 +58,7 @@ export default function HeaderMenu({
 							}
 						} else {
 							url = link.url || '/'
-							title = link.title || 'Link'
+							title = link.title || dict.common.link
 						}
 
 						const isActive = detectActiveLink(pathname, url)

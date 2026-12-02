@@ -8,7 +8,11 @@ export const scrollToTop = () => {
 	})
 }
 
-const ButtonScrollTop = () => {
+type Props = {
+	label: string
+}
+
+const ButtonScrollTop = ({ label }: Props) => {
 	const [isVisible, setIsVisible] = useState(false)
 
 	// Show button when page is scrolled down
@@ -35,7 +39,7 @@ const ButtonScrollTop = () => {
 			type="button"
 			onClick={scrollToTop}
 			className={`to-top ${isVisible ? 'is-visible' : ''}`}
-			aria-label="Догори"
+			aria-label={label}
 			data-to-top
 		>
 			↑

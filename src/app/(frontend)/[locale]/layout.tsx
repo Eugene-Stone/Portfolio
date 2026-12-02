@@ -18,10 +18,13 @@ import '@/styles/_skeleton.css'
 export async function generateMetadata({ params }: MetaProps): Promise<Metadata> {
 	const { locale, slug } = await params
 	// const { meta } = await getGlobalData('generalData', locale)
-	const dataPage = await getGlobalData('generalData', locale)
+	const [dataPage, dict] = await Promise.all([
+		getGlobalData('generalData', locale),
+		getDictionary(locale),
+	])
 	const meta = dataPage?.meta
 
-	const pageTitle = meta?.title || meta?.ogTitle || SITE_TITLE || 'Site'
+	const pageTitle = meta?.title || meta?.ogTitle || dict.metadata.siteTitle || SITE_TITLE
 	const seo = meta || {}
 
 	return createMetadata(pageTitle, seo, locale, slug)
@@ -54,9 +57,9 @@ export default async function RootLayout({ children, params }: RootProps) {
 					showAtBottom={false}
 				/>
 
-				{/* 	<a className="skip-link" href="#main">
+				<a className="skip-link" href="#main">
 					{dict['skip-links'].skipToContent}
-				</a> */}
+				</a>
 
 				<Header generalData={generalData} locale={locale} dict={dict} />
 				{children}

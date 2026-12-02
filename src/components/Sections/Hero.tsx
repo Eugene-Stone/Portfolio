@@ -85,15 +85,15 @@ export default async function Hero({ locale, dict, data }: PropsSection<'hero'>)
 							<img
 								className="profile-card__avatar"
 								src="https://placehold.co/160x160/5457f0/ffffff?text=ES"
-								alt="Фото профілю"
+								alt={dict.hero.profilePhotoAlt}
 								width={80}
 								height={80}
 							/>
 							<div>
 								<p className="profile-card__name">{dict.firstName}</p>
-								<p className="profile-card__role">Fullstack Developer</p>
+								<p className="profile-card__role">{dict.hero.role}</p>
 							</div>
-							<span className="status-dot" title="Онлайн" />
+							<span className="status-dot" title={dict.hero.online} />
 						</div>
 						<div className="profile-card__body">
 							<div className="code-line">

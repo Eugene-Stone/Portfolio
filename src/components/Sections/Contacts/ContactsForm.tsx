@@ -1,6 +1,6 @@
 'use client'
 
-import type { Locale } from '@/i18n/config'
+import type { Dictionary, Locale } from '@/i18n/config'
 import type { Form } from '@/payload-types'
 import { useMemo, useState, type CSSProperties } from 'react'
 import { useForm, type SubmitHandler } from 'react-hook-form'
@@ -8,6 +8,7 @@ import { useForm, type SubmitHandler } from 'react-hook-form'
 type Props = {
 	form: Form | null
 	locale: Locale
+	dict: Dictionary
 }
 
 type FormValue = string | string[] | boolean
@@ -24,27 +25,10 @@ type ErrorResponse = {
 
 const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 
-export default function ContactsForm({ form, locale }: Props) {
+export default function ContactsForm({ form, locale, dict }: Props) {
 	const fields = form?.fields ?? []
 	const { title, submitUrl, successMessage, errorMessage } = form ?? {}
-
-	const messages = useMemo(
-		() =>
-			locale === 'uk'
-				? {
-						required: "Обов'язкове поле",
-						email: 'Введіть коректний email',
-						success: 'Дякуємо! Форму надіслано.',
-						submitError: 'Не вдалося надіслати форму. Спробуйте ще раз.',
-					}
-				: {
-						required: 'This field is required',
-						email: 'Enter a valid email',
-						success: 'Thank you! The form has been submitted.',
-						submitError: 'Failed to submit the form. Please try again.',
-					},
-		[locale],
-	)
+	const messages = dict.contacts.form
 
 	const defaultValues = useMemo(
 		() =>
@@ -242,7 +226,7 @@ export default function ContactsForm({ form, locale }: Props) {
 									type="submit"
 									disabled={isSubmitting}
 								>
-									{isSubmitting ? (locale === 'uk' ? 'Надсилаємо...' : 'Sending...') : field.label}
+									{isSubmitting ? messages.sending : field.label}
 								</button>
 							)
 						default:

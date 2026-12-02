@@ -1,6 +1,7 @@
 import { createMetadata, getCollectionData, getGlobalData, getPageData } from '@/api/api-server'
 import CasesFilter from '@/components/CasesFilter'
 import { SITE_TITLE } from '@/CONSTANTS'
+import { getDictionary } from '@/i18n/config'
 import { MetaProps, PageProps } from '@/TYPES'
 import { getRelationItem, getRelationItems } from '@/utils/getRelation'
 import { imageObj } from '@/utils/imageNormalize'
@@ -15,14 +16,16 @@ export const revalidate = 3600
 
 export async function generateMetadata({ params }: MetaProps): Promise<Metadata> {
 	const { locale, slug = 'cases' } = await params
-	const [pageData, generalData] = await Promise.all([
+	const [pageData, generalData, dict] = await Promise.all([
 		getPageData('pages', 'cases', locale),
 		getGlobalData('generalData', locale),
+		getDictionary(locale),
 	])
 	const meta = pageData?.meta || generalData?.meta
 
 	const pageTitle =
-		pageData?.title || `${meta?.title || meta?.ogTitle || SITE_TITLE || 'Site'} - Cases`
+		pageData?.title ||
+		`${meta?.title || meta?.ogTitle || dict.metadata.siteTitle || SITE_TITLE} - ${dict.cases.title}`
 	const seo = meta || {}
 
 	return createMetadata(pageTitle, seo, locale, slug)
@@ -31,22 +34,19 @@ export async function generateMetadata({ params }: MetaProps): Promise<Metadata>
 export default async function Page({ params }: PageProps) {
 	const { locale } = await params
 
-	const [pageData, cases, categories] = await Promise.all([
+	const [pageData, cases, categories, dict] = await Promise.all([
 		getPageData('pages', 'cases', locale),
 		getCollectionData('cases', locale, { sort: '-publishedAt' }),
 		getCollectionData('casesCategory', locale, { sort: 'createdAt' }),
+		getDictionary(locale),
 	])
 
 	const structuredData = pageData?.meta?.structuredData
 
-	const heroTitle = pageData?.title || (locale === 'uk' ? 'Проєкти' : 'Projects')
-	const heroText =
-		pageData?.descriptionPage ||
-		(locale === 'uk'
-			? 'Адаптивні сайти, інтернет-магазини, headless-CMS і застосунки на Next.js.'
-			: 'Responsive websites, e-commerce, headless CMS and Next.js applications.')
+	const heroTitle = pageData?.title || dict.cases.title
+	const heroText = pageData?.descriptionPage || dict.cases.description
 
-	const allLabel = locale === 'uk' ? 'Усі' : 'All'
+	const allLabel = dict.cases.all
 
 	return (
 		<>

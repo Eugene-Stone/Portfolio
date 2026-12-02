@@ -2,6 +2,7 @@ import { createMetadata, getGlobalData } from '@/api/api-server'
 
 import { Metadata } from 'next'
 import { SITE_TITLE } from '@/CONSTANTS'
+import { getDictionary } from '@/i18n/config'
 import { MetaProps, PageProps } from '@/TYPES'
 import { notFound } from 'next/navigation'
 import DynamicSections from '@/components/Sections/DynamicSections'
@@ -12,9 +13,12 @@ export const revalidate = 600 // Пересборка каждые (600 sec = 10
 
 export async function generateMetadata({ params }: MetaProps): Promise<Metadata> {
 	const { locale, slug } = await params
-	const { meta } = await getGlobalData('homePage', locale)
+	const [{ meta }, dict] = await Promise.all([
+		getGlobalData('homePage', locale),
+		getDictionary(locale),
+	])
 
-	const pageTitle = meta?.title || meta?.ogTitle || SITE_TITLE || 'Site'
+	const pageTitle = meta?.title || meta?.ogTitle || dict.metadata.siteTitle || SITE_TITLE
 	const seo = meta || {}
 
 	return createMetadata(pageTitle, seo, locale, slug)

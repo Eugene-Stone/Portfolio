@@ -47,7 +47,7 @@ export default async function Marquee({ locale, dict, data }: PropsSection<'marq
 	const tags = shuffleArray([...frontendRes.docs, ...backendRes.docs])
 
 	return (
-		<section className="marquee" aria-label="Технології">
+		<section className="marquee" aria-label={dict.marquee.technologies}>
 			<div className="marquee__track">
 				{tags && (
 					<div className="marquee__group">
