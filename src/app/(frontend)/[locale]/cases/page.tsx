@@ -11,8 +11,9 @@ import Image from 'next/image'
 import Link from 'next/link'
 import type { CSSProperties } from 'react'
 
-// Обновляем список кейсов не реже раза в час
-export const revalidate = 3600
+// Страница с проверкой сессии должна быть динамической
+export const dynamic = 'force-static' // 'force-dynamic' || 'force-static';
+export const revalidate = 600 // Пересборка каждые (600 sec = 10 min), работает если выбрано 'force-static'
 
 export async function generateMetadata({ params }: MetaProps): Promise<Metadata> {
 	const { locale, slug = 'cases' } = await params

@@ -33,13 +33,13 @@ export async function generateMetadata({ params }: MetaProps): Promise<Metadata>
 
 export type RootProps = {
 	children: React.ReactNode
-	params: Promise<{ locale: Locale; slug?: string }>
+	params: Promise<{ locale: string; slug?: string }>
 }
 // export default async function RootLayout({ children }: LayoutProps<'/'>) {
 export default async function RootLayout({ children, params }: RootProps) {
 	const { locale, slug } = await params
-	const generalData = await getGlobalData('generalData', locale)
-	const dict = await getDictionary(locale)
+	const generalData = await getGlobalData('generalData', locale as Locale)
+	const dict = await getDictionary(locale as Locale)
 
 	return (
 		<html lang={locale}>
@@ -63,9 +63,9 @@ export default async function RootLayout({ children, params }: RootProps) {
 					{dict['skip-links'].skipToContent}
 				</a>
 
-				<Header generalData={generalData} locale={locale} dict={dict} />
+				<Header generalData={generalData} locale={locale as Locale} dict={dict} />
 				{children}
-				<Footer generalData={generalData} locale={locale} dict={dict} />
+				<Footer generalData={generalData} locale={locale as Locale} dict={dict} />
 			</body>
 		</html>
 	)

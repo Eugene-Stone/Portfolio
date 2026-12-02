@@ -490,7 +490,7 @@ export interface TagsBackend {
  */
 export interface User {
   id: number;
-  username: string;
+  username?: string | null;
   updatedAt: string;
   createdAt: string;
   email: string;

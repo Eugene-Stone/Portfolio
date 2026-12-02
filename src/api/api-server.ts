@@ -245,3 +245,34 @@ export async function getPageData<T extends CollectionSlug>(
 
 	return result.docs[0] ?? null
 }
+
+// Функция для generateStaticParams: возвращает все существующие slug'и для всех локалей
+export async function getAllPageSlugs(
+	collection: 'pages' | 'cases',
+): Promise<Array<{ locale: Locale; slug: string }>> {
+	const payloadConfig = await config
+	const payload = await getPayload({ config: payloadConfig })
+
+	// depth: 0 и select — тянем только slug, без связей и лишних полей.
+	// limit: 0 + pagination: false — иначе Payload вернёт только первые 10 документов.
+	const query = {
+		depth: 0,
+		draft: false,
+		limit: 0,
+		pagination: false,
+		where: { slug: { exists: true } },
+	}
+
+	const response =
+		collection === 'pages'
+			? await payload.find({ ...query, collection: 'pages', select: { slug: true } })
+			: await payload.find({ ...query, collection: 'cases', select: { slug: true } })
+
+	const slugs = response.docs
+		.map((doc) => doc.slug)
+		.filter((slug): slug is string => typeof slug === 'string' && slug.length > 0)
+
+	// slug одинаковый для всех локалей (см. InfoField в Pages),
+	// поэтому для каждой локали генерируем один и тот же набор slug'ов.
+	return locales.flatMap((locale) => slugs.map((slug) => ({ locale, slug })))
+}

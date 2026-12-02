@@ -69,7 +69,7 @@
 
 	"notFound": {
 		"title": "404 not found",
-		"homepage": "Homepage",
+		"homepage": "To homepage",
 		"welcomeBack": "Welcome back",
 		"goToAdmin": "Go to admin panel"
 	},

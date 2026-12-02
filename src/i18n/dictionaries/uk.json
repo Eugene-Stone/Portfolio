@@ -68,7 +68,7 @@
 	},
 
 	"notFound": {
-		"title": "404 not found",
+		"title": "404 Помилка",
 		"homepage": "На головну",
 		"welcomeBack": "З поверненням",
 		"goToAdmin": "Перейти до адмін-панелі"
