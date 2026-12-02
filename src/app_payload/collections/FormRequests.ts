@@ -14,7 +14,7 @@ export const FormRequests: CollectionConfig = {
 		{
 			name: 'formTitle',
 			type: 'text',
-			localized: true,
+			// localized: true,
 			required: true,
 		},
 		{

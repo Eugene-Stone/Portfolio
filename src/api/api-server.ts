@@ -187,8 +187,38 @@ export async function getGlobalData<T extends GlobalSlug>(
 	})) as DataFromGlobalSlug<T>
 }
 
-// Функция для получения данных страницы через Payload SDK, которая может быть использована в getStaticProps или getServerSideProps
+// Функция для получения списка документов коллекции через Payload SDK
 import type { CollectionSlug, DataFromCollectionSlug } from 'payload'
+
+type CollectionQueryOptions = {
+	depth?: number
+	draft?: boolean
+	limit?: number
+	sort?: string
+}
+
+export async function getCollectionData<T extends CollectionSlug>(
+	collection: T,
+	locale: Locale = defaultLocale,
+	options: CollectionQueryOptions = {},
+): Promise<DataFromCollectionSlug<T>[]> {
+	const payloadConfig = await config
+	const payload = await getPayload({ config: payloadConfig })
+
+	const result = await payload.find({
+		collection,
+		depth: options.depth ?? 2,
+		locale,
+		draft: options.draft ?? false,
+		limit: options.limit ?? 0,
+		pagination: false,
+		sort: options.sort,
+	})
+
+	return result.docs as DataFromCollectionSlug<T>[]
+}
+
+// Функция для получения данных страницы через Payload SDK, которая может быть использована в getStaticProps или getServerSideProps
 export async function getPageData<T extends CollectionSlug>(
 	collection: T,
 	slug: string,

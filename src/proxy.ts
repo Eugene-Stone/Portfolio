@@ -62,7 +62,10 @@ export const config = {
 	 * /_next/image
 	 * /admin
 	 * /my-route
+	 * /form-requests
 	 * файлов с расширением
 	 */
-	matcher: ['/((?!api|_next/static|_next/image|admin|my-route|\\.well-known|.*\\..*).*)'],
+	matcher: [
+		'/((?!api|form-requests|_next/static|_next/image|admin|my-route|\\.well-known|.*\\..*).*)',
+	],
 }

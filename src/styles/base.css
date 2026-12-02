@@ -264,10 +264,11 @@ p {
 
 /* ===== MISC ===== */
 .text-gradient {
-	background: var(--gradient-brand);
+	/* background: var(--gradient-brand);
 	-webkit-background-clip: text;
 	background-clip: text;
-	-webkit-text-fill-color: transparent;
+	-webkit-text-fill-color: transparent; */
+	color: var(--brand);
 }
 
 .check-list li {
