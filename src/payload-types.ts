@@ -149,7 +149,7 @@ export interface Page {
   generateSlug?: boolean | null;
   slug: string;
   publishedAt?: string | null;
-  titlePage: string;
+  title: string;
   descriptionPage?: string | null;
   sections?:
     | (
@@ -517,6 +517,11 @@ export interface User {
 export interface Form {
   id: number;
   title: string;
+  /**
+   * When enabled, the slug will auto-generate from the title field on save and autosave.
+   */
+  generateSlug?: boolean | null;
+  slug: string;
   submitUrl: string;
   successMessage: string;
   errorMessage: string;
@@ -526,16 +531,20 @@ export interface Form {
             label: string;
             name: string;
             placeholder?: string | null;
+            type: 'text' | 'email';
+            isRequired: boolean;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'formInput';
+          }
+        | {
+            label: string;
+            name: string;
+            placeholder?: string | null;
             isRequired: boolean;
             id?: string | null;
             blockName?: string | null;
             blockType: 'formTextarea';
-          }
-        | {
-            label: string;
-            id?: string | null;
-            blockName?: string | null;
-            blockType: 'formSubmit';
           }
         | {
             label: string;
@@ -552,16 +561,6 @@ export interface Form {
             id?: string | null;
             blockName?: string | null;
             blockType: 'formSelect';
-          }
-        | {
-            label: string;
-            name: string;
-            placeholder?: string | null;
-            type: 'text' | 'email';
-            isRequired: boolean;
-            id?: string | null;
-            blockName?: string | null;
-            blockType: 'formInput';
           }
         | {
             label: string;
@@ -584,6 +583,12 @@ export interface Form {
             id?: string | null;
             blockName?: string | null;
             blockType: 'formAgree';
+          }
+        | {
+            label: string;
+            id?: string | null;
+            blockName?: string | null;
+            blockType: 'formSubmit';
           }
       )[]
     | null;
@@ -722,7 +727,7 @@ export interface PagesSelect<T extends boolean = true> {
   generateSlug?: T;
   slug?: T;
   publishedAt?: T;
-  titlePage?: T;
+  title?: T;
   descriptionPage?: T;
   sections?:
     | T
@@ -1066,12 +1071,25 @@ export interface TagsBackendSelect<T extends boolean = true> {
  */
 export interface FormsSelect<T extends boolean = true> {
   title?: T;
+  generateSlug?: T;
+  slug?: T;
   submitUrl?: T;
   successMessage?: T;
   errorMessage?: T;
   fields?:
     | T
     | {
+        formInput?:
+          | T
+          | {
+              label?: T;
+              name?: T;
+              placeholder?: T;
+              type?: T;
+              isRequired?: T;
+              id?: T;
+              blockName?: T;
+            };
         formTextarea?:
           | T
           | {
@@ -1079,13 +1097,6 @@ export interface FormsSelect<T extends boolean = true> {
               name?: T;
               placeholder?: T;
               isRequired?: T;
-              id?: T;
-              blockName?: T;
-            };
-        formSubmit?:
-          | T
-          | {
-              label?: T;
               id?: T;
               blockName?: T;
             };
@@ -1103,17 +1114,6 @@ export interface FormsSelect<T extends boolean = true> {
                     value?: T;
                     id?: T;
                   };
-              id?: T;
-              blockName?: T;
-            };
-        formInput?:
-          | T
-          | {
-              label?: T;
-              name?: T;
-              placeholder?: T;
-              type?: T;
-              isRequired?: T;
               id?: T;
               blockName?: T;
             };
@@ -1138,6 +1138,13 @@ export interface FormsSelect<T extends boolean = true> {
           | {
               label?: T;
               name?: T;
+              id?: T;
+              blockName?: T;
+            };
+        formSubmit?:
+          | T
+          | {
+              label?: T;
               id?: T;
               blockName?: T;
             };
@@ -1312,7 +1319,7 @@ export interface HomePage {
   generateSlug?: boolean | null;
   slug: string;
   publishedAt?: string | null;
-  titlePage: string;
+  title: string;
   sections?:
     | (
         | {
@@ -1557,7 +1564,7 @@ export interface HomePageSelect<T extends boolean = true> {
   generateSlug?: T;
   slug?: T;
   publishedAt?: T;
-  titlePage?: T;
+  title?: T;
   sections?:
     | T
     | {

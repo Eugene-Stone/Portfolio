@@ -43,7 +43,7 @@
 		"next": "16.3.3",
 		"nextjs-toploader": "^3.9.17",
 		"payload": "3.91.0",
-		"payload-html-editor": "^0.1.5",
+		"payload-html-editor": "^0.1.6",
 		"payload-oapi": "^0.3.1",
 		"react": "19.2.6",
 		"react-dom": "19.2.6",

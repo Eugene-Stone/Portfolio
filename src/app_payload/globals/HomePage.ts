@@ -9,7 +9,7 @@ import { InfoField } from '../fields/InfoField'
 import { SpaceField } from '../fields/SpaceField'
 
 const collectionName = 'home'
-const slugSourceField = 'titlePage'
+const slugSourceField = 'title'
 
 export const HomePage: GlobalConfig = {
 	slug: 'homePage', // required
@@ -81,7 +81,7 @@ export const HomePage: GlobalConfig = {
 		// Fields
 		{
 			type: 'text',
-			name: 'titlePage',
+			name: 'title',
 			localized: true,
 			required: true,
 		},

@@ -1,0 +1,306 @@
+@keyframes skeleton-shimmer {
+	0% {
+		background-position-x: 150%, 0;
+	}
+
+	100% {
+		background-position-x: -50%, 0;
+	}
+}
+
+*.skeleton *,
+html.in-progress.skeleton * {
+	color: transparent !important;
+	pointer-events: none !important;
+	user-select: none !important;
+}
+
+*.skeleton h1,
+*.skeleton h2,
+*.skeleton h3,
+*.skeleton h4,
+*.skeleton h5,
+*.skeleton h6,
+*.skeleton p,
+*.skeleton li,
+*.skeleton label,
+html.in-progress.skeleton h1,
+html.in-progress.skeleton h2,
+html.in-progress.skeleton h3,
+html.in-progress.skeleton h4,
+html.in-progress.skeleton h5,
+html.in-progress.skeleton h6,
+html.in-progress.skeleton p,
+html.in-progress.skeleton li,
+html.in-progress.skeleton label {
+	/* Делаем сам текст прозрачным */
+	color: transparent;
+	/* Задаем фоновый градиент: 
+				первое значение — высота полосы (например, 70% от высоты строки),
+				остальное — прозрачный зазор между строками 
+			*/
+	/* 1-й слой — движущийся блик, 2-й слой — базовая полоса текста */
+	background-image: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.6) 50%, transparent 100%), linear-gradient(to bottom, #e0e0e0 0%, #e0e0e0 70%, transparent 70%, transparent 100%);
+	/* или */
+	/* Закругляем углы на стыках строк (работает в современных браузерах) */
+	box-decoration-break: clone;
+	-webkit-box-decoration-break: clone;
+	border-radius: 4px;
+	background-repeat: repeat-x, repeat;
+	background-size: 200% 1lh, 100% 1lh;
+	animation: skeleton-shimmer 1.5s infinite linear;
+}
+
+*.skeleton .image,
+*.skeleton a:has(img),
+*.skeleton img,
+*.skeleton picture,
+*.skeleton .btn,
+*.skeleton input,
+*.skeleton select,
+*.skeleton textarea,
+html.in-progress.skeleton .image,
+html.in-progress.skeleton a:has(img),
+html.in-progress.skeleton img,
+html.in-progress.skeleton picture,
+html.in-progress.skeleton .btn,
+html.in-progress.skeleton input,
+html.in-progress.skeleton select,
+html.in-progress.skeleton textarea {
+	color: transparent !important;
+	border-color: transparent !important;
+	background-image: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.6) 50%, transparent 100%), linear-gradient(#e0e0e0 0%, #e0e0e0 100%);
+	background-repeat: repeat-x, no-repeat;
+	background-size: 200% 100%, 100% 100%;
+	animation: skeleton-shimmer 1.5s infinite linear;
+}
+
+*.skeleton .image::placeholder,
+*.skeleton a:has(img)::placeholder,
+*.skeleton img::placeholder,
+*.skeleton picture::placeholder,
+*.skeleton .btn::placeholder,
+*.skeleton input::placeholder,
+*.skeleton select::placeholder,
+*.skeleton textarea::placeholder,
+html.in-progress.skeleton .image::placeholder,
+html.in-progress.skeleton a:has(img)::placeholder,
+html.in-progress.skeleton img::placeholder,
+html.in-progress.skeleton picture::placeholder,
+html.in-progress.skeleton .btn::placeholder,
+html.in-progress.skeleton input::placeholder,
+html.in-progress.skeleton select::placeholder,
+html.in-progress.skeleton textarea::placeholder {
+	color: inherit;
+}
+
+*.skeleton picture img,
+html.in-progress.skeleton picture img {
+	opacity: 0 !important;
+}
+
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid *,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid *,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list *,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid *,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid *,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid * {
+	color: transparent !important;
+	pointer-events: none !important;
+	user-select: none !important;
+	transition: none !important;
+}
+
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid h1,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid h2,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid h3,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid h4,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid h5,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid h6,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid p,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid li,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid label,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid span,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid h1,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid h2,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid h3,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid h4,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid h5,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid h6,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid p,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid li,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid label,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid span,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list h1,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list h2,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list h3,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list h4,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list h5,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list h6,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list p,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list li,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list label,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list span,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid h1,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid h2,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid h3,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid h4,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid h5,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid h6,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid p,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid li,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid label,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid span,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid h1,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid h2,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid h3,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid h4,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid h5,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid h6,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid p,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid li,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid label,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid span,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid h1,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid h2,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid h3,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid h4,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid h5,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid h6,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid p,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid li,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid label,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid span {
+	/* Делаем сам текст прозрачным */
+	color: transparent;
+	/* Задаем фоновый градиент: 
+				первое значение — высота полосы (например, 70% от высоты строки),
+				остальное — прозрачный зазор между строками 
+			*/
+	/* 1-й слой — движущийся блик, 2-й слой — базовая полоса текста */
+	background-image: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.6) 50%, transparent 100%), linear-gradient(to bottom, #e0e0e0 0%, #e0e0e0 70%, transparent 70%, transparent 100%);
+	/* или */
+	/* Закругляем углы на стыках строк (работает в современных браузерах) */
+	box-decoration-break: clone;
+	-webkit-box-decoration-break: clone;
+	border-radius: 4px;
+	background-repeat: repeat-x, repeat;
+	background-size: 200% 1lh, 100% 1lh;
+	animation: skeleton-shimmer 1.5s infinite linear;
+}
+
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid .product-card-badge,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid a:has(img),
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid img,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid picture,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid .btn,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid input,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid select,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid textarea,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid .product-card-badge,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid a:has(img),
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid img,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid picture,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid .btn,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid input,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid select,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid textarea,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list .product-card-badge,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list a:has(img),
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list img,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list picture,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list .btn,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list input,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list select,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list textarea,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid .product-card-badge,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid a:has(img),
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid img,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid picture,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid .btn,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid input,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid select,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid textarea,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid .product-card-badge,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid a:has(img),
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid img,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid picture,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid .btn,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid input,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid select,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid textarea,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid .product-card-badge,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid a:has(img),
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid img,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid picture,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid .btn,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid input,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid select,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid textarea {
+	color: transparent !important;
+	border-color: transparent !important;
+	background-image: linear-gradient(90deg, transparent 0%, rgba(255, 255, 255, 0.6) 50%, transparent 100%), linear-gradient(#e0e0e0 0%, #e0e0e0 100%);
+	background-repeat: repeat-x, no-repeat;
+	background-size: 200% 100%, 100% 100%;
+	animation: skeleton-shimmer 1.5s infinite linear;
+}
+
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid .product-card-badge::placeholder,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid a:has(img)::placeholder,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid img::placeholder,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid picture::placeholder,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid .btn::placeholder,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid input::placeholder,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid select::placeholder,
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid textarea::placeholder,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid .product-card-badge::placeholder,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid a:has(img)::placeholder,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid img::placeholder,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid picture::placeholder,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid .btn::placeholder,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid input::placeholder,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid select::placeholder,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid textarea::placeholder,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list .product-card-badge::placeholder,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list a:has(img)::placeholder,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list img::placeholder,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list picture::placeholder,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list .btn::placeholder,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list input::placeholder,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list select::placeholder,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list textarea::placeholder,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid .product-card-badge::placeholder,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid a:has(img)::placeholder,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid img::placeholder,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid picture::placeholder,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid .btn::placeholder,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid input::placeholder,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid select::placeholder,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid textarea::placeholder,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid .product-card-badge::placeholder,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid a:has(img)::placeholder,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid img::placeholder,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid picture::placeholder,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid .btn::placeholder,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid input::placeholder,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid select::placeholder,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid textarea::placeholder,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid .product-card-badge::placeholder,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid a:has(img)::placeholder,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid img::placeholder,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid picture::placeholder,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid .btn::placeholder,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid input::placeholder,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid select::placeholder,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid textarea::placeholder {
+	color: inherit;
+}
+
+html.in-progress .blog-section:has(.sort-select.is-pending) .blog-grid picture img,
+html.in-progress .blog-section:has(.pagination.is-pending) .blog-grid picture img,
+html.in-progress .profile-section:has(.pagination.is-pending) .orders-list picture img,
+html.in-progress .catalog-section:has(.sort-select.is-pending) .product-grid picture img,
+html.in-progress .catalog-section:has(.pagination.is-pending) .product-grid picture img,
+html.in-progress .catalog-section:has(.sidebar-filters.is-pending) .product-grid picture img {
+	opacity: 0 !important;
+}

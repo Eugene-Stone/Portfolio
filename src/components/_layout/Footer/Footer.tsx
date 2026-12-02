@@ -7,6 +7,8 @@ import Image from 'next/image'
 import { detectActiveLink } from '@/utils/detectActiveLink'
 import { usePathname } from 'next/navigation'
 import Link from 'next/link'
+import { normalizeHref } from '@/utils/normalizeHref'
+import { getRelationItem, getRelationItems, RelationItem } from '@/utils/getRelation'
 
 type Props = {
 	generalData: GeneralDatum
@@ -38,30 +40,30 @@ export default function Footer({ generalData, locale, dict }: Props) {
 							{navigationGeneral && (
 								<ul>
 									{navigationGeneral.map((link, i) => {
-										const relValue = link.relationLink?.value
-										const relSlug =
-											typeof relValue === 'object' &&
-											relValue !== null &&
-											'slug' in relValue &&
-											typeof relValue.slug === 'string'
-												? relValue.slug
-												: ''
+										let url = '/'
+										let title = 'Link'
+										const relValue = getRelationItem<RelationItem>(link?.relationLink)
 
-										// const url = link.url ? `/${locale}${link.url}` : relValue ? `/${locale}/${relSlug}` : ''
-										const url = link.url ? `${link.url}` : relValue ? `/${relSlug}` : ''
-										const title = link.title ? link.title : ''
+										if (relValue) {
+											title = link.title || relValue.title || relValue.slug || 'Link'
+
+											if (link?.relationLink?.relationTo === 'cases') {
+												url = relValue.slug ? `/cases/${relValue.slug}` : '/cases'
+											} else {
+												url = relValue.slug ? `/${relValue.slug}` : '/'
+											}
+										} else {
+											url = link.url || '/'
+											title = link.title || 'Link'
+										}
+
 										const isActive = detectActiveLink(pathname, url)
-
-										// console.log('isActive', isActive)
-										// console.log('pathname', pathname)
-										// console.log('url', url)
 
 										return (
 											<li key={i}>
 												<Link
 													className={`${isActive ? 'is-active' : ''}`}
-													// href={url}
-													href={`/${locale}${url}`}
+													href={normalizeHref(url, locale)}
 												>
 													{title}
 												</Link>

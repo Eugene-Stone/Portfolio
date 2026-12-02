@@ -1,16 +1,18 @@
 export type RelationItem = {
 	id: number | string
-	slug?: string
-	title?: string
+	slug?: string | null
+	title?: string | null
 }
 
 // Для одного поля типа typeProject: { relationTo, value: { id, slug, title } | number }
-export function getRelationItem<T extends RelationItem = RelationItem>(
-	relation: { value?: number | string | T | null } | null | undefined,
+// export function getRelationItem<T extends RelationItem = RelationItem>(
+export function getRelationItem<T extends object = RelationItem>(
+	relation: { relationTo?: string; value?: number | string | T | null } | null | undefined,
 ): T | null {
 	const val = relation?.value
 
-	return typeof val === 'object' && val !== null ? val : null
+	// return typeof val === 'object' && val !== null ? val : null
+	return typeof val === 'object' && val !== null ? (val as T) : null
 }
 
 // Для массива связей типа tags: [{ relationTo, value: { id, slug, title } | number }]

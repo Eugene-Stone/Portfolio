@@ -198,10 +198,10 @@ export const FormSubmit: Block = {
 }
 
 export const formBlocks = [
-	FormTextarea,
-	FormSubmit,
-	FormSelect,
 	FormInput,
+	FormTextarea,
+	FormSelect,
 	FormCheckboxes,
 	FormAgree,
+	FormSubmit,
 ]

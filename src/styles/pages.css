@@ -185,6 +185,12 @@
 }
 
 /* ===== CONTACTS ===== */
+.contacts {
+	padding-bottom: 96px;
+	@media (max-width: 768px) {
+		padding-bottom: 64px;
+	}
+}
 .contacts-grid {
 	display: grid;
 	grid-template-columns: 1fr 1.1fr;

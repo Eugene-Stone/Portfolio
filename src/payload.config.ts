@@ -334,7 +334,7 @@ export default buildConfig({
 		swaggerUI({}),
 
 		translator({
-			collections: ['pages', 'cases'],
+			collections: ['pages', 'cases', 'forms'],
 			globals: ['homePage', 'generalData'],
 			resolvers: [
 				openRouterResolver,

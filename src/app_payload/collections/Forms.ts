@@ -1,6 +1,10 @@
 import type { CollectionConfig } from 'payload'
 
 import { formBlocks } from '@/app_payload/blocks/FormFields'
+import { slugField } from '../fields/slugField'
+
+const collectionName = 'forms'
+const slugSourceField = 'title'
 
 export const Forms: CollectionConfig = {
 	slug: 'forms',
@@ -23,11 +27,22 @@ export const Forms: CollectionConfig = {
 
 	fields: [
 		{
-			name: 'title',
-			type: 'text',
-			localized: true,
-			required: true,
+			type: 'row',
+			fields: [
+				{
+					name: 'title',
+					type: 'text',
+					localized: true,
+					required: true,
+					// admin: {
+					// 	width: '50%',
+					// },
+				},
+				slugField(slugSourceField, collectionName),
+				// InfoField('Поле slug повинно бути однаковим для всіх локалей.'),
+			],
 		},
+
 		{
 			name: 'submitUrl',
 			type: 'text',

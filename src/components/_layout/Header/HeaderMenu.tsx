@@ -3,6 +3,7 @@
 import { Locale } from '@/i18n/config'
 import { GeneralDatum } from '@/payload-types'
 import { detectActiveLink } from '@/utils/detectActiveLink'
+import { getRelationItem, RelationItem } from '@/utils/getRelation'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
 // import { Dispatch, SetStateAction } from 'react'
@@ -41,23 +42,24 @@ export default function HeaderMenu({
 			{navigationGeneral && (
 				<ul className="nav__list">
 					{navigationGeneral.map((link, i) => {
-						const relValue = link.relationLink?.value
-						const relSlug =
-							typeof relValue === 'object' &&
-							relValue !== null &&
-							'slug' in relValue &&
-							typeof relValue.slug === 'string'
-								? relValue.slug
-								: ''
+						let url = '/'
+						let title = 'Link'
+						const relValue = getRelationItem<RelationItem>(link?.relationLink)
 
-						// const url = link.url ? `/${locale}${link.url}` : relValue ? `/${locale}/${relSlug}` : ''
-						const url = link.url ? `${link.url}` : relValue ? `/${relSlug}` : ''
-						const title = link.title ? link.title : ''
+						if (relValue) {
+							title = link.title || relValue.title || relValue.slug || 'Link'
+
+							if (link?.relationLink?.relationTo === 'cases') {
+								url = relValue.slug ? `/cases/${relValue.slug}` : '/cases'
+							} else {
+								url = relValue.slug ? `/${relValue.slug}` : '/'
+							}
+						} else {
+							url = link.url || '/'
+							title = link.title || 'Link'
+						}
+
 						const isActive = detectActiveLink(pathname, url)
-
-						// console.log('isActive', isActive)
-						// console.log('pathname', pathname)
-						// console.log('url', url)
 
 						return (
 							<li key={i}>

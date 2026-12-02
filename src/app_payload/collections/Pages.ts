@@ -8,7 +8,7 @@ import { Sections } from '@/app_payload/blocks/Sections'
 import { InfoField } from '../fields/InfoField'
 
 const collectionName = 'pages'
-const slugSourceField = 'titlePage'
+const slugSourceField = 'title'
 
 export const Pages: CollectionConfig = {
 	slug: 'pages',
@@ -19,12 +19,12 @@ export const Pages: CollectionConfig = {
 
 	// defaultPopulate определяет, какие поля выбирать, когда документ этой коллекции попадает в результат как связанный документ (relationship/upload population)
 	defaultPopulate: {
-		titlePage: true,
+		title: true,
 		slug: true,
 	},
 
 	admin: {
-		useAsTitle: 'titlePage',
+		useAsTitle: 'title',
 	},
 
 	access: {
@@ -59,7 +59,7 @@ export const Pages: CollectionConfig = {
 
 		// Fields
 		{
-			name: 'titlePage',
+			name: 'title',
 			type: 'text',
 			localized: true,
 			required: true,

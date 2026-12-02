@@ -13,6 +13,7 @@ import { Locale, getDictionary } from '@/i18n/config'
 import '@/styles/base.css'
 import '@/styles/components.css'
 import '@/styles/pages.css'
+import '@/styles/_skeleton.css'
 
 export async function generateMetadata({ params }: MetaProps): Promise<Metadata> {
 	const { locale, slug } = await params
