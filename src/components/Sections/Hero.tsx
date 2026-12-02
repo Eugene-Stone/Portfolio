@@ -1,10 +1,12 @@
 import { PropsSection } from '@/TYPES'
 import { formatHighlightedText } from '@/utils/formatHighlightedText'
+import { imageObj } from '@/utils/imageNormalize'
+import Image from 'next/image'
 import Link from 'next/link'
 import type { CSSProperties } from 'react'
 
 export default async function Hero({ locale, dict, data }: PropsSection<'hero'>) {
-	const { subTitle, title, description, buttons, stats, id_anchor } = data
+	const { avatar, subTitle, title, description, buttons, stats, id_anchor } = data
 	return (
 		<section className="hero" id={id_anchor || undefined}>
 			<div className="hero__bg" aria-hidden="true">
@@ -82,13 +84,25 @@ export default async function Hero({ locale, dict, data }: PropsSection<'hero'>)
 					<div className="profile-card">
 						<div className="profile-card__glow" aria-hidden="true" />
 						<div className="profile-card__head">
-							<img
-								className="profile-card__avatar"
-								src="https://placehold.co/160x160/5457f0/ffffff?text=ES"
-								alt={dict.hero.profilePhotoAlt}
-								width={80}
-								height={80}
-							/>
+							{avatar ? (
+								<Image
+									className="profile-card__avatar"
+									src={imageObj(avatar).url}
+									alt={dict.hero.profilePhotoAlt}
+									width={80}
+									height={80}
+									priority
+									fetchPriority="high"
+								/>
+							) : (
+								<img
+									className="profile-card__avatar"
+									src="https://placehold.co/160x160/5457f0/ffffff?text=ES"
+									alt={dict.hero.profilePhotoAlt}
+									width={80}
+									height={80}
+								/>
+							)}
 							<div>
 								<p className="profile-card__name">{dict.firstName}</p>
 								<p className="profile-card__role">{dict.hero.role}</p>

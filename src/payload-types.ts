@@ -154,6 +154,7 @@ export interface Page {
   sections?:
     | (
         | {
+            avatar: number | Media;
             subTitle: string;
             title: string;
             description: string;
@@ -735,6 +736,7 @@ export interface PagesSelect<T extends boolean = true> {
         hero?:
           | T
           | {
+              avatar?: T;
               subTitle?: T;
               title?: T;
               description?: T;
@@ -1323,6 +1325,7 @@ export interface HomePage {
   sections?:
     | (
         | {
+            avatar: number | Media;
             subTitle: string;
             title: string;
             description: string;
@@ -1571,6 +1574,7 @@ export interface HomePageSelect<T extends boolean = true> {
         hero?:
           | T
           | {
+              avatar?: T;
               subTitle?: T;
               title?: T;
               description?: T;

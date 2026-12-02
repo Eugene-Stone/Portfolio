@@ -10,6 +10,12 @@ export const Hero: Block = {
 	},
 	fields: [
 		{
+			name: 'avatar',
+			type: 'upload',
+			relationTo: 'media',
+			required: true,
+		},
+		{
 			name: 'subTitle',
 			type: 'text',
 			localized: true,
