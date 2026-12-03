@@ -7,6 +7,8 @@ const __filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(__filename)
 
 const nextConfig: NextConfig = {
+  // Allow the frontend to load dev chunks when opened from a phone on the LAN.
+  allowedDevOrigins: ['192.168.1.250'],
   images: {
     localPatterns: [
       {
