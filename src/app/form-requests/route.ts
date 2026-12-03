@@ -13,6 +13,20 @@ type SubmissionBody = {
 	values?: FormValues
 }
 
+function formatTelegramMessage(title: string, locale: string, values: FormValues) {
+	const lines = [
+		`Новая заявка: ${title}`,
+		`Язык: ${locale}`,
+		'',
+		...Object.entries(values).map(([name, value]) => {
+			const displayValue = Array.isArray(value) ? value.join(', ') : value ? String(value) : '—'
+			return `${name}: ${displayValue}`
+		}),
+	]
+
+	return lines.join('\n').slice(0, 4000)
+}
+
 export async function POST(request: Request) {
 	const originError = validateRequestOrigin(request)
 	if (originError) return originError
@@ -89,6 +103,28 @@ export async function POST(request: Request) {
 			},
 			overrideAccess: true,
 		})
+
+		const botToken = process.env.TELEGRAM_BOT_TOKEN
+		const chatId = process.env.TELEGRAM_CHAT_ID
+
+		if (botToken && chatId) {
+			const telegramResponse = await fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
+				method: 'POST',
+				headers: { 'Content-Type': 'application/json' },
+				body: JSON.stringify({
+					chat_id: chatId,
+					text: formatTelegramMessage(form.title, locale, values),
+				}),
+				cache: 'no-store',
+			})
+
+			if (!telegramResponse.ok) {
+				console.error('Telegram notification failed:', await telegramResponse.text())
+				return NextResponse.json({ error: 'Failed to send Telegram notification' }, { status: 502 })
+			}
+		} else {
+			console.info('Telegram notification skipped: TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID is not configured')
+		}
 
 		return NextResponse.json({ success: true, id: formRequest.id })
 	} catch (error) {
