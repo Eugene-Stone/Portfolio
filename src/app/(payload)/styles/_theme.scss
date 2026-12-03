@@ -1,0 +1,140 @@
+// Базовые токены светлой темы Payload 3
+:root {
+	--theme-bg: #f6f8fb;
+	// --theme-input-bg: #ffffff;
+	// --theme-elevation-0: #ffffff;
+	// --theme-elevation-50: #f8fafc;
+	// --theme-elevation-100: #f1f5f9;
+	// --theme-elevation-150: #e2e8f0;
+	// --theme-elevation-200: #cbd5e1;
+	// --theme-elevation-250: #94a3b8;
+	// --theme-elevation-300: #64748b;
+	// --theme-elevation-400: #475569;
+	--theme-elevation-500: #334155;
+	// --theme-elevation-800: #1e293b;
+	// --theme-elevation-900: #0f172a;
+	// --theme-elevation-1000: #090d16;
+
+
+	--theme-text: #0f172a;
+	--theme-error-500: #dc2626;
+	--theme-success-500: #16a34a;
+	--theme-warning-500: #d97706;
+
+	--style-radius-s: 6px;
+	--style-radius-m: 10px;
+	--style-radius-l: 14px;
+}
+
+// Боковое меню и шапка
+.app-header {
+	background-color: rgba(255, 255, 255, 0.88);
+	backdrop-filter: blur(8px);
+	border-bottom: 1px solid var(--theme-elevation-150);
+	margin-bottom: 1.5rem;
+}
+
+.nav {
+	background-color: var(--theme-elevation-0);
+	border-right: 1px solid var(--theme-elevation-150);
+}
+
+.nav-group__content {
+	width: 100%;
+}
+
+.nav-group__toggle {
+	transition: 0.1s;
+}
+
+.nav__link {
+	border-radius: var(--style-radius-s);
+	transition: background-color 0.15s ease, color 0.15s ease;
+	margin-left: -.7rem;
+	padding-left: .7rem;
+	padding-top: 0.2rem;
+	padding-bottom: 0.3rem;
+	margin-bottom: 2px;
+
+	&:hover {
+		background-color: var(--theme-elevation-100);
+		text-decoration: none;
+	}
+
+	&:has(.nav__link-indicator) {
+		background-color: #eef2ff;
+		color: #3730a3;
+		font-weight: 600;
+	}
+}
+
+// Карточки коллекций, блоков и группировок полей
+.card,
+.collapsible__content,
+.array-field__row,
+.blocks-field__row {
+	border-radius: var(--style-radius-m);
+	border-color: var(--theme-elevation-150);
+	box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.card:hover {
+	border-color: var(--theme-elevation-200);
+	box-shadow: 0 6px 16px rgba(15, 23, 42, 0.06);
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+// Поля ввода, селекты и фокус
+.field-type input:not([type='checkbox']):not([type='radio']),
+.field-type textarea,
+.rs__control {
+	background-color: var(--theme-input-bg);
+	border-color: var(--theme-elevation-200);
+	border-radius: var(--style-radius-s);
+	transition: border-color 0.15s ease, box-shadow 0.15s ease;
+
+	&:focus,
+	&:focus-within {
+		border-color: #4f46e5;
+		box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.14);
+		outline: none;
+	}
+}
+
+// Кнопки
+.btn--style-primary {
+	&:not(.btn--disabled) {
+		--theme-elevation-800: #4338ca;
+		transition: 0.12s ease;
+
+		&:hover {
+			--hover-bg: #334155;
+		}
+	}
+}
+
+
+
+// Таблицы списков документов
+.table {
+	border-radius: var(--style-radius-m);
+	border: 1px solid var(--theme-elevation-150);
+	background-color: var(--theme-elevation-0);
+	// overflow: hidden;
+
+	th {
+		background-color: var(--theme-elevation-50);
+		color: var(--theme-elevation-500);
+		font-size: 0.78rem;
+		text-transform: uppercase;
+		// letter-spacing: 0.04em;
+	}
+
+	tbody tr {
+		transition: 0.15s;
+		&:hover {
+			// background-color: var(--theme-elevation-50);
+			background-color: #dfdfdf;
+		}
+	}
+}

@@ -67,6 +67,13 @@
 		"all": "All"
 	},
 
+	"error": {
+		"title": "Something went wrong",
+		"unavailable": "The site is temporarily unavailable",
+		"description": "An unexpected error occurred. Try again or return to the homepage.",
+		"tryAgain": "Try again"
+	},
+
 	"notFound": {
 		"title": "404 not found",
 		"homepage": "To homepage",

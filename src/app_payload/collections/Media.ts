@@ -1,4 +1,5 @@
 import type { CollectionConfig } from 'payload'
+import { revalidateFrontend } from '../utils/revalidateFrontend'
 
 export const Media: CollectionConfig = {
 	slug: 'media',
@@ -48,5 +49,9 @@ export const Media: CollectionConfig = {
 				width: 1920,
 			},
 		],
+	},
+	hooks: {
+		afterChange: [revalidateFrontend],
+		afterDelete: [revalidateFrontend],
 	},
 }

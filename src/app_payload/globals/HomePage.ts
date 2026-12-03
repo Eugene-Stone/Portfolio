@@ -7,6 +7,7 @@ import { generateSlugGlobal } from '../utils/slugify/generateSlug'
 import { Sections } from '../blocks/Sections'
 import { InfoField } from '../fields/InfoField'
 import { SpaceField } from '../fields/SpaceField'
+import { revalidateFrontend } from '../utils/revalidateFrontend'
 
 const collectionName = 'home'
 const slugSourceField = 'title'
@@ -95,5 +96,6 @@ export const HomePage: GlobalConfig = {
 	hooks: {
 		beforeValidate: [generateSlugGlobal(slugSourceField, collectionName)],
 		beforeChange: [publishedAtGlobal],
+		afterChange: [revalidateFrontend],
 	},
 }

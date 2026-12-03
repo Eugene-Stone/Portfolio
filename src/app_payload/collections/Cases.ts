@@ -6,6 +6,7 @@ import { generateSlug } from '../utils/slugify/generateSlug'
 import { htmlEditorField } from 'payload-html-editor'
 import { publishedAtCollection } from '../utils/publishedAt'
 import { InfoField } from '../fields/InfoField'
+import { revalidateFrontend } from '../utils/revalidateFrontend'
 
 const slugSourceField = 'title'
 const collectionName = 'cases'
@@ -110,6 +111,26 @@ export const Cases: CollectionConfig = {
 			],
 		},
 		{
+			type: 'row',
+			fields: [
+				{
+					name: 'link',
+					type: 'text',
+				},
+				{
+					name: 'isExternal',
+					type: 'checkbox',
+					defaultValue: false,
+					admin: {
+						style: {
+							marginTop: '2.6rem',
+						},
+					},
+				},
+			],
+		},
+
+		{
 			name: 'image',
 			type: 'upload',
 			relationTo: 'media',
@@ -151,5 +172,7 @@ export const Cases: CollectionConfig = {
 			},
 		],
 		beforeChange: [publishedAtCollection],
+		afterChange: [revalidateFrontend],
+		afterDelete: [revalidateFrontend],
 	},
 }

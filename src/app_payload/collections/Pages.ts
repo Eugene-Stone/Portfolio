@@ -6,6 +6,7 @@ import { publishedAtCollection } from '@/app_payload/utils/publishedAt'
 
 import { Sections } from '@/app_payload/blocks/Sections'
 import { InfoField } from '../fields/InfoField'
+import { revalidateFrontend } from '../utils/revalidateFrontend'
 
 const collectionName = 'pages'
 const slugSourceField = 'title'
@@ -80,5 +81,7 @@ export const Pages: CollectionConfig = {
 	hooks: {
 		beforeValidate: [generateSlug(slugSourceField, collectionName)],
 		beforeChange: [publishedAtCollection],
+		afterChange: [revalidateFrontend],
+		afterDelete: [revalidateFrontend],
 	},
 }

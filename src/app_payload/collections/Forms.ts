@@ -2,6 +2,7 @@ import type { CollectionConfig } from 'payload'
 
 import { formBlocks } from '@/app_payload/blocks/FormFields'
 import { slugField } from '../fields/slugField'
+import { revalidateFrontend } from '../utils/revalidateFrontend'
 
 const collectionName = 'forms'
 const slugSourceField = 'title'
@@ -66,4 +67,9 @@ export const Forms: CollectionConfig = {
 			blocks: formBlocks,
 		},
 	],
+
+	hooks: {
+		afterChange: [revalidateFrontend],
+		afterDelete: [revalidateFrontend],
+	},
 }

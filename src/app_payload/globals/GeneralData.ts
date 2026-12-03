@@ -2,6 +2,7 @@ import { GlobalConfig } from 'payload'
 import { LogoField } from '../fields/LogoField'
 import { Menu } from '../fields/Menu/Menu'
 import { ButtonFields } from '../fields/ButtonFields'
+import { revalidateFrontend } from '../utils/revalidateFrontend'
 
 export const GeneralData: GlobalConfig = {
 	slug: 'generalData', // required
@@ -237,4 +238,8 @@ export const GeneralData: GlobalConfig = {
 		// 	],
 		// },
 	],
+
+	hooks: {
+		afterChange: [revalidateFrontend],
+	},
 }

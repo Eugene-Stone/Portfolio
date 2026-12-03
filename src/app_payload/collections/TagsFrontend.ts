@@ -2,6 +2,7 @@ import { type CollectionConfig } from 'payload'
 
 import { slugField } from '@/app_payload/fields/slugField'
 import { generateSlug } from '../utils/slugify/generateSlug'
+import { revalidateFrontend } from '../utils/revalidateFrontend'
 
 const slugSourceField = 'title'
 const collectionName = 'tagsFrontend'
@@ -61,5 +62,7 @@ export const TagsFrontend: CollectionConfig = {
 
 	hooks: {
 		beforeValidate: [generateSlug(slugSourceField, collectionName)],
+		afterChange: [revalidateFrontend],
+		afterDelete: [revalidateFrontend],
 	},
 }

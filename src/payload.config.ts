@@ -38,6 +38,7 @@ import { FormRequests } from './app_payload/collections/FormRequests'
 
 export default buildConfig({
 	admin: {
+		theme: 'light', // Принудительно включает светлую тему и скрывает селектор выбора темы
 		user: Users.slug,
 		importMap: {
 			baseDir: path.resolve(dirname),

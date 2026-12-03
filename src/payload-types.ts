@@ -408,6 +408,8 @@ export interface Case {
           }
       )[]
     | null;
+  link?: string | null;
+  isExternal?: boolean | null;
   image?: (number | null) | Media;
   textHtml?: string | null;
   meta?: {
@@ -1008,6 +1010,8 @@ export interface CasesSelect<T extends boolean = true> {
   typeProject?: T;
   description?: T;
   tags?: T;
+  link?: T;
+  isExternal?: T;
   image?: T;
   textHtml?: T;
   meta?:
