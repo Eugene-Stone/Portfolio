@@ -1,0 +1,550 @@
+<!DOCTYPE html>
+<html lang="en" id="html" class="dark-theme ">
+
+
+<head>
+	<title>Raised - Main Page</title>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no">
+	<link rel="shortcut icon" href="web/img/favicon.png" type="image/x-icon">
+
+	<!-- <meta name="theme-color" content="#fff"> -->
+
+	<!-- You could even set different ones for light and dark theme if your website supports them: -->
+	<!-- <meta name="theme-color" content="#ecd96f" media="(prefers-color-scheme: light)"> -->
+	<!-- <meta name="theme-color" content="#0b3e05" media="(prefers-color-scheme: dark)"> -->
+
+
+	<style>
+		body:not(.page-loaded) * {
+			-webkit-transition: none !important;
+			-o-transition: none !important;
+			transition: none !important;
+		}
+
+		.preloader {
+			/*display: none;*/
+			position: fixed;
+			top: 0;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			background-color: #0A0E13;
+			z-index: 10000;
+			background-position: center;
+			background-size: 57px auto;
+			background-repeat: no-repeat;
+			background-image: url("web/img/favicon.png");
+		}
+	</style>
+</head>
+
+<body id="body">
+	<div id="preloader" class="preloader"></div>
+
+	<div class="inner-pages">
+		<div class="page-links">
+			<a href="index.html">Main</a>
+			<a href="inner-1.html">1 - Sign Up page Stage 1 1920 dark ver</a>
+			<button type="button" data-bs-toggle="modal" data-bs-target="#modal-registration-notice">2 - Pop-Up page Stage 1 1920 dark ver</button>
+			<a href="inner-2.html">3 - Dashboard page Stage 1 1920 dark ver</a>
+			<br>
+			<a href="text-page.html">Text page</a>
+			<a href="404-page.html">404 page</a>
+			<button type="button" data-bs-toggle="modal" data-bs-target="#exampleModal">Demo modal</button>
+		</div>
+	</div>
+
+	<div class="wrapper">
+		<header class="main-head">
+			<!-- justify-content-center -->
+
+			<div class="head-top ">
+				<div class="container">
+					<div class="head-line">
+						<div class="head-cell">
+							<div class="logo-wrap">
+								<a href="/" class="logo"><img src="web/img/logo.svg" alt="logo"></a>
+							</div>
+						</div>
+
+						<div class="head-cell">
+
+							<!-- Если пользователь авторизирован, добавить к HTML класс  .user-logined -->
+
+							<nav class="mnu-wrap">
+								<div class="main-mnu-inner">
+
+									<!-- Если не авторизован -->
+									<ul class="main-mnu">
+
+										<li><a href="#">Home</a></li>
+										<li><a href="#">Blog</a></li>
+
+									</ul>
+
+
+									<!-- После Авторизации -->
+									<div class="sidebar-inner">
+										<a href="#" class="profile-lnk">
+											<i class="profile-avatar" style="background-image: url(web/img/inner/profile.png);"></i>
+											<span>cryptopower@gmail.com</span>
+										</a>
+
+										<nav class="aside-nav">
+											<ul>
+												<li class="active"><a href="#">Dashboard</a></li>
+												<li>
+													<div class="soon-overlay"><span>Soon</span></div>
+													<a href="#">Wallet</a>
+												</li>
+												<li>
+													<div class="soon-overlay"><span>Soon</span></div>
+													<a href="#">Token sale events</a>
+												</li>
+												<li>
+													<div class="soon-overlay"><span>Soon</span></div>
+													<a href="#">Markets</a>
+												</li>
+												<li>
+													<div class="soon-overlay"><span>Soon</span></div>
+													<a href="#">Buy and sell</a>
+												</li>
+												<li>
+													<div class="soon-overlay"><span>Soon</span></div>
+													<a href="#">Spot trading</a>
+												</li>
+												<li>
+													<div class="soon-overlay"><span>Soon</span></div>
+													<a href="#">Account setting</a>
+												</li>
+											</ul>
+										</nav>
+
+										<div class="aside-bottom-lnks">
+											<ul>
+												<li><a href="#">Help Support</a></li>
+												<li><a href="#">Log out</a></li>
+											</ul>
+										</div>
+									</div>
+
+
+									<div class="head-profile-lnks">
+
+										<!-- Если не авторизован -->
+										<ul>
+											<li>
+												<a class="btn" href="#"><span>Sign Up</span></a>
+											</li>
+										</ul>
+
+
+										<!-- После Авторизации -->
+										<ul class="lnks-after-login">
+											<li>
+												<a href="#" class="profile-lnk">
+													<i class="profile-avatar" style="background-image: url(web/img/inner/profile.png);"></i>
+													<span>cryptopower@gmail.com</span>
+												</a>
+											</li>
+										</ul>
+
+									</div><!-- head-profile-lnks -->
+
+								</div><!-- main-mnu-inner -->
+							</nav>
+
+							<button class="toggle-btn"><span></span></button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header><!-- header END -->
+
+		<div class="layout">
+
+			<main class="home-wrap">
+
+				<div class="top-screen">
+					<div class="container">
+						<div class="top-screen-inner">
+							<div class="top-screen-txt">
+								<div class="top-screen-title">
+									<h1>RaisedX is a new <br>dive into early <br>token sale.</h1>
+
+									<div class="top-screen-image mobile">
+										<img src="web/img/inner/1.png" alt="image">
+									</div>
+
+									<div class="title-descr">
+										<p>Take your chance to invest in the best early-stage projects</p>
+									</div>
+
+									<div class="btn-wrap">
+										<a href="#" class="btn"><span>Get Started</span></a>
+									</div>
+								</div>
+							</div>
+							<div class="top-screen-image">
+								<img src="web/img/inner/1.png" alt="image">
+							</div>
+						</div>
+					</div>
+				</div><!-- top-screen -->
+
+
+				<section class="sect-service">
+					<div class="sect-inner">
+						<div class="container">
+							<div class="title-sect">
+								<h2 class="h3-title">Join the world’s biggest early public token sales community and partake in the crypto world’s best opportunities.</h2>
+							</div>
+
+							<div class="service-lst-box">
+								<div class="service-lst">
+									<div class="service-itm">
+										<div class="service-itm-inner">
+											<div class="service-itm-img">
+												<span class="cover-img">
+													<img class="base-img" src="web/img/_style/rectangle_service.png" alt="base"> <!-- Sets the proportions, do not change -->
+													<img class="main-img" src="web/img/inner/service/1.png" alt="image" title="image">
+												</span>
+											</div>
+											<div class="service-itm-txt">
+												<div class="service-itm-title">A refined list of the best early-stage projects in one place</div>
+											</div>
+										</div>
+									</div><!-- service-itm -->
+
+									<div class="service-itm">
+										<div class="service-itm-inner">
+											<div class="service-itm-img">
+												<span class="cover-img">
+													<img class="base-img" src="web/img/_style/rectangle_service.png" alt="base"> <!-- Sets the proportions, do not change -->
+													<img class="main-img" src="web/img/inner/service/2.png" alt="image" title="image">
+												</span>
+											</div>
+											<div class="service-itm-txt">
+												<div class="service-itm-title">Free and open participation with zero fees and no token holding requirement</div>
+											</div>
+										</div>
+									</div><!-- service-itm -->
+
+									<div class="service-itm">
+										<div class="service-itm-inner">
+											<div class="service-itm-img">
+												<span class="cover-img">
+													<img class="base-img" src="web/img/_style/rectangle_service.png" alt="base"> <!-- Sets the proportions, do not change -->
+													<img class="main-img" src="web/img/inner/service/3.png" alt="image" title="image">
+												</span>
+											</div>
+											<div class="service-itm-txt">
+												<div class="service-itm-title">Ultra-safe personal wallet to keep your assets</div>
+											</div>
+										</div>
+									</div><!-- service-itm -->
+
+									<div class="service-itm">
+										<div class="service-itm-inner">
+											<div class="service-itm-img">
+												<span class="cover-img">
+													<img class="base-img" src="web/img/_style/rectangle_service.png" alt="base"> <!-- Sets the proportions, do not change -->
+													<img class="main-img" src="web/img/inner/service/4.png" alt="image" title="image">
+												</span>
+											</div>
+											<div class="service-itm-txt">
+												<div class="service-itm-title">In-built CEX to trade new and old tokens with other users</div>
+											</div>
+										</div>
+									</div><!-- service-itm -->
+								</div><!-- service-lst -->
+
+								<div class="btn-more-wrap">
+									<a href="#" class="btn transp"><span>Learn More</span></a>
+								</div>
+							</div><!-- service-lst-box -->
+
+						</div>
+					</div>
+				</section><!-- section -->
+
+
+				<section class="sect-invest">
+					<div class="sect-inner">
+						<div class="container">
+							<div class="title-sect">
+								<div class="title-line">
+									<div class="cell">
+										<div class="title-img">
+											<img src="web/img/inner/2.png" alt="image">
+										</div>
+									</div>
+									<div class="cell">
+										<h2 class="h2-title">How to invest in the next big token sale on RaisedX?</h2>
+									</div>
+								</div>
+							</div>
+
+							<div class="steps-lst-box">
+								<div class="steps-lst">
+									<div class="steps-itm">
+										<div class="steps-itm-inner">
+											<div class="steps-itm-ic">
+												<img src="web/img/_style/step-arrow.svg" alt="image step">
+											</div>
+											<div class="steps-itm-txt">
+												<div class="steps-itm-title">
+													<span class="step-number">1.</span>
+													<span>Register</span>
+												</div>
+											</div>
+										</div>
+									</div><!-- steps-itm -->
+
+									<div class="steps-itm">
+										<div class="steps-itm-inner">
+											<div class="steps-itm-ic">
+												<img src="web/img/_style/step-arrow.svg" alt="image step">
+											</div>
+											<div class="steps-itm-txt">
+												<div class="steps-itm-title">
+													<span class="step-number">2.</span>
+													<span>Verify your account</span>
+												</div>
+											</div>
+										</div>
+									</div><!-- steps-itm -->
+
+									<div class="steps-itm">
+										<div class="steps-itm-inner">
+											<div class="steps-itm-ic">
+												<img src="web/img/_style/step-arrow.svg" alt="image step">
+											</div>
+											<div class="steps-itm-txt">
+												<div class="steps-itm-title">
+													<span class="step-number">3.</span>
+													<span>Choose your <br>preferred project</span>
+												</div>
+											</div>
+										</div>
+									</div><!-- steps-itm -->
+
+									<div class="steps-itm">
+										<div class="steps-itm-inner">
+											<div class="steps-itm-ic">
+												<img src="web/img/_style/step-arrow.svg" alt="image step">
+											</div>
+											<div class="steps-itm-txt">
+												<div class="steps-itm-title">
+													<span class="step-number">4.</span>
+													<span>Participate in the <br>lottery</span>
+												</div>
+											</div>
+										</div>
+									</div><!-- steps-itm -->
+
+									<div class="steps-itm">
+										<div class="steps-itm-inner">
+											<div class="steps-itm-ic">
+												<img src="web/img/_style/step-arrow.svg" alt="image step">
+											</div>
+											<div class="steps-itm-txt">
+												<div class="steps-itm-title">
+													<span class="step-number">5.</span>
+													<span>Get your token</span>
+												</div>
+											</div>
+										</div>
+									</div><!-- steps-itm -->
+
+									<div class="steps-itm">
+										<div class="steps-itm-inner">
+											<div class="steps-itm-ic">
+												<img src="web/img/_style/step-arrow.svg" alt="image step">
+											</div>
+											<div class="steps-itm-txt">
+												<div class="steps-itm-title">
+													<span class="step-number">6.</span>
+													<span>Trade & Hold</span>
+												</div>
+											</div>
+										</div>
+									</div><!-- steps-itm -->
+								</div><!-- steps-lst -->
+
+								<div class="btn-more-wrap">
+									<a href="#" class="btn"><span>Get Started!</span></a>
+								</div>
+							</div><!-- steps-lst-box -->
+
+						</div>
+					</div>
+				</section><!-- section -->
+
+			</main><!-- home-wrap END -->
+
+		</div><!-- layout -->
+
+		<footer class="main-foot">
+			<div class="container">
+				<div class="row align-items-center">
+					<div class="col-lg-3">
+						<a href="/" class="logo"><img src="web/img/logo.svg" alt="logo"></a>
+						<div class="copyright">Copyright © 2022 RaisedX</div>
+					</div>
+					<div class="col-lg-6 col-xl-7">
+						<nav class="foot-nav">
+							<ul>
+								<li><a href="#">Privacy</a></li>
+								<li><a href="#">Terms</a></li>
+								<li><a href="#">Legal</a></li>
+								<li><a href="#">Blog</a></li>
+							</ul>
+						</nav>
+					</div>
+					<div class="col-lg-3 col-xl-2">
+						<div class="soc-wrap">
+							<div class="soc-lst">
+								<a href="#" class="soc-btn" style="background-image: url(web/img/_style/_svg/_social/tg.svg);"></a>
+								<a href="#" class="soc-btn" style="background-image: url(web/img/_style/_svg/_social/tw.svg);"></a>
+								<a href="#" class="soc-btn" style="background-image: url(web/img/_style/_svg/_social/discord.svg);"></a>
+								<a href="#" class="soc-btn" style="background-image: url(web/img/_style/_svg/_social/in.svg);"></a>
+								<a href="#" class="soc-btn" style="background-image: url(web/img/_style/_svg/_social/bxl_medium.svg);"></a>
+							</div>
+						</div>
+						<div class="copyright mobile">Copyright © 2022 RaisedX</div>
+					</div>
+				</div>
+			</div>
+		</footer><!-- footer END -->
+
+		<div class="modal-set">
+			<!-- Button trigger modal -->
+			<!-- <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#exampleModal">Launch demo modal</button> -->
+
+			<!-- Modal -->
+			<div class="modal fade" id="exampleModal" tabindex="-1" aria-hidden="true">
+
+				<!-- Vertically centered scrollable modal -->
+				<!-- <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable"> </div> -->
+
+				<div class="modal-dialog">
+					<div class="modal-content">
+						<div class="modal-header">
+							<!-- <h5 class="modal-title">Modal title</h5> -->
+							<button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+						</div>
+
+						<div class="modal-body">
+
+							<div class="modal-title">
+								<h3>Modal_Title</h3>
+								<div class="title-descr">Modal_Title_Descr</div>
+							</div>
+
+							<div class="modal-txt">
+								<div class="cust-inp">
+									<input type="text" placeholder="placeholder">
+								</div>
+								<br>
+								<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Inventore vel fuga neque qui, architecto rem tempora laborum, corporis dolor modi veniam aliquam, esse ea praesentium voluptas fugit veritatis, nobis quae.</p>
+							</div>
+
+						</div>
+
+						<div class="modal-footer">
+							<button type="button" class="btn btn-secondary" data-bs-dismiss="modal">
+								<span>Close</span>
+							</button>
+							<button type="button" class="btn btn-primary">
+								<span>Save changes</span>
+							</button>
+						</div>
+					</div>
+				</div>
+			</div><!-- Modal END -->
+
+
+
+
+
+
+
+			<!-- modal-registration-notice -->
+			<div class="modal fade modal-registration-notice" id="modal-registration-notice" tabindex="-1" aria-hidden="true">
+
+				<!-- Vertically centered scrollable modal -->
+				<div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+					<div class="modal-content">
+						<div class="modal-body">
+
+							<div class="reg-modal-notice">
+								<div class="reg-notice-image">
+									<img src="web/img/_style/reg-successful.png" alt="image">
+								</div>
+
+								<div class="reg-notice-txt">
+									<div class="title-wrap">
+										<h4>The last step before your account is ready. We sent a confirmation email, please verify your account.</h4>
+									</div>
+
+									<div class="btn-wrap">
+										<button type="button" class="btn big" data-bs-dismiss="modal">
+											<span>Close</span>
+										</button>
+									</div>
+								</div>
+							</div><!-- reg-modal-notice -->
+
+						</div>
+					</div>
+				</div>
+			</div><!-- Modal END -->
+
+
+
+
+
+
+
+
+
+		</div><!-- modal-set END -->
+
+		<div class="loaded"></div>
+		<div class="btn-top"></div>
+	</div><!-- wrapper END -->
+
+
+
+
+	<!-- Libs styles -->
+	<link rel="stylesheet" href="web/libs/bootstrap-5.1.3/css/bootstrap.min.css">
+
+	<link rel="stylesheet" href="web/libs/slick-1.8.1/slick/slick.css">
+	<link rel="stylesheet" href="web/libs/select2-4.0.12/dist/css/select2.min.css">
+	<link rel="stylesheet" href="web/libs/fancybox-v3.5.7/dist/jquery.fancybox.min.css">
+	<link rel="stylesheet" href="web/libs/cust-scrollbar/jquery.mCustomScrollbar.min.css">
+
+	<!-- Main styles -->
+	<link rel="stylesheet" href="web/css/style.css">
+	<link rel="stylesheet" href="web/css/fixes_css.css">
+
+
+	<!-- Scripts -->
+	<script src="web/libs/bootstrap-5.1.3/js/bootstrap.bundle.min.js" defer></script>
+
+	<script src="web/libs/jquery-3.3.1/jquery-3.3.1.min.js" defer></script>
+	<script src="web/libs/jquery-3.3.1/jquery-migrate.min.js" defer></script>
+	<script src="web/libs/bowser-master/src/bowser.min.js" defer></script>
+	<script src="web/libs/slick-1.8.1/slick/slick.min.js" defer></script>
+	<script src="web/libs/cust-scrollbar/jquery.mCustomScrollbar.min.js" defer></script>
+	<script src="web/libs/select2-4.0.12/dist/js/select2.min.js" defer></script>
+	<script src="web/libs/fancybox-v3.5.7/dist/jquery.fancybox.min.js" defer></script>
+
+	<script src="web/js/app.js" defer></script>
+</body>
+
+</html>

@@ -1,0 +1,159 @@
+/* Large Devices, Wide Screens */
+@media only screen and (max-width: 1200px) {
+  .why-top-block {
+    padding-bottom: 40px;
+  }
+  .sect-2-descr,
+  .sect-2-video-box {
+    margin-bottom: 40px;
+    float: none;
+    width: 100%;
+  }
+  .sect-2-video-box {
+    margin-bottom: 0;
+    text-align: center;
+  }
+}
+
+/* Medium Devices, Desktops */
+@media only screen and (max-width: 992px) {
+  .service-item {
+    text-align: center;
+  }
+  .service-item:nth-child(2n) {
+    padding-left: 0;
+  }
+  .service-item .img-wrap {
+    margin: auto;
+    margin-bottom: 30px;
+    display: block;
+  }
+  .call-2-act .btn-accent {
+    font-size: 21px;
+  }
+  .news-text .img-wrap,
+  .news-text .text-wrap {
+    float: none;
+    width: 100%;
+  }
+  .news-text .text-wrap {
+    padding: 25px 15px;
+  }
+}
+
+@media only screen and (max-width: 815px) {
+  .sect-3 .map-wrap {
+    display: none;
+  }
+  .sect-3 .map-img {
+    display: inline-block;
+    width: 100%;
+    height: auto;
+    margin-bottom: 30px;
+  }
+}
+
+/* Small Devices, Tablets */
+@media only screen and (max-width: 768px) {
+  .sect-1 {
+    padding-top: 50px;
+  }
+  .services-wrap {
+    margin-bottom: 25px;
+  }
+  .service-item {
+    width: 100%;
+  }
+  .why-us-item {
+    float: none;
+    width: 100%;
+    text-align: center;
+  }
+  .call-2-act .call-text {
+    width: 100%;
+    margin-bottom: 25px;
+  }
+  .call-2-act .call-text h2 {
+    line-height: 1.25em;
+  }
+  .call-2-act .button-wrap {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media only screen and (max-width: 640px) {
+  .video_yb {
+    width: 460px;
+    height: 260px;
+  }
+  .proj-item {
+    padding: 10px;
+  }
+  .proj-name-box,
+  .proj-price-box {
+    width: 49% !important;
+  }
+  .proj-name-box .proj-name,
+  .proj-price-box .proj-name {
+    font-size: 17px;
+  }
+  .proj-price-box {
+    padding-left: 15px;
+  }
+  .proj-descr {
+    margin-top: 30px;
+    width: 99%;
+  }
+}
+
+@media only screen and (max-width: 535px) {
+  .sect-3 h2 {
+    line-height: 1.7em;
+  }
+  .sect-3 h2::before {
+    bottom: 31px;
+    left: 0px;
+  }
+}
+
+/* Extra Small Devices, Phones */
+@media only screen and (max-width: 480px) {
+  .cat-item {
+    margin: 0 40px 10px;
+    display: block;
+    text-align: left;
+  }
+  .video_yb {
+    width: 260px;
+    height: 150px;
+  }
+  .main-city > img {
+    width: 100px;
+  }
+}
+
+@media only screen and (max-width: 381px) {
+  .sect-5 h2 {
+    line-height: 1.7em;
+  }
+  .sect-5 h2::before {
+    bottom: 31px;
+    left: 0px;
+  }
+}
+
+@media only screen and (min-width: 816px) {
+  .map-img {
+    display: none;
+  }
+}
+
+@media only screen and (min-width: 100px) {
+  .container,
+  .container-s {
+    -webkit-box-shadow: none;
+       -moz-box-shadow: none;
+            box-shadow: none;
+  }
+}

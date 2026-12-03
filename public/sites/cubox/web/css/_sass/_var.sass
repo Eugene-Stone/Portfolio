@@ -1,0 +1,863 @@
+@import "_reset"
+//@import "_libs"
+@import "_icons"
+@import "_btns"
+
+
+.hidden
+	display: none !important
+
+.inner-pages
+	position: fixed
+	z-index: 5000
+	top: 15%
+	left: 0
+	display: inline-block
+	height: 62px
+	width: 35px
+	overflow: hidden
+	background-image: url("../img/_style/_svg/inner_pages.svg")
+	background-repeat: no-repeat
+	background-position: center
+	background-size: contain
+
+	&:hover
+		overflow: visible
+		.page-links
+			opacity: 1
+
+.page-links
+	padding: 10px
+	background-color: #fff
+	color: #000
+	font-size: 16px
+	border: 1px solid #ccc
+	position: absolute
+	top: 0
+	left: 100%
+	transition: .3s
+	opacity: 0
+	min-height: 100%
+	white-space: nowrap
+	max-height: 85vh
+	overflow-y: auto
+	a
+		display: block
+		padding: 3px
+		margin: 0 0 5px
+		line-height: 1.2em
+		&:hover
+			color: blue
+
+
+
+// Image styles
+
+
+//<span class="img-inner-box" style="background-image: url();">
+//	<img src="web/img/_style/rectangle.png" alt=""><!-- dont change this image -->
+//	<img class="main-img" src="" alt="" title="">
+//</span>
+
+//background-color: transparentize($color, .15)
+
+.img-inner-box
+	position: relative
+	display: block
+	text-decoration: none !important
+	border: none !important
+	width: 100%
+	overflow: hidden
+	background-size: cover
+	background-position: center
+	background-repeat: no-repeat
+		
+	transform: scale(1)
+	-webkit-backface-visibility: hidden
+	-moz-backface-visibility: hidden
+	-ms-backface-visibility: hidden
+	//transition: .3s ease all
+
+	img
+		position: relative
+		z-index: 1
+		display: block
+		width: 100% !important
+		height: auto !important
+		opacity: 0
+
+	.main-img
+		position: absolute
+		left: 0
+		top: 0
+		width: 100%
+		z-index: 2
+		opacity: 0
+
+
+// body =============================
+
+body
+	position: relative
+	min-width: 320px
+	font-family: 'RalewayLight', sans-serif
+	font-size: 18px
+	line-height: 1.2
+	font-weight: normal
+
+	//text-align: justify
+
+	color: $text
+	-webkit-text-size-adjust: none
+	-webkit-font-smoothing: antialiased
+	-moz-osx-font-smoothing: grayscale
+	-moz-font-smoothing: grayscale
+	//background-color: $bgc
+	//background-color: $main
+
+	&.dark-page
+		.home-wrap
+			background-color: $bgc
+			color: $accent
+			background-image: url("../img/_style/_icons/bg-lines.svg")
+			background-repeat: no-repeat
+			background-position: center top 330px
+			background-size: 100% auto
+			padding-bottom: 140px
+
+			*
+				border-color: $accent
+				color: $accent
+				&::placeholder
+					color: $accent
+
+			.mCSB_scrollTools
+				.mCSB_dragger_bar
+					background-color: #fff !important
+
+
+			.txt-box
+				ul
+					li
+						&::before
+							background-color: #fff
+
+
+
+
+
+.row
+	margin-left: -10px
+	margin-right: -10px
+
+.container
+	padding-left: 10px
+	padding-right: 10px
+
+.col, .col-1, .col-10, .col-11, .col-12, .col-2, .col-3, .col-4, .col-5, .col-6, .col-7, .col-8, .col-9, .col-auto, .col-lg, .col-lg-1, .col-lg-10, .col-lg-11, .col-lg-12, .col-lg-2, .col-lg-3, .col-lg-4, .col-lg-5, .col-lg-6, .col-lg-7, .col-lg-8, .col-lg-9, .col-lg-auto, .col-md, .col-md-1, .col-md-10, .col-md-11, .col-md-12, .col-md-2, .col-md-3, .col-md-4, .col-md-5, .col-md-6, .col-md-7, .col-md-8, .col-md-9, .col-md-auto, .col-sm, .col-sm-1, .col-sm-10, .col-sm-11, .col-sm-12, .col-sm-2, .col-sm-3, .col-sm-4, .col-sm-5, .col-sm-6, .col-sm-7, .col-sm-8, .col-sm-9, .col-sm-auto, .col-xl, .col-xl-1, .col-xl-10, .col-xl-11, .col-xl-12, .col-xl-2, .col-xl-3, .col-xl-4, .col-xl-5, .col-xl-6, .col-xl-7, .col-xl-8, .col-xl-9, .col-xl-auto
+	padding-left: 10px
+	padding-right: 10px
+
+
+
+body
+	overflow-x: hidden
+.wrapper
+	display: table
+	min-height: 100vh
+	width: 100%
+	//min-width: 320px
+.layout
+	min-height: 300px
+	display: table-row
+	height: 100%
+.home-wrap
+	display: table-cell
+	max-width: 320px
+	padding-bottom: 50px
+
+.page-wrap
+	@extend .home-wrap
+
+
+
+
+
+
+
+
+// Custom scrollbar
+.height-limit
+	max-height: 145px
+
+.wrapper.mCustomScrollbar
+	max-height: 100vh
+	> .mCustomScrollBox
+		> .mCSB_container
+			min-height: 100vh
+			display: flex
+			flex-direction: column
+			//overflow: hidden
+
+.mCSB_inside
+	> .mCSB_container
+		margin: 0 !important
+
+.int-expl
+	.wrapper.mCustomScrollbar
+		> .mCustomScrollBox
+			> .mCSB_container
+				display: block
+
+
+
+
+
+.mCustomScrollBox
+	margin-right: -10px
+	padding-right: 10px
+	max-width: calc(100% + 10px)
+
+.mCSB_scrollTools
+	opacity: 1
+	.mCSB_draggerContainer
+		margin: 0 !important
+
+	.mCSB_draggerRail
+		opacity: 0
+
+	.mCSB_buttonUp,
+	.mCSB_buttonDown
+		background-color: red
+		display: none !important
+
+	
+	.mCSB_dragger
+		overflow: hidden
+		width: 10px
+		height: 10px !important
+		min-height: 10px !important
+		right: 0
+
+	.mCSB_dragger_bar
+		opacity: 1 !important
+		background-color: $main !important
+		width: 10px !important
+		height: 10px !important
+		border-radius: 0 !important
+
+
+// Custom scrollbar END
+
+
+
+
+// Custom Tabs ========
+
+
+
+.wrap-tabs
+
+.tabs__content
+	margin: 0 auto
+	height: 0
+	opacity: 0
+	overflow: hidden
+	transition: .3s
+	&.active
+		padding: 0
+		height: auto
+		opacity: 1
+		overflow: visible
+
+
+.tabs__caption-wrap
+	text-align: center
+	margin: 0 auto 20px
+	position: relative
+	line-height: 1em
+
+
+
+.tabs__caption
+	display: flex
+	justify-content: center
+	line-height: 1em
+	> li
+		cursor: pointer
+		user-select: none
+
+
+
+
+.show-tabs__content-btn
+	display: none
+	cursor: pointer
+
+.tabs-nav
+	display: none
+
+.tab-left,
+.tab-right
+	position: absolute
+	top: 0
+	display: block
+	width: 40px
+	height: 40px
+	cursor: pointer
+	background-repeat: no-repeat
+	background-position: center
+	background-size: 10px 20px
+	filter: brightness(0)
+	opacity: .5
+	&:hover
+		filter: brightness(100%)
+		opacity: 1
+
+.tab-left
+	left: 0
+	background-image: url("../img/_style/_svg/arr_l.svg")
+.tab-right
+	right: 0
+	background-image: url("../img/_style/_svg/arr_r.svg")
+
+
+@media only screen and (max-width : 576px)
+	.tabs-nav
+		display: block
+
+	.tabs__caption-wrap
+		padding: 0 40px
+		margin: 0 -15px 40px
+
+	.tabs__caption
+		width: 100%
+		position: relative
+		min-height: 40px
+		> li
+			position: absolute
+			left: 0
+			top: 0
+			width: 100%
+			height: 0
+			overflow: hidden
+			margin: 0
+			> a,
+			> span
+				display: flex
+				align-items: center
+				justify-content: center
+
+			&.active
+				height: auto
+
+
+// Custom Tabs ======== END
+
+
+
+
+// parallax
+.parallax-box
+	min-height: 300px
+	background-position: 50% 0
+	background-repeat: no-repeat
+	background-size: cover
+	transform: translate3d(0,0,0)
+	transition-property: background-position
+	//transition: 0s linear
+	transition: .1s linear
+
+.fancybox-content
+	cursor: pointer !important
+
+.fancy-photo
+	display: block
+
+
+
+
+
+
+
+
+
+
+
+
+
+// cust-accordion
+.cust-accordion
+	padding: 25px 0
+	display: block
+	> .accord-li
+		display: block
+		overflow: hidden
+		&.open-start
+			.accord-content
+				display: block
+
+.accord-btn
+	display: flex
+	align-items: center
+	justify-content: space-between
+	padding: 7px 35px 5px
+	//font-family: "", sans-serif
+	font-size: 25px
+	line-height: 1.15em
+	text-transform: uppercase
+	min-height: 60px
+	cursor: pointer
+	transition: .2s
+	color: $accent
+	border-bottom: 1px solid $main
+
+	.arr-dn-ic
+		height: 12px
+		width: 24px
+		min-width: 24px
+		background-image: url("../img/_style/_svg/arr_dn.svg")
+		margin-top: -3px
+
+	&.on
+		background-color: $main
+		color: #fff
+		.arr-dn-ic
+			filter: brightness(0) invert(100%)
+			transform: rotate(180deg)
+
+
+.accord-content
+	display: none
+
+.accord-content-inner
+	padding: 35px
+
+
+
+
+
+// Cust-inp
+.cust-inp
+	display: block
+	padding: 0
+	margin: 0
+	input
+		appearance: none
+		border-radius: 0
+		display: block
+		padding: 0
+		width: 100%
+		height: 32px
+		font-family: "RalewayRegular", sans-serif
+		font-size: 14px
+		line-height: 1
+		//line-height: 50px
+		border: none
+		border-bottom: 1px solid $main
+		transition: .3s
+		color: $text
+		background-color: transparent
+		&::placeholder
+			transition: .3s
+			color: #000
+		&:focus
+			//border-color: $main
+			&::placeholder
+				opacity: 0
+
+
+
+
+// Cust-textarea
+.cust-textarea
+	display: block
+	padding: 0
+	margin: 0
+	textarea
+		appearance: none
+		border-radius: 0
+		display: block
+		padding: 8px 0 0
+		width: 100%
+		height: 32px
+		font-family: "RalewayRegular", sans-serif
+		font-size: 14px
+		border: none
+		border-bottom: 1px solid $main
+		transition: .3s
+		color: $text
+		background-color: transparent
+		resize: none
+		&::placeholder
+			transition: .3s
+			color: $text
+		&:focus
+			//border-color: $main
+			&::placeholder
+				opacity: 0
+
+
+.btn-send
+	appearance: none
+	border: none
+	background-color: transparent
+	cursor: pointer
+	transition: .2s
+	width: 38px
+	height: 38px
+	background-color: #fff
+	background-image: url("../img/_style/_icons/direct-2.png")
+	background-repeat: no-repeat
+	background-size: contain
+	background-position: center
+	transition: .2s
+	&:hover
+		opacity: .85
+
+
+
+
+
+
+// cust checkbox
+.check-lst
+	color: inherit
+	.cust-check
+		+ .cust-check
+			margin-left: 40px
+
+.cust-check
+	position: relative
+	display: inline-flex
+	cursor: pointer
+	user-select: none
+	input
+		position: absolute
+		z-index: -1
+		width: 0
+		height: 0
+		opacity: 0
+		&:checked
+			~ .check-ic
+				background-image: url("../img/_style/_svg/check.svg")
+
+
+
+.check-ic
+	display: block
+	width: 24px
+	height: 24px
+	min-width: 24px
+	border: 1px solid $bdc
+	background-repeat: no-repeat
+	background-position: center
+	background-size: contain
+
+.check-title
+	display: block
+	padding-top: 4px
+	padding-left: 10px
+	font-size: 14px
+	a
+		text-decoration: underline
+
+
+.radio-lst
+	@extend .check-lst
+
+.cust-radio
+	@extend .cust-check
+	input
+		&:checked
+			~ .check-ic
+				background-image: none
+				&::before
+					content: ''
+					display: block
+					position: absolute
+					left: 50%
+					top: 50%
+					margin-left: -5px
+					margin-top: -5px
+
+					width: 10px
+					height: 10px
+					border-radius: 10em
+					background-color: $text
+
+.radio-ic
+	@extend .check-ic
+	position: relative
+	border-radius: 10em
+
+.radio-title
+	@extend .check-title
+
+
+
+
+
+// uploud-doc
+.uploud-doc
+	position: relative
+	display: flex
+
+.upload-title
+	margin-right: 35px
+
+
+.uploud-input
+	position: absolute
+	z-index: -1
+	opacity: 0
+	width: 0
+	height: 0
+	overflow: hidden
+
+.uploud-txt-btn
+	color: $main
+	cursor: pointer
+	user-select: none
+	transition: .2s
+	&:hover
+		color: $text
+	span
+		display: inline-block
+		vertical-align: middle
+
+	.upload-ic
+		margin-right: 10px
+		margin-top: -1px
+
+
+
+
+
+
+
+
+
+// Cust-sel
+.cust-sel
+	display: block
+	padding: 0
+	margin: 0
+	//margin-bottom: 15px
+	position: relative
+	.select2
+		width: 100% !important
+		display: block
+		position: relative
+		.selection
+			//display: block
+			display: table
+			width: 100%
+
+		.select2-selection__placeholder
+			//color: #999
+			color: #000
+
+		//&.select2-container--below
+		&.select2-container--above
+			~ .select2-container
+				.select2-dropdown
+					border-bottom-left-radius: 0 !important
+					border-bottom-right-radius: 0 !important
+					border-top-left-radius: 25px
+					border-top-right-radius: 25px
+					border-top: 1px solid $bdc
+					border-bottom: none
+
+		&.select2-container--open
+			z-index: 9999
+			.select2-selection__arrow
+				transform: rotate(180deg)
+
+
+			.select2-selection
+				border-color: $main !important
+				&.select2-selection--multiple
+					&::after
+						transform: rotate(180deg)
+
+			~ .select2-container
+				.select2-dropdown
+					margin-top: 0
+
+	.select2-selection
+		height: auto
+		border-radius: 0
+		border: none !important
+		border-bottom: 1px solid #000 !important
+		cursor: pointer
+		width: 100%
+
+		// display: flex
+		// align-items: center
+		// min-height: 50px
+		// padding: 5px 50px 5px 20px
+
+		display: table-cell
+		vertical-align: middle
+		height: 32px
+		font-family: "RalewayRegular", sans-serif
+		font-size: 14px
+		padding: 6px 40px 4px 0
+
+		&.select2-selection--multiple
+			//padding-top: 1px
+			&::after
+				content: ''
+				display: block
+				position: absolute
+				width: 20px
+				top: 1px
+				right: 1px
+				bottom: 1px
+				background-image: url("../img/_style/_svg/arr_dn.svg")
+				background-size: 16px 12px
+				background-repeat: no-repeat
+				background-position: center
+				transition: .3s
+
+			.select2-search--inline
+				line-height: 0
+				.select2-search__field
+					margin-top: 0 !important
+					padding-top: 10px
+					line-height: 0
+		.select2-selection__choice
+			margin-top: 7px
+			margin-right: 7px
+
+
+	.select2-search__field
+		margin-top: 4px !important
+		cursor: pointer
+
+	.select2-selection__rendered
+		padding: 0 !important
+		line-height: inherit !important
+		color: inherit !important
+
+	.select2-selection__arrow
+		height: auto !important
+		width: 20px !important
+		bottom: 1px
+		background-image: url("../img/_style/_svg/arr_dn.svg")
+		background-size: 16px 12px
+		background-repeat: no-repeat
+		background-position: center
+		transition: .3s
+		b
+			display: none
+
+
+	.select2-dropdown
+		border: 1px solid $bdc
+		border-top: none
+		margin-top: -15px
+		transition: .3s margin
+
+	.select2-results__options
+		max-height: 300px !important
+
+	.select2-results__option
+		font-size: 14px
+		padding: 6px 10px
+		border-bottom: 1px solid #eee
+		transition: .25s
+		background-color: #fff !important
+		color: $text !important
+		&:last-child
+			border-bottom: none
+		&:hover
+			background-color: $main !important
+			color: #fff !important
+
+		&[aria-selected$="true"]
+			background-color: #eee !important
+			&:hover
+				cursor: default
+				color: $text !important
+
+
+
+
+
+
+
+
+
+
+// breadcrumbs
+
+
+
+
+
+// modal
+.modal
+	padding-left: 15px !important
+	padding-right: 15px !important
+
+	.modal-dialog
+		margin-left: auto !important
+		margin-right: auto !important
+	.modal-content
+
+	.modal-content
+		// border: none
+		// border-radius: 0
+
+
+	.sect-discuss
+		margin-top: 60px
+
+
+.modal-top
+	height: 65px
+	position: relative
+	.close
+		position: absolute
+		z-index: 10
+		top: 50%
+		margin-top: -15px
+		right: 0
+		appearance: none
+		border: none
+		background-color: transparent
+		display: inline-block
+		width: 30px
+		height: 30px
+		background-image: url("../img/_style/_svg/close.svg")
+		background-repeat: no-repeat
+		background-position: center
+		background-size: contain
+		cursor: pointer
+		outline: none !important
+		background-size: 20px
+		opacity: 1
+		&:hover
+			opacity: .75
+
+.modal-body
+	text-align: center
+
+.modal-title
+	margin-bottom: 25px
+
+
+.modal-big
+	padding: 0 !important
+
+	.modal-dialog
+		max-width: none
+		margin: 0
+
+	.modal-content
+		border-radius: 0
+		border: none
+		padding-bottom: 100px
+

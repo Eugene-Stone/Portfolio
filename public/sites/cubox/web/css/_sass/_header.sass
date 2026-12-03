@@ -1,0 +1,164 @@
+@import "_var"
+
+/* ================= Header ================= */
+
+/*============= hover-dropdown =============*/
+.hover-dropdown
+	overflow: hidden
+	position: relative
+	z-index: 9999
+	//display: block
+	display: inline-flex
+
+	&.hover
+		overflow: visible
+		z-index: 99999
+
+		.arr-dn-ic
+			transform: rotate(180deg)
+
+
+.hover-dropdown-btn
+	cursor: default
+	user-select: none
+	white-space: nowrap
+	span
+		display: inline-block
+		vertical-align: middle
+
+
+
+.hover-dropdown-box
+	position: absolute
+	top: 100%
+	left: 50%
+	transform: translate(-50%,0)
+	min-width: 100%
+	line-height: 1em
+	transition: .5s ease
+	margin-top: -5px
+	opacity: 0
+	max-height: 0
+	overflow: hidden
+
+	ul
+		//background-color: #fff
+		white-space: nowrap
+		color: $text
+
+	a
+
+.hover
+	.hover-dropdown-box
+		margin-top: 0
+		opacity: 1
+		overflow: visible
+		max-height: none
+/*============= hover-dropdown END =============*/
+
+
+
+
+
+.main-head
+	color: inherit
+	height: 50px
+
+.inner-head
+	@extend .main-head
+
+.head-top
+	//box-shadow: 0 0 10px 1px rgba(0,0,0,.05)
+	position: fixed
+	z-index: 999
+	left: 0
+	top: 0
+	width: 100%
+	min-width: 320px
+	background-color: #fff
+
+
+.head-line
+	display: flex
+	justify-content: space-between
+	align-items: center
+	//position: relative
+
+.head-cell
+	display: flex
+	align-items: center
+	// &:nth-child(2)
+	// 	flex: 1
+
+.logo
+	display: block
+	width: 185px
+	img
+		display: block
+		width: 100%
+
+
+.mnu-wrap
+	display: flex
+	align-items: center
+	width: 100%
+
+	.btn
+		font-size: 14px
+
+.main-mnu
+	flex: 1
+	display: flex
+	align-items: center
+	justify-content: center
+	font-family: "RalewayRegular", sans-serif
+	font-size: 14px
+	color: $main
+	padding-left: 50px
+	padding-right: 50px
+	flex-wrap: wrap
+
+	> li
+		margin-right: 80px
+		&:last-child
+			margin-right: 0
+		
+		&.active
+			opacity: .75
+
+
+.btn-sub-mnu
+	appearance: none
+	border: none
+	background-color: transparent
+	outline: none !important
+
+.head-sett
+	> li
+		margin-left: 25px
+
+	+ .toggle-btn
+		margin-left: 25px
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

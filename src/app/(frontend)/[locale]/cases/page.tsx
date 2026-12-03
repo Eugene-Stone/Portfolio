@@ -61,7 +61,7 @@ export default async function Page({ params }: PageProps) {
 			)}
 
 			<main id="main">
-				<section className="page-hero">
+				<section className="page-hero page-hero--projects">
 					<div className="container">
 						<h1 className="page-hero__title reveal">{heroTitle}</h1>
 						<p
@@ -75,9 +75,14 @@ export default async function Page({ params }: PageProps) {
 							allLabel={allLabel}
 						>
 							{cases.map((caseItem, caseIndex) => {
+								if (caseItem._status === 'draft') return null
+
 								const category = getRelationItem<CasesCategory>(caseItem.typeProject)
 								const tags = getRelationItems<TagsFrontend | TagsBackend>(caseItem.tags)
 								const image = imageObj(caseItem.image)
+
+								const caseUrl = caseItem.link ? caseItem.link : `/${locale}/cases/${caseItem.slug}`
+								const target = caseItem.link ? '_blank' : '_self'
 
 								return (
 									<article
@@ -92,15 +97,12 @@ export default async function Page({ params }: PageProps) {
 												: undefined
 										}
 									>
-										<Link
-											className="project-card__media"
-											href={`/${locale}/cases/${caseItem.slug}`}
-										>
+										<Link className="project-card__media" href={caseUrl} target={target}>
 											<Image
 												src={image.url}
-												alt={image.alt}
-												width={720}
-												height={520}
+												alt={caseItem.title}
+												width={382}
+												height={287}
 												loading="lazy"
 											/>
 											{category?.title && (
@@ -109,7 +111,9 @@ export default async function Page({ params }: PageProps) {
 										</Link>
 										<div className="project-card__body">
 											<h3 className="project-card__title">
-												<Link href={`/${locale}/cases/${caseItem.slug}`}>{caseItem.title}</Link>
+												<Link href={caseUrl} target={target}>
+													{caseItem.title}
+												</Link>
 											</h3>
 											<p className="project-card__text">{caseItem.description}</p>
 											{tags.length > 0 && (

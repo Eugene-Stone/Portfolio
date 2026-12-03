@@ -37,23 +37,31 @@ export default async function Cases({ locale, dict, data }: PropsSection<'cases'
 				{casesList && (
 					<div className="grid grid--3 grid--gap">
 						{casesList.map((caseItem, i) => {
+							// console.log('caseItem', caseItem)
+							if (caseItem._status === 'draft') return null
+
 							const type = getRelationItem(caseItem.typeProject)
 							const tags = getRelationItems(caseItem.tags)
 
+							const caseUrl = caseItem.link ? caseItem.link : `/${locale}/cases/${caseItem.slug}`
+							const target = caseItem.link ? '_blank' : '_self'
+
 							return (
 								<article key={i} className="project-card reveal">
-									<a className="project-card__media" href={`/${locale}/cases/${caseItem.slug}`}>
+									<Link className="project-card__media" href={caseUrl} target={target}>
 										<Image
 											src={imageObj(caseItem.image).url}
-											alt={imageObj(caseItem.image).alt}
-											width={720}
-											height={520}
+											alt={caseItem.title}
+											width={382}
+											height={287}
 										/>
 										<span className="project-card__badge">{type && type.title}</span>
-									</a>
+									</Link>
 									<div className="project-card__body">
 										<h3 className="project-card__title">
-											<a href="project.html">{caseItem.title}</a>
+											<Link href={caseUrl} target={target}>
+												{caseItem.title}
+											</Link>
 										</h3>
 										<p className="project-card__text">{caseItem.description}</p>
 										{tags && (

@@ -1,0 +1,135 @@
+{% extends "_inc/_layout.twig" %}
+{% set title = "Page Title" %} {# {{ title }} #}
+{% set foot_img_src = "/img/foot-img.jpg" %} {# {{ title }} #}
+
+{# {% set lnk_active_1 = "active" %} #} {# {{ lnk_active_1 }} #}
+
+
+{% block page %}
+
+<main class="page-wrap">
+
+	<div class="container">
+		<div class="img-gallery-wrap">
+			<div class="img-gallery">
+				<div class="slide">
+					<img src="web/img/home/1.png" alt="image">
+				</div>
+				<div class="slide">
+					<img src="web/img/home/2.png" alt="image">
+				</div>
+				<div class="slide">
+					<img src="web/img/home/3.png" alt="image">
+				</div>
+			</div>
+
+			<div class="slide-controls">
+				<div class="dots-nav"></div>
+				<div class="slider-nav"></div>
+			</div>
+		</div>
+
+
+		<br>
+		<br>
+
+		<div class="height-limit">
+			<div class="row">
+				<div class="col-xl-4">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint quisquam quis, fugiat ex enim perspiciatis facere. Nostrum, eligendi voluptatibus quo? Dolorem, nisi numquam adipisci velit optio quasi assumenda molestias quia! Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint quisquam quis, fugiat ex enim perspiciatis facere. Nostrum, eligendi voluptatibus quo? Dolorem, nisi numquam adipisci velit optio quasi assumenda molestias quia!</div>
+				<div class="col-xl-4">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Accusamus omnis repudiandae sequi placeat deleniti molestias perferendis quam ratione iste explicabo, qui illo aperiam corrupti. Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint quisquam quis, fugiat ex enim perspiciatis facere. Nostrum, eligendi voluptatibus quo? Dolorem, nisi numquam adipisci velit optio quasi assumenda molestias quia! Incidunt ipsa, ad! Eligendi, quam optio.</div>
+				<div class="col-xl-4">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Natus veniam unde totam id excepturi, soluta nobis delectus a maxime iste architecto corrupti Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sint quisquam quis, fugiat ex enim perspiciatis facere. Nostrum, eligendi voluptatibus quo? Dolorem, nisi numquam adipisci velit optio quasi assumenda molestias quia! beatae recusandae enim laborum ipsam, dolorem necessitatibus consequatur?</div>
+			</div>
+		</div>
+
+
+
+		<br>
+		<br>
+
+		<div class="cust-inp">
+			<input type="text" placeholder="Input">
+		</div>
+
+		<br>
+
+		<div class="cust-inp">
+			<input type="password" placeholder="Input">
+		</div>
+
+		<br>
+
+		<div class="cust-textarea">
+			<textarea placeholder="Textarea"></textarea>
+		</div>
+
+		<br>
+
+		<div class="cust-sel">
+			<select>
+				<option value="1">Select-1</option>
+				<option value="2">Select-2</option>
+				<option value="3">Select-3</option>
+			</select>
+		</div>
+
+		<br>
+
+		<div class="cust-sel">
+			<select data-placeholder="Select placeholder">
+				<option></option> <!-- должно быть пустым -->
+				<option value="1">Select-1</option>
+				<option value="2">Select-2</option>
+				<option value="3">Select-3</option>
+			</select>
+		</div>
+
+		<br>
+		<br>
+
+		<div class="check-lst">
+			<label class="cust-check">
+				<input type="checkbox">
+				<span class="check-ic"></span>
+				<span class="check-title">Herr</span>
+			</label>
+			<label class="cust-check">
+				<input type="checkbox">
+				<span class="check-ic"></span>
+				<span class="check-title">Frau</span>
+			</label>
+		</div>
+
+		<br>
+
+		<div class="radio-lst">
+			<label class="cust-radio">
+				<input name="cust_radio" type="radio" checked>
+				<span class="radio-ic"></span>
+				<span class="radio-title">Herr</span>
+			</label>
+			<label class="cust-radio">
+				<input name="cust_radio" type="radio">
+				<span class="radio-ic"></span>
+				<span class="radio-title">Frau</span>
+			</label>
+		</div>
+
+		<br>
+		<br>
+
+		<div class="btn-wrap">
+			<a href="#" class="btn">Button</a>
+			<br>
+			<br>
+			<button class="btn">Button</button>
+			<br>
+			<br>
+			<button class="btn" data-toggle="modal" data-target="#example-modal">Button Modal</button>
+		</div>
+		<br>
+
+	</div>
+
+</main><!-- page-wrap END -->
+
+{% endblock %}

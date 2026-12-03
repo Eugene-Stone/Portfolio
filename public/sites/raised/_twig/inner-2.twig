@@ -1,0 +1,103 @@
+{% extends "_inc/_layout-2.twig" %}
+{% set title = "Dashboard page Stage 1 1920 dark" %} {# {{ title }} #}
+{% set foot_img_src = "img/foot-img.jpg" %} {# {{ title }} #}
+
+{% set lnk_active_1 = "user-logined" %} {# {{ lnk_active_1 }} #}
+
+
+{% block page %}
+
+<main class="page-wrap">
+
+	<section class="sect-dashboard">
+		<div class="sect-inner">
+			<div class="container">
+
+				<div class="content-with-aside">
+
+					<aside class="sidebar">
+						<div class="sidebar-inner">
+							<nav class="aside-nav">
+								<ul>
+									<li class="active"><a href="#">Dashboard</a></li>
+									<li>
+										<div class="soon-overlay"><span>Soon</span></div>
+										<a href="#">Wallet</a>
+									</li>
+									<li>
+										<div class="soon-overlay"><span>Soon</span></div>
+										<a href="#">Token sale events</a>
+									</li>
+									<li>
+										<div class="soon-overlay"><span>Soon</span></div>
+										<a href="#">Markets</a>
+									</li>
+									<li>
+										<div class="soon-overlay"><span>Soon</span></div>
+										<a href="#">Buy and sell</a>
+									</li>
+									<li>
+										<div class="soon-overlay"><span>Soon</span></div>
+										<a href="#">Spot trading</a>
+									</li>
+									<li>
+										<div class="soon-overlay"><span>Soon</span></div>
+										<a href="#">Account setting</a>
+									</li>
+								</ul>
+							</nav>
+
+							<div class="aside-bottom-lnks">
+								<ul>
+									<li><a href="#">Help Support</a></li>
+									<li><a href="#">Log out</a></li>
+								</ul>
+							</div>
+						</div>
+					</aside><!-- sidebar -->
+
+
+					<div class="content">
+						<div class="title-sect">
+							<h1 class="h3-title">Dashboard</h1>
+						</div>
+
+						<div class="dashboard-box-itm">
+							<div class="coming-soon">
+								<img src="web/img/inner/dashboard.png" alt="image">
+
+								<img src="web/img/inner/dashboard-mobile.png" class="mobile" alt="image">
+							</div>
+						</div><!-- dashboard-box-itm -->
+
+						<div class="dashboard-box-itm upcoming-box">
+							<div class="title-wrap">
+								<h5>Upcoming token sale events</h5>
+							</div>
+
+							<div class="coming-soon">
+								<img src="web/img/inner/upcoming-1.png" alt="image">
+
+								<img src="web/img/inner/upcoming-1-mobile.png" class="mobile" alt="image">
+							</div>
+						</div><!-- dashboard-box-itm -->
+
+						<div class="dashboard-box-itm markets-box">
+							<div class="coming-soon">
+								<img src="web/img/inner/upcoming-2.png" alt="image">
+
+								<img src="web/img/inner/upcoming-2-mobile.png" class="mobile" alt="image">
+							</div>
+						</div><!-- dashboard-box-itm -->
+
+					</div><!-- content -->
+
+				</div><!-- content-with-aside -->
+
+			</div>
+		</div>
+	</section><!-- section -->
+
+</main><!-- page-wrap END -->
+
+{% endblock %}

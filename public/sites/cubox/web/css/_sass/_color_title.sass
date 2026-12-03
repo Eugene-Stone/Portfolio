@@ -1,0 +1,162 @@
+@import "_fonts"
+
+// The Variables Styles
+$main: #000
+$accent: #fff
+$title: #000
+$text: #000
+$bgc: #222222
+$bdc: #e5e5e5
+
+$main_2: var(--main_2)
+// body
+// 	background-color: $main_2
+
+
+
+// .page-title
+// 	text-align: center
+// 	padding: 20px 0 18px
+// 	margin-bottom: 35px
+// 	position: relative
+// 	&::after
+// 		content: ""
+// 		display: block
+// 		position: absolute
+// 		width: 60px
+// 		height: 2px
+// 		background-color: $main
+// 		left: 50%
+// 		bottom: 0
+// 		transform: translate(-50%,0)
+
+
+
+.title-wrap
+	position: relative
+	padding: 0
+	margin: 0 auto 25px
+	display: block
+	text-align: center
+
+
+// .title-descr
+// 	font-family: "LoraRegular", sans-serif
+// 	font-size: 15px
+// 	font-style: italic
+// 	line-height: 1.45em
+// 	color: #7f7f7f
+
+
+.h1-title,
+.h2-title,
+.h3-title
+	display: block
+	font-family: "RalewayLight", sans-serif
+	font-weight: normal
+	text-transform: uppercase
+
+.h1-title
+	font-size: 64px
+	line-height: 1.171875
+
+.h2-title
+	font-size: 48px
+	line-height: 1.16666666667
+
+.h3-title
+	font-size: 27px
+	line-height: 1.15
+
+
+.txt-box
+	font-family: "RalewayThin", sans-serif
+	text-align: justify
+	big
+		font-size: 18px
+	p,
+	ul,
+	ol,
+	img,
+	table
+		margin-bottom: 20px
+
+	img
+		display: block
+		max-width: 100%
+		width: auto !important
+		height: auto !important
+
+	ol
+		padding-left: 20px
+		li
+			list-style-type: decimal
+
+	ul
+		li
+			position: relative
+			padding-left: 10px
+			padding-top: 5px
+			margin-bottom: 25px
+
+			&:last-child
+				margin-bottom: 0
+
+			&::before
+				content: ''
+				display: block
+				position: absolute
+				left: 0
+				top: 0
+				width: 9px
+				height: 9px
+				background-color: #333
+
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6
+		&:not([class])
+			display: block
+			font-weight: normal
+			margin-bottom: 25px
+
+	h1
+		font-size: 40px
+	h2
+		font-size: 35px
+	h3
+		font-size: 25px
+	h4
+		font-size: 22px
+	h5
+		font-size: 20px
+	h6
+		font-size: 20px
+
+.half-line
+	display: flex
+	flex-wrap: wrap
+	margin-left: -20px
+	margin-right: -20px
+	.half
+		width: 50%
+		padding-left: 20px
+		padding-right: 20px
+
+
+
+.txt-box-limit
+	@extend .txt-box
+	padding: 20px 0 25px
+	border-top: 1px solid #000
+	border-bottom: 1px solid #000
+	font-size: 14px
+	
+	.mCustomScrollBox
+		padding-left: 20px
+		padding-right: 30px
+
+

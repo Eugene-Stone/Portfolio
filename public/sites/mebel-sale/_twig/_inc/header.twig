@@ -1,0 +1,103 @@
+{# {% include "header.twig" %} #}
+
+<div class="container">
+	<div class="head-inner">
+		<div class="head-top">
+			<div class="head-line">
+				<div class="head-cell">
+					<div class="chang-lang">
+						<ul>
+							<li class="active"><a href="#">Русский</a></li>
+							<li><a href="#">Українська</a></li>
+						</ul>
+					</div>
+				</div>
+
+				<div class="head-cell">
+					<nav class="head-nav">
+						<ul>
+							<li><a href="#">О нас</a></li>
+							<li><a href="#">Оплата</a></li>
+							<li><a href="#">Доставка</a></li>
+							<li><a href="#">Контакты</a></li>
+							<li class="accent"><a href="#">Акции</a></li>
+						</ul>
+					</nav>
+				</div>
+
+				<div class="head-cell">
+					<div class="phones-set">
+						<ul>
+							<li>
+								<a href="tel:+38 (098) 420-11-44">
+									<i class="operator-ic" style="background-image: url(img/_style/_icons/kyivstar-icon.png);"></i>
+									<span>+38 (098) 420-11-44</span>
+								</a>
+							</li>
+							<li>
+								<a href="tel:+38 (050) 420-11-44">
+									<i class="operator-ic" style="background-image: url(img/_style/_icons/Vodafone_icon.png);"></i>
+									<span>+38 (050) 420-11-44</span>
+								</a>
+							</li>
+							<li>
+								<a href="tel:+38 (063) 420-11-44">
+									<i class="operator-ic" style="background-image: url(img/_style/_icons/life.png);"></i>
+									<span>+38 (063) 420-11-44</span>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div><!-- head-top END -->
+
+		<div class="head-middle">
+			<div class="head-line">
+				<div class="head-cell">
+					<div class="toggle-btn"><span></span></div>
+					<a href="#" class="catalog-lnk">Все <br>товары</a>
+				</div>
+
+				<div class="head-cell">
+					<div class="logo-wrap">
+						<a href="/" class="logo"><img src="img/logo.svg" alt="logo"></a>
+					</div>
+
+					<div class="head-srch">
+						<div class="cust-sel">
+							<select>
+								<option value="1">Искать везде</option>
+								<option value="2">Select-2</option>
+								<option value="3">Select-3</option>
+							</select>
+						</div>
+						<div class="cust-inp">
+							<input type="text" placeholder="Что вы хотите найти?">
+						</div>
+						<a href="#" class="btn-srch">Найти</a>
+					</div><!-- head-srch END -->
+				</div>
+
+				<div class="head-cell">
+					<div class="head-btns">
+						<ul>
+							<li>
+								<a href="#" class="btn-callback">
+									<span>Перезвоните мне</span>
+								</a>
+							</li>
+							<li>
+								<a href="#" class="btn-cart">
+									<span>В корзине <br><em>0 товаров - 0 грн.</em></span>
+								</a>
+							</li>
+						</ul>
+					</div>
+				</div>
+			</div>
+		</div><!-- head-middle END -->
+		
+		{% include "menu-main.twig" %}
+	</div>
+</div>

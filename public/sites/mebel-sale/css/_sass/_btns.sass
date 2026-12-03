@@ -1,0 +1,192 @@
+@import "_reset"
+
+.btn-wrap
+	text-align: center
+
+
+// button
+// 	&.btn
+// 		padding: 13px 20px 10px
+
+.btn
+	text-decoration: none !important
+	box-shadow: none !important
+	outline: none !important
+	cursor: pointer
+	appearance: none
+	background-color: transparent
+	text-align: center
+	display: inline-block
+	padding: 16px 15px 20px
+	height: 60px
+	border: 2px solid $main
+	color: $main
+	font-size: 16px
+	line-height: 1.45em
+	font-weight: bold
+	min-width: 150px
+	transition: .3s
+
+	&:hover
+		color: #fff
+		background-color: $main
+
+	&:active
+		opacity: .8
+
+
+.btn-srch
+	@extend .btn
+	background-color: $main
+	color: #fff
+	background-image: url("../img/_style/_svg/search-white.svg")
+	background-repeat: no-repeat
+	background-position: left 20px center
+	background-size: 20px auto
+	min-width: 130px
+	padding: 16px 15px 20px 50px
+	&:hover
+		opacity: .75
+	&:active
+		opacity: 1
+
+.btn-callback
+	@extend .btn
+	font-size: 14px
+	line-height: 1.65em
+	padding: 16px 15px 20px 50px
+	background-image: url("../img/_style/_svg/phone.svg")
+	background-repeat: no-repeat
+	background-position: left 20px center
+	background-size: 20px auto
+	min-width: 210px
+	&:hover
+		background-image: url("../img/_style/_svg/phone-white.svg")
+
+
+.btn-buy
+	display: inline-block
+	text-align: center
+	background-color: $accent
+	min-width: 125px
+	color: #fff
+	font-weight: bold
+	padding: 9px 5px
+	&:hover
+		text-decoration: none
+		color: #fff
+		background-color: $main
+	&:active
+		opacity: .75
+
+	span
+		display: inline-block
+		vertical-align: middle
+	.cart-ic
+		margin-right: 5px
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+.btn-dn
+	position: absolute
+	z-index: 10
+	bottom: 30px
+	left: 50%
+	transform: translate(-50%,0)
+	background-color: $main
+	cursor: pointer
+	transition: .3s
+	&:hover
+		background-color: darken($main, 10%)
+
+
+.btn-top
+	position: fixed
+	z-index: 555
+	right: 50px
+	bottom: 40px
+	width: 80px
+	height: 80px
+	border-radius: 10em
+	background-color: $dark
+	cursor: pointer
+	transition: .3s
+	background-image: url("../img/_style/_svg/arr_up-white.svg")
+	background-position: center
+	background-repeat: no-repeat
+	background-size: 27px auto
+	
+	opacity: 0
+	&.on
+		opacity: 1
+
+	&:hover
+		background-color: $main
+
+
+
+// Button Drop Down Menu
+.toggle-btn
+	display: inline-block
+	vertical-align: middle
+	position: relative
+	z-index: 1
+	text-align: center
+	text-decoration: none
+	width: 30px
+	height: 30px
+	z-index: 10
+	cursor: pointer
+	//background-color: pink
+	transition: .5s ease all
+	span
+		position: relative
+		top: 50%
+		margin-top: -1px
+		display: block
+		width: 100%
+		height: 4px
+		background-color: #9d9ea6
+		transition: 0.5s
+		backface-visibility: hidden
+		&::after,
+		&::before
+			content: ""
+			position: absolute
+			left: 0
+			top: -10px
+			width: 100%
+			height: 4px
+			background-color: #9d9ea6
+			//transition: 0.3s
+			transition: .5s ease all
+			backface-visibility: hidden
+		&:after
+			top: 10px
+
+
+	&.on
+		transform: rotate(90deg)
+
+		span
+			background-color: transparent !important
+			&::before
+				width: 32px
+				transform: rotate(45deg) translate(7px, 7px)
+				//background-color: $bdc
+			&::after
+				width: 32px
+				transform: rotate(-45deg) translate(7px, -7px)
+				//background-color: $bdc
+// Button DropDown Menu END

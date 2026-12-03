@@ -2,6 +2,7 @@ export type RelationItem = {
 	id: number | string
 	slug?: string | null
 	title?: string | null
+	_status?: ('draft' | 'published') | null
 }
 
 // Для одного поля типа typeProject: { relationTo, value: { id, slug, title } | number }

@@ -55,7 +55,7 @@ export const TagsBackend: CollectionConfig = {
 		{
 			name: 'title',
 			type: 'text',
-			localized: true,
+			// localized: true,
 			required: true,
 		},
 	],

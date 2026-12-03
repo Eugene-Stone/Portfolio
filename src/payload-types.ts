@@ -395,7 +395,7 @@ export interface Case {
     relationTo: 'casesCategory';
     value: number | CasesCategory;
   } | null;
-  description: string;
+  description?: string | null;
   tags?:
     | (
         | {

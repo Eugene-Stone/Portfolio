@@ -3,6 +3,9 @@
 	padding: 64px 0 40px;
 	text-align: center;
 }
+.page-hero--projects {
+	padding-bottom: 64px;
+}
 
 .page-hero__title {
 	font-size: clamp(32px, 5vw, 54px);

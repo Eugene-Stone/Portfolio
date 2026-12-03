@@ -1,0 +1,85 @@
+
+<!-- Если пользователь авторизирован, добавить к HTML класс  .user-logined -->
+
+<nav class="mnu-wrap">
+	<div class="main-mnu-inner">
+
+		<!-- Если не авторизован -->
+		<ul class="main-mnu">
+
+			<li><a href="#">Home</a></li>
+			<li><a href="#">Blog</a></li>
+
+		</ul>
+
+
+		<!-- После Авторизации -->
+		<div class="sidebar-inner">
+			<a href="#" class="profile-lnk">
+				<i class="profile-avatar" style="background-image: url(web/img/inner/profile.png);"></i>
+				<span>cryptopower@gmail.com</span>
+			</a>
+
+			<nav class="aside-nav">
+				<ul>
+					<li class="active"><a href="#">Dashboard</a></li>
+					<li>
+						<div class="soon-overlay"><span>Soon</span></div>
+						<a href="#">Wallet</a>
+					</li>
+					<li>
+						<div class="soon-overlay"><span>Soon</span></div>
+						<a href="#">Token sale events</a>
+					</li>
+					<li>
+						<div class="soon-overlay"><span>Soon</span></div>
+						<a href="#">Markets</a>
+					</li>
+					<li>
+						<div class="soon-overlay"><span>Soon</span></div>
+						<a href="#">Buy and sell</a>
+					</li>
+					<li>
+						<div class="soon-overlay"><span>Soon</span></div>
+						<a href="#">Spot trading</a>
+					</li>
+					<li>
+						<div class="soon-overlay"><span>Soon</span></div>
+						<a href="#">Account setting</a>
+					</li>
+				</ul>
+			</nav>
+
+			<div class="aside-bottom-lnks">
+				<ul>
+					<li><a href="#">Help Support</a></li>
+					<li><a href="#">Log out</a></li>
+				</ul>
+			</div>
+		</div>
+
+
+		<div class="head-profile-lnks">
+
+			<!-- Если не авторизован -->
+			<ul>
+				<li>
+					<a class="btn" href="#"><span>Sign Up</span></a>
+				</li>
+			</ul>
+
+
+			<!-- После Авторизации -->
+			<ul class="lnks-after-login">
+				<li>
+					<a href="#" class="profile-lnk">
+						<i class="profile-avatar" style="background-image: url(web/img/inner/profile.png);"></i>
+						<span>cryptopower@gmail.com</span>
+					</a>
+				</li>
+			</ul>
+
+		</div><!-- head-profile-lnks -->
+
+	</div><!-- main-mnu-inner -->
+</nav>

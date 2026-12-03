@@ -1,0 +1,556 @@
+@import "_header"
+
+
+// Main Styles =========================
+.home-slider-wrap
+	position: relative
+
+.slick-arrow
+	position: absolute
+	top: 50%
+	transform: translate(0,-50%)
+	z-index: 10
+	width: 40px
+	height: 40px
+	background-color: $main
+	// background-color: $main-root
+	cursor: pointer
+	transition: .3s background-color
+	background-position: center
+	background-repeat: no-repeat
+	background-size: 25px
+	overflow: hidden
+	color: transparent
+	border: none
+	outline: none !important
+	&:hover
+		opacity: .75
+
+.slick-prev
+	left: 0
+.slick-next
+	right: 0
+
+
+
+
+
+.btn
+	// background: linear-gradient(45deg, #213a73 25%, #1f709d)
+	// -webkit-background-clip: text
+	// -webkit-text-fill-color: transparent
+	// filter: drop-shadow(0px 2px 2px rgba(10, 14, 19, 0.08))
+
+	// background-image: linear-gradient(95.06deg, #6542DF 27.99%, #1CD6F4 92.78%)
+
+	// border-image-slice: 1
+	// border-image-source: linear-gradient(to left, #743ad5, #d53a9d)
+
+
+
+
+
+.top-screen
+	padding: 75px 0
+
+.top-screen-inner
+	display: flex
+	align-items: center
+	justify-content: space-between
+
+.top-screen-txt
+	h1
+		color: #fff
+		-webkit-text-stroke: 2px $stroke
+		text-stroke: 2px $stroke
+		// font-size: 50px
+
+
+.top-screen-title
+	flex: 1
+	padding-right: 30px
+
+	.title-descr
+
+	.btn-wrap
+		margin-top: 40px
+
+
+
+.top-screen-image
+	width: 460px
+	min-width: 460px
+	img
+		display: block
+		width: 100%
+		height: auto
+	&.mobile
+		display: none
+
+
+.sect-service
+	background-image: url("../img/_style/bg-lines.png")
+	background-repeat: no-repeat
+	background-position: center
+	background-size: 100% auto
+
+
+	.title-sect
+
+	.service-lst-box
+		padding-top: 5px
+
+
+.service-lst-box
+	// margin-top: 5px
+
+.btn-more-wrap
+	margin-top: 25px
+	text-align: center
+
+
+.service-lst
+	display: flex
+	justify-content: center
+	flex-wrap: wrap
+	margin-left: -15px
+	margin-right: -15px
+
+.service-itm
+	width: 25%
+	min-width: 25%
+	padding: 0 15px 30px
+
+
+.service-itm-inner
+	background-color: $bgc_2
+	border-radius: 15px
+	// border: 0.1px solid $main
+	box-shadow: 3px 3px 2px rgba(101, 66, 223, 0.15)
+	padding-top: 10px
+	height: 100%
+
+.service-itm-img
+	.cover-img
+		background-color: transparent
+
+.service-itm-txt
+	padding: 20px 5px
+	text-align: center
+
+
+
+.sect-invest
+	.title-line
+		align-items: center
+		margin-bottom: 75px
+
+		color: #fff
+		-webkit-text-stroke: 1px $stroke
+		text-stroke: 1px $stroke
+		> .cell
+			&:first-child
+				flex: 1
+				text-align: center
+				max-width: 50%
+
+			&:nth-child(2)
+				text-align: right
+				width: 500px
+				min-width: 500px
+				width: 40%
+				min-width: 40%
+.title-img
+	width: 100%
+	max-width: 438px
+	margin-left: auto
+	margin-right: auto
+	img
+		display: block
+		width: 100%
+
+
+.steps-lst-box
+.steps-lst
+	margin-left: -15px
+	margin-right: -15px
+	display: flex
+	flex-wrap: wrap
+
+.steps-itm
+	width: 16.6666666666%
+	min-width: 16.6666666666%
+	padding-left: 15px
+	padding-right: 15px
+	text-align: center
+	margin-bottom: 30px
+
+.steps-itm-inner
+.steps-itm-ic
+	width: 100%
+	max-width: 160px
+	margin-left: auto
+	margin-right: auto
+	img
+		display: block
+		width: 100%
+		height: auto
+
+.steps-itm-txt
+	padding-top: 35px
+.steps-itm-title
+	.step-number
+		display: none
+
+
+
+
+.sect-registration
+
+.reg-line-box
+	display: flex
+	align-items: center
+	flex-direction: row-reverse
+	justify-content: space-between
+
+.reg-img-cell
+	flex: 1
+	padding-left: 75px
+
+.reg-img
+	max-width: 300px
+	margin-left: auto
+	margin-right: auto
+	img
+		display: block
+		width: 100%
+		height: auto
+
+
+.reg-txt-cell
+	width: 770px
+	width: 60%
+	min-width: 60%
+
+
+.reg-form-wrap
+	background-color: $bgc_2
+	box-shadow: 3px 3px 2px rgba(28, 214, 244, 0.15)
+	border-radius: 15px
+	padding: 70px 75px
+
+.reg-form
+	.btn-wrap
+		text-align: center
+
+
+.title-form
+	margin-bottom: 50px
+	h1,
+	h2,
+	h3,
+	h4
+		text-align: center
+	.title-descr
+		font-size: 20px
+
+.fields-box
+	.field-itm
+		margin-bottom: 50px
+		// > .cust-check
+		// 	margin-top: -100px !important
+	
+		&.field-checkbox
+			margin-top: -15px
+
+
+.form-bottom-notice
+	text-align: center
+	font-size: 14px
+	margin-top: 30px
+	p
+		margin-bottom: 30px
+		&:last-child
+			margin-bottom: 0
+
+	a
+		text-decoration: none
+		&:hover
+			background-image: linear-gradient(to right, #6542DF, #1CD6F4)
+			-webkit-background-clip: text
+			-webkit-text-fill-color: transparent
+			background-clip: text
+			text-fill-color: transparent
+
+
+
+.modal-registration-notice
+	.modal-dialog
+		max-width: 1030px
+
+	.modal-content
+
+	.modal-body
+		padding: 0
+
+
+.reg-modal-notice
+	padding: 70px 75px
+	text-align: center
+
+.reg-notice-image
+	max-width: 220px
+	margin: 0 auto
+	img
+		display: block
+		width: 100%
+		height: auto
+
+
+.reg-notice-txt
+	margin-top: 40px
+
+	.title-wrap
+		margin-bottom: 40px
+
+	.btn-wrap
+
+
+
+
+
+.sect-dashboard
+	padding-top: 0 !important
+
+	.title-sect
+		text-align: left
+		h3
+			color: #fff
+			-webkit-text-stroke: 1px $stroke
+			text-stroke: 1px $stroke
+
+	.title-wrap
+		margin-bottom: 30px
+
+
+
+.content-with-aside
+	display: flex
+	align-items: flex-start
+
+	> .sidebar
+		width: 280px
+		min-width: 280px
+		box-shadow: 3px 3px 2px rgba(101, 66, 223, 0.15)
+
+	> .content
+		flex: 1
+		padding-left: 50px
+		padding-top: 50px
+
+.sidebar-inner
+	padding-top: 70px
+	padding-bottom: 60px
+	padding-right: 20px
+
+.aside-nav
+	+ .aside-bottom-lnks
+		margin-top: 120px
+
+	li
+		position: relative
+		margin-bottom: 30px
+		&:last-child
+			margin-bottom: 0
+
+		&.active
+			font-family: "CircularStdBold", sans-serif
+			a
+				background-image: linear-gradient(to right, #6542DF, #1CD6F4)
+				-webkit-background-clip: text
+				-webkit-text-fill-color: transparent
+				background-clip: text
+				text-fill-color: transparent
+
+	a
+		text-decoration: none
+		&:hover
+			background-image: linear-gradient(to right, #6542DF, #1CD6F4)
+			-webkit-background-clip: text
+			-webkit-text-fill-color: transparent
+			background-clip: text
+			text-fill-color: transparent
+	
+	.soon-overlay
+		position: absolute
+		z-index: 2
+		left: 0
+		top: 0
+		bottom: 0
+		padding-top: 1px
+		width: 100%
+		display: flex
+		align-items: center
+		justify-content: flex-end
+		font-size: 12px
+		color: #848689
+		+ a
+			color: #848689
+
+
+
+.aside-bottom-lnks
+	@extend .aside-nav
+
+
+.dashboard-box-itm
+	margin-bottom: 50px
+	&:last-child
+		margin-bottom: 0
+
+	&.upcoming-box
+
+
+
+.coming-soon
+	+ .coming-soon
+		margin-top: 40px
+
+	img
+		display: block
+		width: 100%
+		height: auto
+		&.mobile
+			display: none
+
+
+
+.title-wrap
+
+.coming-soon
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Footer ================================
+.main-foot
+	color: inherit
+	background-color: $bgc_2
+	border-top: 1px solid $bdc
+	padding: 75px 0
+
+	.logo
+		width: 100%
+		max-width: 300px
+	
+	.copyright
+		margin-top: 30px
+
+	.soc-wrap
+		margin-left: -7px
+		margin-right: -7px
+		text-align: right
+		.soc-lst
+			float: right
+
+
+
+.copyright
+	font-size: 14px
+	&.mobile
+		display: none
+
+.foot-nav
+	font-family: "CircularStdBold", sans-serif
+	font-size: 16px
+	ul
+		display: flex
+		justify-content: center
+		margin-left: -30px
+		margin-right: -30px
+		width: calc(100% + 60px)
+	li
+		margin: 0 30px
+	a
+		text-decoration: none
+
+.soc-wrap
+	@extend .clearfix
+
+.soc-lst
+
+.soc-btn
+	display: inline-block
+	vertical-align: middle
+	margin: 5px
+	width: 24px
+	height: 24px
+	background-repeat: no-repeat
+	background-size: contain
+	background-position: center
+	transition: none
+	&:hover
+		filter: brightness(0) invert(100%)
+
+
+
+.inner-foot
+	@extend .main-foot
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* ========================== Media Queries ========================== */
+@import "_media"

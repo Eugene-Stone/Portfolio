@@ -32,6 +32,9 @@ export const Cases: CollectionConfig = {
 		typeProject: true,
 		tags: true,
 		image: true,
+		link: true,
+		isExternal: true,
+		_status: true,
 	},
 
 	access: {
@@ -94,7 +97,7 @@ export const Cases: CollectionConfig = {
 					name: 'description',
 					type: 'textarea',
 					localized: true,
-					required: true,
+					// required: true,
 					admin: {
 						width: '50%',
 					},

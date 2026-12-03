@@ -1,0 +1,626 @@
+<!DOCTYPE html>
+<html lang="en">
+
+
+<head>
+	<title>Cubox</title>
+	<meta charset="utf-8">
+	<meta http-equiv="X-UA-Compatible" content="IE=edge">
+	<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no">
+	<link rel="shortcut icon" href="web/img/favicon.png" type="image/x-icon">
+
+
+
+	<style>
+		:root {
+			--main_2: blue;
+		}
+
+		body:not(.page-loaded) * {
+			-webkit-transition: none !important;
+			-o-transition: none !important;
+			transition: none !important;
+		}
+
+		.preloader {
+			/*display: none;*/
+			position: fixed;
+			top: 0;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			background-color: #fff;
+			z-index: 10000;
+			background-position: center;
+			background-size: 57px auto;
+			background-repeat: no-repeat;
+			background-image: url("web/img/favicon.png");
+		}
+	</style>
+</head>
+
+<body class="dark-page">
+	<div class="preloader"></div>
+
+	<div class="inner-pages">
+		<div class="page-links">
+			<a href="index.html">Main</a>
+			<a href="inner-1.html">Портфолио</a>
+			<a href="inner-2.html">Портфолио внутренняя</a>
+			<a href="inner-3.html">Будем на связи</a>
+			<a href="inner-4.html">Блог</a>
+			<a href="inner-5.html">Блог внутренняя</a>
+			<a href="inner-6.html">Отзывы</a>
+			<a href="inner-7.html">Услуги</a>
+			<a href="inner-8.html">Услуги внутренняя</a>
+			<a href="inner-9.html">Команда</a>
+
+			<br>
+			<a href="_work-pieces.html">_work-pieces</a>
+		</div>
+	</div>
+
+	<div class="wrapper">
+		<header class="main-head">
+			<div class="head-top ">
+				<div class="container">
+					<div class="head-line">
+						<div class="head-cell">
+							<div class="logo-wrap">
+								<a href="/" class="logo"><img src="web/img/logo.svg" alt="logo"></a>
+							</div>
+						</div>
+
+						<div class="head-cell">
+							<nav class="mnu-wrap">
+								<ul class="main-mnu">
+
+									<li class="active"><a href="#">Команда</a></li>
+									<li><a href="#">Портфолио</a></li>
+									<li><a href="#">Услуги</a></li>
+									<li><a href="#">Контакты</a></li>
+
+								</ul>
+
+								<div class="btn-discuss-wrap">
+									<button class="btn" data-toggle="modal" data-target="#discuss-modal">Обсудим</button>
+								</div>
+
+							</nav>
+
+
+							<button class="toggle-btn"><span></span></button>
+						</div>
+					</div>
+				</div>
+			</div>
+		</header><!-- header END -->
+
+		<div class="layout">
+
+			<main class="home-wrap">
+
+				<div class="top-screen">
+					<div class="container">
+
+						<div class="top-video-box" style="background-image: url(web/img/home/video-poster.png);">
+							<img src="web/img/_style/rectangle.png" alt="image base" class="base"><!-- dont change this image -->
+
+							<video class="top-video" loop="loop" preload="auto" name="media" muted autoplay playsinline>
+								<source src="web/video/1.mp4" type='video/mp4'>
+							</video>
+
+							<div class="video-controls">
+								<div class="playpause">
+									<button class="play-btn" type="button"><i class="play-ic">&nbsp;</i></button>
+								</div>
+								<button class="toggle-mute" type="button">&nbsp;</button>
+							</div>
+						</div>
+
+					</div>
+				</div><!-- top-screen END -->
+
+
+				<section class="sect-what-do">
+					<div class="container">
+
+						<div class="title-line">
+							<div class="cell">
+								<h1 class="h2-title">
+									<span>Мы создаем эмоции,</span>
+									<span>путем проектирования окружающего Вас</span>
+									<span>пространства</span>
+								</h1>
+							</div>
+							<div class="cell">
+								<div class="title-descr">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor </div>
+							</div>
+						</div>
+
+						<div class="what-do-wrap">
+							<div class="what-do-line">
+								<div class="what-do-itm">
+									<div class="what-do-itm_inner">
+										<div class="what-do-itm-top">
+											<span>Архитектура</span>
+											<i class="what-do-ic" style="background-image: url(web/img/_style/_icons/svg/1.svg);"></i>
+										</div>
+										<div class="what-do-itm-brief">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor </div>
+									</div>
+								</div>
+
+								<div class="what-do-itm">
+									<div class="what-do-itm_inner">
+										<div class="what-do-itm-top">
+											<span>Дизайн интерьеров</span>
+											<i class="what-do-ic" style="background-image: url(web/img/_style/_icons/svg/2.svg);"></i>
+										</div>
+										<div class="what-do-itm-brief">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor </div>
+									</div>
+								</div>
+
+								<div class="what-do-itm">
+									<div class="what-do-itm_inner">
+										<div class="what-do-itm-top">
+											<span>Предметный дизайн</span>
+											<i class="what-do-ic" style="background-image: url(web/img/_style/_icons/svg/3.svg);"></i>
+										</div>
+										<div class="what-do-itm-brief">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor </div>
+									</div>
+								</div>
+							</div>
+						</div>
+
+					</div>
+				</section>
+
+
+				<section class="sect-reason">
+					<div class="container">
+
+						<div class="reason-wrap">
+							<div class="reason-line">
+								<div class="reason-itm">
+									<h2 class="h2-title">5 Причин<br> почему клиенты<br> выбирают нас </h2>
+								</div>
+
+								<div class="reason-itm">
+									<div class="reason-top">
+										<div class="number">1</div>
+										<span>Внимание к <br>деталям</span>
+									</div>
+									<div class="reason-brief">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </div>
+								</div>
+
+								<div class="reason-itm">
+									<div class="reason-top">
+										<div class="number">2</div>
+										<span>Полный цикл <br>услуг</span>
+									</div>
+									<div class="reason-brief">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </div>
+								</div>
+
+								<div class="reason-itm">
+									<div class="reason-top">
+										<div class="number">3</div>
+										<span>Новые <br>технологии</span>
+									</div>
+									<div class="reason-brief">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </div>
+								</div>
+
+								<div class="reason-itm">
+									<div class="reason-top">
+										<div class="number">4</div>
+										<span>Качество <br>работы</span>
+									</div>
+									<div class="reason-brief">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </div>
+								</div>
+
+								<div class="reason-itm">
+									<div class="reason-top">
+										<div class="number">5</div>
+										<span>Красота <br>Комфорт <sup>+</sup></span>
+									</div>
+									<div class="reason-brief">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. </div>
+								</div>
+							</div><!-- reason-line END -->
+						</div><!-- reason-wrap END -->
+
+					</div>
+				</section>
+
+
+				<section class="sect-recent">
+					<div class="container">
+
+						<div class="recent-wrap">
+							<a href="#" class="recent-lnk"></a>
+
+							<div class="recent-line">
+								<div class="recent-itm">
+									<a href="#" class="recent-itm-lnk">
+										<span class="img-inner-box" style="background-image: url(web/img/home/1.png);">
+											<img src="web/img/_style/rectangle.png" alt=""><!-- dont change this image -->
+											<img class="square" src="web/img/_style/square.png" alt=""><!-- dont change this image -->
+
+											<img class="main-img" src="web/img/home/1.png" alt="" title="">
+										</span>
+									</a>
+								</div>
+
+								<div class="recent-itm">
+									<a href="#" class="recent-itm-lnk">
+										<span class="img-inner-box" style="background-image: url(web/img/home/2.png);">
+											<img src="web/img/_style/rectangle.png" alt=""><!-- dont change this image -->
+											<img class="square" src="web/img/_style/square.png" alt=""><!-- dont change this image -->
+
+											<img class="main-img" src="web/img/home/2.png" alt="" title="">
+										</span>
+									</a>
+								</div>
+
+								<div class="recent-itm">
+									<a href="#" class="recent-itm-lnk">
+										<span class="img-inner-box" style="background-image: url(web/img/home/3.png);">
+											<img src="web/img/_style/rectangle.png" alt=""><!-- dont change this image -->
+											<img class="square" src="web/img/_style/square.png" alt=""><!-- dont change this image -->
+
+											<img class="main-img" src="web/img/home/3.png" alt="" title="">
+										</span>
+									</a>
+								</div>
+
+								<div class="recent-itm">
+									<a href="#" class="recent-itm-lnk">
+										<span class="img-inner-box" style="background-image: url(web/img/home/4.png);">
+											<img src="web/img/_style/rectangle.png" alt=""><!-- dont change this image -->
+											<img class="square" src="web/img/_style/square.png" alt=""><!-- dont change this image -->
+
+											<img class="main-img" src="web/img/home/4.png" alt="" title="">
+										</span>
+									</a>
+								</div>
+							</div>
+						</div>
+
+					</div>
+				</section>
+
+
+				<div class="seo-txt">
+					<div class="container">
+
+						<div class="row justify-content-center">
+							<div class="col-lg-10 col-xl-8">
+
+								<div class="txt-box-limit">
+									<div class="height-limit">
+										<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore </p>
+
+										<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Molestiae, deserunt. Explicabo sint sunt, at eos expedita eum repellat ratione, laborum non perferendis. Reiciendis ducimus, in dolore iste iusto exercitationem nobis corporis architecto, optio fugit. Quod.</p>
+									</div>
+								</div><!-- txt-box-limit END -->
+
+							</div>
+						</div>
+
+					</div>
+				</div>
+
+
+				<div class="seo-txt">
+					<div class="container">
+
+						<div class="row justify-content-center">
+							<div class="col-lg-10 col-xl-8">
+
+								<div class="txt-box-limit">
+									<div class="height-limit" style="max-height: 360px;">
+										<ul>
+											<li>Lorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipLorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipLorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip</li>
+											<li>Lorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipLorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipLorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip</li>
+											<li>Lorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipLorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipLorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip</li>
+											<li>Lorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipLorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipLorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip</li>
+											<li>Lorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipLorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipLorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip</li>
+											<li>Lorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipLorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquipLorem ipsum dolor sit amet, consectetur adipi ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip</li>
+										</ul>
+									</div>
+								</div><!-- txt-box-limit END -->
+
+							</div>
+						</div>
+
+					</div>
+				</div>
+
+
+				<div class="seo-txt">
+					<div class="container">
+
+						<div class="row justify-content-center">
+							<div class="col-lg-10 col-xl-8">
+
+								<div class="txt-box-limit">
+									<div class="height-limit" style="max-height: 335px;">
+										<div class="half-line">
+											<div class="half">
+												<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+												<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+											</div>
+											<div class="half">
+												<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+												<p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident, sunt in culpa qui officia deserunt mollit anim id est laborum.Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor</p>
+											</div>
+										</div>
+									</div>
+								</div><!-- txt-box-limit END -->
+
+							</div>
+						</div>
+
+					</div>
+				</div>
+
+
+				<section class="sect-request">
+					<div class="container">
+
+						<div class="title-wrap">
+							<h2 class="h2-title">Оставьте <br>нам заявку</h2>
+						</div>
+
+						<form action="#" class="form-contact">
+							<div class="row justify-content-center">
+								<div class="col-lg-10 col-xl-8">
+
+									<div class="row">
+										<div class="col-md-6">
+											<div class="cust-inp">
+												<input type="text" placeholder="Имя">
+											</div>
+										</div>
+										<div class="col-md-6"></div>
+									</div>
+
+									<div class="row">
+										<div class="col-md-6">
+											<div class="cust-inp">
+												<input type="text" placeholder="+380">
+											</div>
+										</div>
+										<div class="col-md-6">
+											<button class="btn-send"></button>
+
+											<div class="cust-textarea">
+												<textarea placeholder="Комментарий..."></textarea>
+											</div>
+										</div>
+									</div>
+
+								</div>
+							</div>
+						</form>
+
+					</div>
+				</section>
+
+			</main><!-- home-wrap END -->
+
+		</div><!-- layout -->
+
+		<footer class="main-foot">
+			<div class="container">
+				<div class="row justify-content-center">
+					<div class="col-lg-10 col-xl-8">
+
+						<div class="foot-top">
+							<div class="foot-discuss">
+								<div class="cell">
+									<h2 class="h2-title">обсудим ?</h2>
+								</div>
+								<div class="cell">
+									<div class="soc-wrap">
+										<a href="#" class="soc-btn" style="background-image: url(web/img/_style/_icons/fb.png);"></a>
+										<a href="#" class="soc-btn" style="background-image: url(web/img/_style/_icons/inst.png);"></a>
+									</div>
+									<div class="foot-cont">
+										<ul>
+											<li><a href="mailto:cubox@gmail.com">cubox@gmail.com</a></li>
+										</ul>
+										<ul>
+											<li><a href="tel:+380 93 345 11 11">+380 93 345 11 11</a></li>
+											<li><a href="tel:+380 93 345 11 11">+380 93 345 11 11</a></li>
+										</ul>
+									</div>
+								</div>
+							</div>
+
+						</div>
+
+						<div class="foot-middle">
+							<div class="foot-nav">
+								<ul>
+									<li><a href="#">Главная страница</a></li>
+									<li><a href="#">Команда</a></li>
+									<li><a href="#">Портфолио</a></li>
+								</ul>
+
+								<ul>
+									<li><a href="#">Услуги</a></li>
+									<li><a href="#">Контакты</a></li>
+									<li><a href="#">Блог</a></li>
+									<li><a href="#">Отзывы</a></li>
+								</ul>
+							</div>
+						</div>
+
+						<div class="foot-bottom">
+							<div class="copy-line">
+								<div class="terms"><a href="#">TERMS OF USE & PRIVACY POLICY</a></div>
+								<div class="copy">© COPYRIGHT 2020 CUBOX ALL RIGHTS RESERVED.</div>
+							</div>
+						</div>
+
+					</div>
+				</div>
+			</div>
+		</footer><!-- footer END -->
+
+		<div class="modal-set">
+			<!-- <button class="btn" data-toggle="modal" data-target="#example-modal">Button</button> -->
+
+			<div class="modal fade" id="example-modal" tabindex="-1" role="dialog">
+				<div class="modal-dialog" role="document">
+					<div class="modal-content">
+						<div class="container">
+							<div class="modal-top">
+								<button type="button" class="close" data-dismiss="modal" aria-label="Close"></button>
+							</div>
+							<div class="modal-body">
+								<div class="modal-title">
+									<h2>Modal_Title</h2>
+								</div>
+
+								<div class="modal-txt">
+									<span>Modal_Txt</span>
+									<br>
+									<div class="cust-inp">
+										<input type="text" placeholder="placeholder">
+									</div>
+									<br>
+									<p>Lorem ipsum dolor sit amet, consectetur adipisicing elit. Inventore vel fuga neque qui, architecto rem tempora laborum, corporis dolor modi veniam aliquam, esse ea praesentium voluptas fugit veritatis, nobis quae.</p>
+								</div>
+
+							</div>
+						</div>
+					</div>
+				</div>
+			</div><!-- Modal END -->
+
+
+			<div class="modal fade modal-big" id="discuss-modal" tabindex="-1" role="dialog">
+				<div class="modal-dialog" role="document">
+					<div class="modal-content">
+
+						<div class="container">
+							<div class="row justify-content-center">
+								<div class="col-lg-10 col-xl-8">
+
+									<div class="modal-top">
+										<button type="button" class="close" data-dismiss="modal" aria-label="Close"></button>
+									</div>
+								</div>
+							</div>
+						</div>
+
+						<section class="sect-discuss">
+							<div class="container">
+
+								<div class="row justify-content-center">
+									<div class="col-lg-10 col-xl-8">
+
+										<div class="title-line">
+											<div class="cell">
+												<h2 class="h1-title">БУДЕМ НА СВЯЗИ</h2>
+
+												<div class="foot-cont">
+													<ul>
+														<li><a href="mailto:cuboxdesign@gmail.com">cuboxdesign@gmail.com</a></li>
+													</ul>
+													<ul>
+														<li><a href="tel:+380 93 345 11 11">+380 93 345 11 11</a></li>
+														<li><a href="tel:+380 93 345 11 11">+380 93 345 11 11</a></li>
+													</ul>
+												</div>
+											</div>
+											<div class="cell">
+												<div class="soc-wrap">
+													<a href="#" class="soc-btn" style="background-image: url(web/img/_style/_icons/inst-2.png);"></a>
+													<a href="#" class="soc-btn" style="background-image: url(web/img/_style/_icons/fb-2.png);"></a>
+												</div>
+											</div>
+										</div>
+
+										<form action="#" class="form-contact">
+											<div class="row">
+												<div class="col-md-6">
+													<div class="cust-inp">
+														<input type="text" placeholder="Имя">
+													</div>
+												</div>
+												<div class="col-md-6">
+													<div class="cust-inp">
+														<input type="text" placeholder="+380">
+													</div>
+												</div>
+											</div>
+
+											<div class="row">
+												<div class="col-12">
+													<button class="btn-send"></button>
+
+													<div class="cust-textarea">
+														<textarea placeholder="О проекте"></textarea>
+													</div>
+												</div>
+											</div>
+										</form>
+
+										<div class="foot-cont">
+											<ul>
+												<li><a href="tel:+380 93 345 11 11">+380 93 345 11 11</a></li>
+												<li><a href="tel:+380 93 345 11 11">+380 93 345 11 11</a></li>
+											</ul>
+											<ul>
+												<li><a href="mailto:cuboxdesign@gmail.com">cuboxdesign@gmail.com</a></li>
+											</ul>
+										</div>
+
+									</div>
+								</div>
+
+							</div>
+						</section>
+
+					</div>
+				</div>
+			</div><!-- Modal END -->
+
+		</div><!-- modal-set END -->
+
+		<div class="loaded"></div>
+		<div class="btn-top"></div>
+	</div><!-- wrapper END -->
+
+
+
+
+	<!-- Libs -->
+	<link rel="stylesheet" href="web/libs/bootstrap-4.1.3/css/bootstrap-grid.min.css">
+	<link rel="stylesheet" href="web/libs/bootstrap-4.1.3/css/bootstrap.min.css">
+	<link rel="stylesheet" href="web/libs/slick-1.6.0/slick/slick.css">
+	<link rel="stylesheet" href="web/libs/select2-4.0.12/dist/css/select2.min.css">
+	<link rel="stylesheet" href="web/libs/cust-scrollbar/jquery.mCustomScrollbar.min.css">
+	<link rel="stylesheet" href="web/libs/fancybox-v3.5.7/dist/jquery.fancybox.min.css">
+
+	<!-- Main -->
+	<link rel="stylesheet" href="web/css/style.css">
+	<link rel="stylesheet" href="web/css/fixes_css.css">
+
+
+	<!-- Scripts -->
+	<script src="web/libs/jquery-3.3.1/jquery-3.3.1.min.js" defer></script>
+	<script src="web/libs/jquery-3.3.1/jquery-migrate.min.js" defer></script>
+	<script src="web/libs/bowser-master/src/bowser.min.js" defer></script>
+	<script src="web/libs/bootstrap-4.1.3/js/bootstrap.min.js" defer></script>
+	<script src="web/libs/slick-1.6.0/slick/slick.min.js" defer></script>
+	<script src="web/libs/select2-4.0.12/dist/js/select2.min.js" defer></script>
+	<script src="web/libs/cust-scrollbar/jquery.mCustomScrollbar.min.js" defer></script>
+	<script src="web/libs/fancybox-v3.5.7/dist/jquery.fancybox.min.js" defer></script>
+
+
+	<script src="web/js/app.js" defer></script>
+</body>
+
+</html>

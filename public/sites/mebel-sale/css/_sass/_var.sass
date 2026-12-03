@@ -1,0 +1,496 @@
+@import "_reset"
+@import "_libs"
+@import "_icons"
+@import "_btns"
+
+
+.hidden
+	display: none !important
+
+.inner-pages
+	position: fixed
+	z-index: 5000
+	top: 20%
+	left: 0
+	display: inline-block
+	height: 120px
+	width: 32px
+	overflow: hidden
+	> span
+		display: inline-block
+		width: 120px
+		height: 32px
+		padding: 5px 10px
+		line-height: 1.3em
+		color: #fff
+		background-color: #000
+		cursor: pointer
+		transform: rotate(-90deg) translate(-44px, -44px)
+		font-size: 16px
+		border: 1px solid #555
+
+	&:hover
+		overflow: visible
+		.page-links
+			opacity: 1
+
+.page-links
+	padding: 10px
+	background-color: #fff
+	color: #000
+	font-size: 16px
+	border: 1px solid #ccc
+	position: absolute
+	top: 0
+	left: 100%
+	transition: .3s
+	opacity: 0
+	min-height: 100%
+	white-space: nowrap
+	a
+		display: block
+		padding: 3px
+		margin: 0 0 5px
+		line-height: 1.2em
+		&:hover
+			color: blue
+
+
+
+// Image styles
+
+
+//<span class="img-inner-box" style="background-image: url();">
+//	<img src="/img/_style/rectangle.png" alt="">
+//	<img class="main-img" src="" alt="" title="">
+//</span>
+
+//background-color: transparentize($color, .15)
+
+.img-inner-box
+	position: relative
+	display: block
+	text-decoration: none !important
+	border: none !important
+	width: 100%
+	background-size: cover
+	background-position: center
+	background-repeat: no-repeat
+	img
+		position: relative
+		z-index: 1
+		display: block
+		width: 100% !important
+		height: auto !important
+		opacity: 0
+
+	.main-img
+		position: absolute
+		left: 0
+		top: 0
+		width: 100%
+		z-index: 2
+		opacity: 0
+
+
+// body =============================
+
+body
+	position: relative
+	min-width: 320px
+	//font-family: 'Exo2Medium', sans-serif 
+	font-family: 'NotoSansRegular', sans-serif 
+	font-size: 16px
+	line-height: 1.45em
+	font-weight: normal
+	color: $text
+	-webkit-font-smoothing: antialiased
+	background-color: $bgc
+	//background-color: $main
+
+
+.wrapper
+	min-height: 100vh
+	display: flex
+	flex-direction: column
+	overflow: hidden
+
+.layout
+	flex: 1
+	min-height: 200px
+
+.int-expl
+	.wrapper
+		display: block
+
+
+
+
+
+
+
+// Custom Tabs ========
+.wrap-tabs
+	
+.tabs__content,
+.sub-tabs_content
+	margin: 0 auto
+	height: 0
+	opacity: 0
+	overflow: hidden
+	transition: .3s
+	&.active
+		padding: 0
+		height: auto
+		opacity: 1
+		overflow: visible
+
+
+.tabs__caption-wrap
+	font-size: 18px
+	line-height: 1.1em
+	color: #666666
+	border-bottom: 1px solid $bdc
+	.tabs__caption
+		@extend .clearfix
+		display: flex
+		justify-content: center
+
+
+	li
+		cursor: pointer
+		flex: 1
+		display: flex
+		justify-content: center
+		align-items: center
+		transition: .2s
+		min-height: 70px
+		border-right: 1px solid $bdc
+		border-bottom: 3px solid transparent
+		padding-top: 3px
+		&:last-child
+			border-right: none
+
+
+		> a,
+		> span
+			display: block
+			//padding-top: 3px
+
+		&.active
+			color: $text
+			font-weight: bold
+			border-bottom-color: $main
+			box-shadow: 0 0 15px 1px rgba(0,0,0,.2)
+			&:hover
+				color: $main
+		&:hover
+			color: $main
+	.tab-ic
+		margin-right: 15px
+
+.tab-ic
+	width: 30px
+	height: 30px
+	//background-color: red
+
+.sub-tabs__caption-wrap
+	border-bottom: 1px solid $bdc
+	background-color: $bgc
+	line-height: 1.3em
+	color: #666666
+	.tabs__caption
+		display: table
+		width: 100%
+	li
+		display: table-cell
+		vertical-align: middle
+		text-align: center
+		height: 70px
+		padding: 5px
+		cursor: pointer
+		transition: .2s
+
+
+		> a,
+		> span
+			display: block
+			transition: none
+
+		&.active
+			color: $text
+			font-weight: bold
+			&:hover
+				color: $main
+		&:hover
+			color: $main
+
+
+
+
+
+
+
+
+// Custom Tabs ======== END
+
+
+
+
+
+
+
+
+
+// parallax
+.parallax-box
+	background-position: 50% 0
+	background-repeat: no-repeat
+	background-size: cover
+	transform: translate3d(0,0,0)
+	min-height: 300px
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Cust-inp
+.cust-inp
+	display: block
+	padding: 0
+	margin: 0
+	margin-bottom: 15px
+	input
+		appearance: none
+		display: block
+		padding: 10px 20px 10px
+		width: 100%
+		height: 60px
+		font-size: 16px
+		line-height: 60px
+		border: 1px solid $bdc
+		transition: .3s
+		color: $text
+		&::placeholder
+			transition: .3s
+			color: #999
+		&:focus
+			border-color: $main
+			&::placeholder
+				opacity: 0
+
+
+
+
+// Cust-textarea
+.cust-textarea
+	display: block
+	padding: 0
+	margin: 0
+	margin-bottom: 15px
+	textarea
+		appearance: none
+		display: block
+		padding: 7px 20px
+		width: 100%
+		height: 130px
+		font-size: 16px
+		border: 1px solid $bdc
+		transition: .3s
+		color: $text
+		resize: none
+		&::placeholder
+			transition: .3s
+			color: #999
+		&:focus
+			border-color: $main
+			&::placeholder
+				opacity: 0
+
+
+
+
+
+
+// Cust-sel
+.cust-sel
+	display: block
+	padding: 0
+	margin: 0
+	margin-bottom: 15px
+	position: relative
+	.select2
+		//height: 50px
+		width: 100% !important
+		display: block
+		position: relative
+		//z-index: 9999
+		.selection
+			display: block
+
+		//&.select2-container--below
+		&.select2-container--above
+			~ .select2-container
+				.select2-dropdown
+					border-bottom-left-radius: 0 !important
+					border-bottom-right-radius: 0 !important
+					border-top-left-radius: 25px
+					border-top-right-radius: 25px
+					border-top: 1px solid $bdc
+					border-bottom: none
+
+		&.select2-container--open
+			z-index: 9999
+			.select2-selection__arrow
+				transform: rotate(180deg)
+
+
+			.select2-selection
+				border-color: $main !important
+				&.select2-selection--multiple
+					&::after
+						transform: rotate(180deg)
+
+			~ .select2-container
+				.select2-dropdown
+					margin-top: 0
+
+	.select2-selection
+		height: auto
+		border-radius: 0
+		border: 1px solid $bdc !important
+
+		display: flex
+		align-items: center
+		min-height: 60px
+		padding: 5px 50px 5px 20px
+		cursor: pointer
+		background-color: $bgc
+		&.select2-selection--multiple
+			padding-top: 1px
+			&::after
+				content: ''
+				display: block
+				position: absolute
+				width: 50px
+				top: 1px
+				right: 1px
+				bottom: 1px
+				background-image: url("../img/_style/_svg/arr_dn.svg")
+				background-size: 16px 12px
+				background-repeat: no-repeat
+				background-position: center
+				transition: .3s
+
+	.select2-search__field
+		margin-top: 4px !important
+		cursor: pointer
+
+	.select2-selection__rendered
+		padding: 0 !important
+		line-height: inherit !important
+		color: inherit !important
+
+	.select2-selection__arrow
+		height: auto !important
+		width: 50px !important
+		bottom: 1px
+		background-image: url("../img/_style/_svg/arr_dn.svg")
+		background-size: 16px 12px
+		background-repeat: no-repeat
+		background-position: center
+		transition: .3s
+		b
+			display: none
+
+
+	.select2-dropdown
+		border: 1px solid $bdc
+		border-top: none
+		margin-top: -15px
+		transition: .3s margin
+
+	.select2-results__options
+		max-height: 300px !important
+
+	.select2-results__option
+		padding: 6px 20px
+		border-bottom: 1px solid lighten($bdc, 5%)
+		transition: .25s
+		background-color: #fff !important
+		color: $text !important
+		&:last-child
+			border-bottom: none
+		&:hover
+			background-color: $main !important
+			color: #fff !important
+
+		&[aria-selected$="true"]
+			background-color: #eee !important
+			&:hover
+				cursor: default
+				color: $text !important
+
+
+// Cust sel (Old)
+// .cust-sel-2
+// 	display: block
+// 	width: 280px
+// 	.cusel
+// 		height: 54px
+// 		width: 100% !important
+// 		border-color: #d5d5d5
+// 		&.cuselOpen
+// 			border-color: $main
+
+// 	.cuselFrameRight
+// 		width: 50px
+// 		background-size: 16px 12px
+// 		background-image: url("../img/_style/_svg/arr_dn.svg")
+	
+// 	.cuselText
+// 		font-size: 15px
+// 		line-height: 54px
+// 		padding: 0 54px 0 25px
+// 		color: #999
+// 		overflow: hidden
+// 		text-overflow: ellipsis
+
+// 	.cusel-scroll-wrap
+// 		span
+// 			transition: .3s
+// 			padding: 0 25px
+// 			&:hover,
+// 			&.cuselActive
+// 				color: $main
+
+
+
+
+
+
+
+
+
+
+// breadcrumbs
+
+
+
+
+

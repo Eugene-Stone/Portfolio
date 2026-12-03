@@ -1,0 +1,4 @@
+.inner-pages .page-links br,
+.inner-pages .page-links a:last-child {
+	display: none;
+}

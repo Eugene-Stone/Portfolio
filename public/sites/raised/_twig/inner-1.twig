@@ -1,0 +1,111 @@
+{% extends "_inc/_layout-2.twig" %}
+{% set title = "Sign Up page Stage 1 1920 dark ver" %} {# {{ title }} #}
+{% set foot_img_src = "img/foot-img.jpg" %} {# {{ title }} #}
+
+{% set lnk_active_1 = "active" %} {# {{ lnk_active_1 }} #}
+
+
+{% block page %}
+
+<main class="page-wrap">
+
+	<section class="sect-registration">
+		<div class="sect-inner">
+			<div class="container">
+
+				<div class="reg-line-box">
+					<div class="reg-img-cell">
+						<div class="reg-img">
+							<img src="web/img/_style/registration.png" alt="image">
+						</div>
+					</div><!-- reg-img-cell -->
+
+					<div class="reg-txt-cell">
+						<div class="reg-form-wrap">
+							<form action="#" class="reg-form">
+								<div class="title-form">
+									<h2 class="h4-title">Create your RaisedX account</h2>
+
+									<div class="title-descr">
+										<p>Get early access to the platform for participating in the token sales events. Every account will soon have to pass KYC verification for further participation in the token sale.</p>
+									</div>
+								</div>
+
+								<div class="fields-box">
+
+									<!-- Пример валидации -->
+									<div class="field-itm correct">
+										<div class="validation-tip"><span></span></div>
+										<div class="cust-inp">
+											<input type="text" placeholder="Your email address">
+										</div>
+									</div><!-- field-itm -->
+
+									<div class="field-itm incorrect">
+										<div class="validation-tip"><span>Incorrect email</span></div>
+										<div class="cust-inp">
+											<input type="text" placeholder="Your email address">
+										</div>
+									</div><!-- field-itm -->
+
+									<div class="field-itm field-checkbox incorrect">
+										<label class="cust-check">
+											<input type="checkbox">
+											<span class="check-ic"></span>
+											<span class="check-title">Captcha</span>
+										</label>
+										<div class="validation-tip"><span>Choise checkbox</span></div>
+									</div><!-- field-itm -->
+									<!-- Пример валидации END -->
+
+									<div class="field-itm">
+										<div class="validation-tip"><span></span></div>
+										<div class="cust-inp">
+											<input type="text" placeholder="Your email address">
+										</div>
+									</div><!-- field-itm -->
+
+									<div class="field-itm">
+										<div class="validation-tip"><span></span></div>
+										<div class="cust-inp">
+											<input type="password" placeholder="Password">
+										</div>
+									</div><!-- field-itm -->
+
+									<div class="field-itm">
+										<div class="validation-tip"><span></span></div>
+										<div class="cust-inp">
+											<input type="password" placeholder="Repeat password">
+										</div>
+									</div><!-- field-itm -->
+
+									<div class="field-itm field-checkbox">
+										<label class="cust-check">
+											<input type="checkbox">
+											<span class="check-ic"></span>
+											<span class="check-title">Captcha</span>
+										</label>
+									</div><!-- field-itm -->
+
+									<div class="btn-wrap">
+										<button class="btn big"><span>Create Account</span></button>
+									</div>
+								</div><!-- fields-box -->
+
+								<div class="form-bottom-notice">
+									<p>By creating an account, I agree to the <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a></p>
+
+									<p>Already have an account? <a href="#">Log in</a></p>
+								</div>
+							</form><!-- reg-form -->
+						</div><!-- reg-form-wrap -->
+					</div><!-- reg-txt-cell -->
+				</div><!-- reg-line-box -->
+
+			</div>
+		</div>
+	</section><!-- section -->
+
+</main><!-- page-wrap END -->
+
+{% endblock %}

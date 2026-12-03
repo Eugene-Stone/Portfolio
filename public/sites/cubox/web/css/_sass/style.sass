@@ -1,0 +1,1272 @@
+@import "_bourbon/bourbon"
+@import "_header"
+
+// Main Styles =========================
+
+
+// Home =========================
+.slick-arrow
+	position: absolute
+	top: 50%
+	transform: translate(0,-50%)
+	width: 40px
+	height: 40px
+	overflow: hidden
+	cursor: pointer
+	transition: .2s
+	appearance: none
+	outline: none !important
+	border: none
+	background-color: transparent
+	color: transparent
+	background-size: 12px auto
+	background-repeat: no-repeat
+	background-position: center
+	&:hover
+		opacity: .75
+
+.slick-prev
+	left: 0
+	background-image: url("../img/_style/_svg/arr_l.svg")
+.slick-next
+	right: 0
+	background-image: url("../img/_style/_svg/arr_r.svg")
+
+
+.img-gallery-wrap
+	position: relative
+	.dots-nav
+		display: none
+
+.img-gallery
+	img
+		display: block
+		width: 100%
+
+
+.top-screen
+	margin-bottom: 60px
+
+.top-video-box
+	position: relative
+	flex: 1
+	min-height: 250px
+	background-size: cover
+	background-repeat: no-repeat
+	background-position: center
+	&::after
+		content: ''
+		display: block
+		position: absolute
+		width: 15px
+		height: 15px
+		background-color: #fff
+		left: 0
+		bottom: -30px
+		transform: translate(0,50%)
+
+
+	.base
+		display: block
+		width: 100%
+		height: auto
+
+	.playpause
+		position: absolute
+		z-index: 5
+		left: 50%
+		top: 50%
+		transform: translate(-50%,-50%)
+
+	&.play
+		.playpause
+			opacity: 0
+			z-index: -1
+		
+		.video-poster
+			z-index: -1
+
+.video-poster
+	position: absolute
+	z-index: 2
+	left: 0
+	top: 0
+	width: 100%
+	height: 100%
+	background-size: cover
+	background-repeat: no-repeat
+	background-position: center
+	display: none
+
+.video-controls
+	//display: none
+	position: relative
+	z-index: -5
+
+.top-video
+	display: block
+	position: absolute
+	z-index: 2
+	left: 0
+	top: 0
+	width: 100%
+	height: 100%
+	object-fit: cover
+	// object-position: top
+	// left: 50%
+	// top: 50%
+	// transform: translate(-50%,-50%)
+	// min-height: 100%
+	// min-width: 100%
+
+
+.playpause
+	transition: .2s
+
+.play-btn
+	appearance: none
+	border: none
+	outline: none !important
+	background-color: transparent
+	cursor: pointer
+	transition: .2s
+	&:hover
+		opacity: .5
+
+.toggle-mute
+	display: none
+
+
+
+
+
+
+// sect-what-do
+.sect-what-do
+	padding-top: 60px
+	.title-line
+		margin-bottom: 100px
+		.cell
+			&:nth-child(2)
+				width: 33%
+
+
+	.h2-title
+		font-family: "RalewayThin", sans-serif
+		font-size: 36px
+		padding-left: 15px
+		padding-right: 15px
+		position: relative
+		text-align: justify
+		-moz-text-align-last: justify
+		text-align-last: justify
+		position: relative
+		&::after
+			content: ''
+			display: block
+			position: absolute
+			width: 20px
+			height: 20px
+			background-color: #fff
+			top: 25px
+			right: -20px
+
+
+		span
+			display: block
+
+	.title-descr
+		padding-top: 45px
+		font-size: 14px
+
+
+
+.title-line
+	display: flex
+	align-items: flex-start
+	margin-left: -10px
+	margin-right: -10px
+	.cell
+		padding-left: 10px
+		padding-right: 10px
+		width: 50%
+
+
+.what-do-wrap
+	position: relative
+	&::before
+		content: ''
+		display: block
+		position: absolute
+		width: 40px
+		height: 40px
+		background-color: #fff
+		right: 50px
+		top: -150px
+
+.what-do-line
+	margin-left: -10px
+	margin-right: -10px
+	display: flex
+	flex-wrap: wrap
+
+.what-do-itm
+	width: 33.33%
+	padding-left: 10px
+	padding-right: 10px
+
+.what-do-itm_inner
+	padding: 40px 50px 45px
+	height: 100%
+	text-align: right
+	font-size: 14px
+	transition: .3s
+	&:hover
+		background-color: rgba(34, 34, 34, 0.7)
+		box-shadow: 0px 4px 10px 5px rgba(0, 0, 0, 0.2)
+
+.what-do-ic
+	min-width: 80px
+	width: 80px
+	height: 80px
+
+.what-do-itm-top
+	display: flex
+	text-align: right
+	align-items: flex-end
+	justify-content: flex-end
+	margin-bottom: 10px
+	.what-do-ic
+		margin-left: 15px
+	
+	span
+		display: block
+		padding-bottom: 13px
+		font-family: "RalewayRegular", sans-serif
+		font-size: 24px
+
+
+
+
+
+
+
+
+
+// sect-reason
+.sect-reason
+	margin-top: 150px
+
+
+.reason-wrap
+	margin-left: auto
+	margin-right: auto
+	max-width: 1020px
+	width: 85%
+	background-color: rgba(34, 34, 34, 0.7)
+	box-shadow: 0px 4px 10px 5px rgba(0, 0, 0, 0.2)
+
+	padding: 50px 15px 0 15px
+
+
+.reason-line
+	display: flex
+	flex-wrap: wrap
+
+.reason-itm
+	width: 33.33%
+	padding-right: 45px
+	padding-bottom: 50px
+	padding-left: 75px
+	font-size: 14px
+	.h2-title
+		font-size: 36px
+		line-height: 1
+		text-align: right
+		margin-left: -75px
+		text-transform: none
+
+.reason-top
+	font-family: "RalewayRegular", sans-serif
+	font-size: 24px
+	margin-bottom: 10px
+	position: relative
+	sup
+		&:last-child
+			position: relative
+			top: -14px
+			left: -10px
+			font-size: 100%
+	.number
+		position: absolute
+		top: -3px
+		right: calc(100% + 20px)
+		font-family: "RalewayThin", sans-serif
+
+
+
+
+
+
+// sect-recent
+
+.sect-recent
+	margin-top: 150px
+
+.recent-wrap
+	position: relative
+	.recent-lnk
+		position: absolute
+		z-index: 10
+		left: 50%
+		top: 50%
+		transform: translate(-50%,-50%)
+
+.recent-lnk
+	display: inline-block
+	width: 38px
+	height: 38px
+	background-color: #fff
+	position: relative
+	&::after
+		content: ''
+		display: block
+		position: absolute
+		width: 22px
+		height: 22px
+		left: 50%
+		top: 50%
+		margin-left: -11px
+		margin-top: -11px
+		transition: .3s
+		background-size: contain
+		background-repeat: no-repeat
+		background-position: center
+		background-image: url("../img/_style/_icons/eye.png")
+	&:hover
+		background-color: $bgc
+		&::after
+			filter: invert(100%)
+
+.recent-line
+	display: flex
+	flex-wrap: wrap
+	margin-left: -5px
+	margin-right: -5px
+
+.recent-itm
+	width: 50%
+	padding: 5px
+
+.recent-itm-lnk
+	display: block
+	overflow: hidden
+	transition: none
+	//background-color: #eee
+	&:hover
+		.img-inner-box
+			transform: scale(1.05)
+
+	.img-inner-box
+		transition: .5s ease
+
+	.square
+		display: none !important
+
+	.main-img
+
+
+
+.seo-txt
+	margin-top: 120px
+
+
+
+
+
+
+// sect-request
+.sect-request
+	margin-top: 130px
+
+
+.form-contact
+	[class*="col-"]
+		position: relative
+
+	.cust-inp,
+	.cust-textarea
+		margin-top: 20px
+
+	.btn-send
+		position: absolute
+		z-index: 5
+		right: 10px
+		bottom: 1px
+
+		+ .cust-inp,
+		+ .cust-textarea
+			input,
+			textarea
+				padding-right: 50px
+
+
+
+.sect-discuss
+	margin-top: 100px
+	.title-line
+		flex-direction: row-reverse
+		.cell
+			width: 25%
+			&:nth-child(1)
+				flex: 1
+		
+		.h1-title
+			position: relative
+			margin-top: 44px
+			&::before
+				content: ''
+				display: block
+				position: absolute
+				width: 20px
+				height: 20px
+				background-color: #333
+				top: -5px
+				left: -14px
+
+		.foot-cont
+			display: flex
+
+	.soc-wrap
+		text-align: right
+		margin-right: -14px
+
+	.soc-btn
+		width: 40px
+		height: 40px
+
+	.foot-cont
+		align-items: flex-end
+		max-width: 85%
+		padding-top: 35px
+		margin-bottom: 40px
+
+		display: none
+
+
+.sect-discuss-2
+	@extend .sect-discuss
+
+.title-img-line
+	display: flex
+	margin-bottom: 80px
+	.cell
+		width: 35%
+		&:nth-child(1)
+			flex: 1
+
+	img
+		display: block
+		width: 100%
+		opacity: .75
+		transition: .3s
+		&:hover
+			opacity: 1
+
+	.h1-title
+		margin-left: -190px
+		margin-top: 5px
+		margin-bottom: 40px
+		position: relative
+		&::before
+			content: ""
+			display: block
+			position: absolute
+			right: calc(100% - 7px)
+			bottom: calc(100% - 15px)
+			width: 20px
+			height: 20px
+			background-color: $text
+
+	.soc-wrap,
+	.foot-cont
+		display: block
+		text-align: left
+		padding-left: 50px
+
+	.soc-wrap
+		.soc-btn
+			margin: 0 60px 0 0
+			&:last-child
+				margin-right: 0
+
+	.foot-cont
+		ul
+			margin-bottom: 15px
+			&:last-child
+				margin-bottom: 0
+
+
+.img-discuss
+	img
+		display: block
+		width: 100%
+
+.img-discuss-mobile
+	@extend .img-discuss
+	display: none
+
+
+
+
+
+// sect-portfolio-lst
+.sect-portfolio-lst
+	margin-top: 85px
+
+	.title-line
+		flex-direction: row-reverse
+		font-family: "RalewayThin", sans-serif
+		margin-bottom: 50px
+		.h1-title
+			position: relative
+			font-family: "RalewayThin", sans-serif
+			&::before
+				content: ''
+				display: block
+				position: absolute
+				width: 20px
+				height: 20px
+				background-color: #000
+				right: calc(100% - 7px)
+				bottom: calc(100% - 15px)
+		
+		.title-descr
+			text-align: justify
+			padding-right: 10px
+			padding-top: 11px
+
+
+.portfolio-fltr
+	display: flex
+	padding-left: 25px
+	padding-bottom: 12px
+	a
+		display: block
+		margin-right: 50px
+		padding: 5px
+		&:last-child
+			margin-right: 0
+
+		&.active
+			font-family: "RalewayThin", sans-serif
+			cursor: default
+			text-decoration: none
+
+.portfolio-txt
+	@extend .txt-box
+	max-width: 920px
+	margin-left: auto
+	margin-right: auto
+
+
+
+.portfolio-itm
+	position: relative
+	margin-bottom: 45px
+	overflow: hidden
+	transition: .2s
+	&:last-child
+		margin-bottom: 0
+	
+	&::after
+		content: ''
+		display: block
+		position: absolute
+		top: 0
+		bottom: 0
+		left: 100%
+		width: 50px
+		background-color: transparent
+	
+	&:hover
+		overflow: visible
+		box-shadow: 0 0 15px 1px rgba(0,0,0,.25)
+		.portfolio-itm-txt
+			opacity: 1
+
+	.recent-lnk
+		position: absolute
+		left: calc(100% + 10px)
+		top: 50%
+		margin-top: -19px
+		background-color: transparent
+		&:hover
+			background-color: #000
+
+.portfolio-itm-txt
+	position: absolute
+	z-index: 2
+	top: 0
+	right: 0
+	height: 100%
+	width: 30%
+	min-width: 250px
+	background-color: #222
+	color: #fff
+	text-align: center
+	font-size: 14px
+	padding: 25px 0 20px
+	background-image: url("../img/_style/_icons/bg-lines-2.svg")
+	background-repeat: no-repeat
+	background-position: left 0 bottom 0
+	background-size: 75% auto
+
+	transition: .5s
+	opacity: 0
+
+	display: flex
+	flex-direction: column
+
+	a
+		&:hover
+			color: #fff
+	
+	.h3-title
+		padding-left: 15px
+		padding-right: 15px
+
+.portfolio-itm-brief
+	display: none
+
+.portfolio-itm-specs
+	flex: 1
+	padding-top: 45px
+	padding-bottom: 45px
+	display: flex
+	flex-direction: column
+	justify-content: space-between
+	text-shadow: 0px 3px 4px rgba(0, 0, 0, 0.2)
+	li
+		padding-top: 10px
+		padding-bottom: 10px
+	span
+		display: block
+
+	.portfolio-itm-ic
+		margin-bottom: 15px
+
+.portfolio-itm-ic
+	width: 15px
+	height: 15px
+
+.eye-ic
+
+
+.portfolio-txt
+	margin-top: 75px
+
+
+
+.sect-portfolio-inner
+	@extend .sect-portfolio-lst
+
+.txt-desc
+	@extend .txt-box
+	padding-left: 10px
+	padding-right: 30px
+	margin-bottom: 70px
+	font-family: "RalewayLight", sans-serif
+	font-size: 14px
+	ul
+		padding-left: 20px
+
+
+
+.planning-wrap
+	margin-top: 90px
+	img
+		display: block
+		width: auto !important
+		height: auto !important
+		max-width: 100%
+
+.img-itm
+	.base-mobile
+		display: none
+
+
+section
+	&:first-child
+		margin-top: 85px
+
+.sect-post
+	margin-top: 85px
+	.title-wrap
+		margin-bottom: 50px
+
+
+.title-wrap
+
+.post-lst-wrap
+
+.post-lst
+	margin-left: -10px
+	margin-right: -10px
+
+.post-itm
+	display: flex
+	flex-wrap: wrap
+	margin-bottom: 60px
+	&:last-child
+		margin-bottom: 0
+
+
+.post-itm-title
+	@extend .h3-title
+	width: 100%
+	padding: 0 10px 15px
+
+.post-itm-img
+	width: 50%
+	padding-left: 10px
+	padding-right: 10px
+
+.post-itm-txt
+	width: 50%
+	padding-left: 10px
+	padding-right: 10px
+	font-family: "RalewayThin", sans-serif
+	font-size: 18px
+	text-align: justify
+	
+	.post-itm-title
+		display: none
+
+.post-itm-brief
+
+
+.post-itm-bottom
+	width: 100%
+	display: flex
+	justify-content: space-between
+	padding: 20px 10px 0
+	text-transform: uppercase
+	a
+		text-decoration: underline
+		&:hover
+			text-decoration: none
+
+
+
+
+
+
+.sect-post-inner
+	.txt-box
+		//font-family: "RalewayThin", sans-serif
+		//font-size: 18px
+
+	.post-itm-bottom
+		padding-left: 0
+		padding-right: 0
+
+
+
+
+
+.sect-review
+	@extend .sect-post
+
+
+
+.review-lst-wrap
+
+.review-lst
+
+.review-itm
+	margin-bottom: 80px
+	&:last-child
+		margin-bottom: 0
+
+.review-itm-top
+	display: flex
+	align-items: flex-end
+	justify-content: space-between
+	margin-bottom: 17px
+	
+	.date
+		display: none
+
+.review-itm-title
+	@extend .h3-title
+
+.review-itm-author
+	text-transform: uppercase
+	position: relative
+	&::before
+		content: ''
+		display: block
+		position: absolute
+		width: 20px
+		height: 20px
+		background-color: #000
+		left: calc(100% - 2px)
+		bottom: calc(100% - 4px)
+
+
+.review-itm-txt
+	text-align: justify
+	font-family: "RalewayThin", sans-serif
+	.review-itm-title
+		display: none
+
+.review-itm-title
+
+.review-itm-brief
+
+.review-itm-bottom
+	@extend .post-itm-bottom
+	padding: 30px 0 0
+
+	.date
+
+	.more
+
+
+
+
+
+
+// sect-service
+.sect-service
+	@extend .sect-portfolio-lst
+
+.service-ic
+	width: 80px
+	height: 80px
+	transition: .2s
+	background-color: #222
+
+
+.service-btn
+	transition: .2s
+	display: inline-block
+	//padding: 15px 10px
+	cursor: pointer
+	text-align: center
+	.service-ic
+		margin-bottom: 10px
+	a,
+	span
+		display: block
+	sup
+		&:last-child
+			position: relative
+			font-size: 100%
+			top: -7px
+			left: -6px
+
+	&:hover
+		.service-ic
+			opacity: .75
+
+
+.service-lst-wrap
+	padding-top: 30px
+	.tabs__caption-wrap
+		margin-bottom: 40px
+
+	.tabs__caption
+		justify-content: space-between
+		text-align: center
+
+		a,
+		span
+			display: block
+			sup
+				&:last-child
+					position: relative
+					font-size: 100%
+					top: -7px
+					left: -6px
+
+		li
+			width: 20%
+			cursor: default
+			&.active
+				.service-ic
+					box-shadow: 0px 4px 15px 5px rgba(0, 0, 0, 0.45)
+
+
+.tabs__content-inner
+	box-shadow: 0px 4px 15px 5px rgba(0, 0, 0, 0.25)
+	//padding: 30px 60px 30px 80px
+	padding: 35px 65px
+
+
+
+.mobile-service-lst
+	text-align: center
+	flex-wrap: wrap
+	display: none
+
+.service-btn-wrap
+	width: 50%
+	font-size: 14px
+	padding-bottom: 30px
+	&:nth-child(3n)
+		width: 100%
+		font-size: 18px
+
+
+.service-itm-txt
+	@extend .txt-box
+	.txt-desc
+		padding-right: 0
+		margin-bottom: 45px
+
+	.order-btn-wrap
+		.btn
+			min-width: 205px
+
+.service-itm-title
+	@extend .h3-title
+	margin-bottom: 20px
+
+
+.service-itm-bottom
+	@extend .post-itm-bottom
+	align-items: flex-end
+	padding: 0
+	.btn
+		text-transform: none
+
+.order-btn-wrap
+	display: flex
+	align-items: flex-end
+	.order-info
+		text-transform: none
+		margin-right: 20px
+
+
+
+
+.sect-service-inner
+	.title-wrap
+		margin-bottom: 50px
+		.service-ic
+			margin-bottom: 45px
+
+	.service-itm-bottom
+		padding-top: 75px
+		flex-wrap: wrap
+		justify-content: center
+		font-family: "RalewayRegular", sans-serif
+		text-align: center
+		.order-info
+			margin-right: 0
+			margin-left: 10px
+		.notice
+			padding-top: 20px
+			width: 100%
+			text-transform: none
+			font-family: "RalewayThin", sans-serif
+			sup
+				font-size: 100%
+				top: 0
+
+
+
+
+.team-wrap
+	padding-top: 15px
+	max-width: 858px
+	margin: 0 auto
+
+.team-lst
+	display: flex
+	flex-wrap: wrap
+	justify-content: flex-end
+	width: 100%
+
+.team-itm
+	width: 33.33%
+	min-width: 33.33%
+	position: relative
+	&:hover
+		.team-itm-txt
+			opacity: 1
+
+	&.mobile
+		display: none
+		img
+			display: block
+			width: 100%
+			height: auto
+
+.team-itm-txt
+	position: absolute
+	left: 0
+	top: 0
+	width: 100%
+	height: 100%
+	background-color: rgba(51, 51, 51, 0.5)
+	color: #fff
+	padding: 30px 40px 30px 15px
+	opacity: 0
+	transition: .3s	
+
+	display: flex
+	flex-direction: column
+	justify-content: flex-end
+	text-align: right
+
+.team-itm-name
+	display: block
+	width: 100%
+	font-family: "RalewayMedium", sans-serif
+	margin-bottom: 20px
+	position: relative
+	&::after
+		content: ""
+		display: block
+		position: absolute
+		left: 100%
+		bottom: 100%
+		width: 20px
+		height: 20px
+		background-color: #fff
+
+
+.team-itm-bief
+	display: block
+	width: 100%
+
+
+.sect-principles
+	margin-top: 100px
+	.title-wrap
+		text-align: left
+		margin-bottom: 35px
+	.txt-desc
+		// padding: 0
+		// margin: 0
+		margin-left: -40px
+		font-size: 18px
+		ul
+			//padding-left: 0
+			li
+				padding-left: 20px
+				padding-top: 20px
+				&::before
+					width: 20px
+					height: 20px
+
+
+	img
+		max-width: 205px !important
+		margin-left: auto
+		margin-right: auto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+// Footer ================================
+.main-foot
+	color: inherit
+	background-color: #fff
+	padding-top: 60px
+	padding-bottom: 50px
+
+.inner-foot
+	@extend .main-foot
+
+
+.foot-top
+	margin-bottom: 45px
+
+.foot-discuss
+	display: flex
+	align-items: flex-start
+	.cell
+		width: 50%
+		&:nth-child(2)
+			padding-top: 40px
+
+	.h2-title
+		padding-left: 33px
+		padding-top: 30px
+		margin-bottom: 30px
+		position: relative
+		&::before
+			content: ''
+			display: block
+			position: absolute
+			left: 0
+			top: 0
+			width: 33px
+			height: 33px
+			background-color: #000
+	
+	.soc-wrap
+		margin-bottom: 30px
+
+.soc-wrap
+	text-align: center
+	.soc-btn
+		margin: 0 8px
+
+.soc-btn
+	display: inline-block
+	width: 30px
+	height: 30px
+	background-size: contain
+	background-repeat: no-repeat
+	background-position: center
+	&:hover
+		opacity: .9
+
+
+.foot-cont
+	display: flex
+	flex-direction: row-reverse
+	justify-content: space-between
+	align-items: center
+	font-family: "RalewayRegular", sans-serif
+
+ul
+li
+
+.foot-middle
+
+.foot-nav
+	width: 50%
+	display: flex
+	font-family: "RalewayRegular", sans-serif
+	font-size: 14px
+	ul
+		width: 50%
+		margin-bottom: 28px
+	li
+		margin-bottom: 5px
+		&:last-child
+			margin-bottom: 0
+
+.foot-bottom
+
+.copy-line
+	display: flex
+	flex-direction: row-reverse
+	justify-content: space-between
+	
+	font-family: "RalewayRegular", sans-serif
+	font-size: 14px
+	text-transform: uppercase
+	a
+		text-decoration: underline
+		&:hover
+			text-decoration: none
+
+.terms
+
+.copy
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+@import "_fixes"
+/* ========================== Media Queries ========================== */
+@import "_media"
