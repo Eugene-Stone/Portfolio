@@ -1,6 +1,7 @@
 import config from '@payload-config'
 import { getPayload } from 'payload'
 import { NextResponse } from 'next/server'
+import nodemailer from 'nodemailer'
 import { validateRequestOrigin } from '@/validation/csrf'
 import { validateRateLimit } from '@/validation/rate-limit'
 
@@ -25,6 +26,46 @@ function formatTelegramMessage(title: string, locale: string, values: FormValues
 	]
 
 	return lines.join('\n').slice(0, 4000)
+}
+
+function formatEmailMessage(title: string, locale: string, values: FormValues) {
+	const lines = [
+		`Новая заявка: ${title}`,
+		`Язык: ${locale}`,
+		'',
+		...Object.entries(values).map(([name, value]) => {
+			const displayValue = Array.isArray(value) ? value.join(', ') : value ? String(value) : '—'
+			return `${name}: ${displayValue}`
+		}),
+	]
+
+	return lines.join('\n')
+}
+
+async function sendSmtpEmail(subject: string, text: string) {
+	const host = process.env.SMTP_HOST
+	const port = Number(process.env.SMTP_PORT || 587)
+	const username = process.env.SMTP_USERNAME
+	const password = process.env.SMTP_PASSWORD
+	const from = process.env.SMTP_FROM
+	const to = process.env.SMTP_TO
+
+	if (![host, username, password, from, to].every(Boolean)) return 'not-configured' as const
+
+	try {
+		const transporter = nodemailer.createTransport({
+			host,
+			port,
+			secure: port === 465,
+			auth: { user: username, pass: password },
+		})
+
+		await transporter.sendMail({ from, to, subject, text })
+		return 'sent' as const
+	} catch (error) {
+		console.error('SMTP email notification failed:', error)
+		return 'failed' as const
+	}
 }
 
 export async function POST(request: Request) {
@@ -123,7 +164,21 @@ export async function POST(request: Request) {
 				return NextResponse.json({ error: 'Failed to send Telegram notification' }, { status: 502 })
 			}
 		} else {
-			console.info('Telegram notification skipped: TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID is not configured')
+			console.info(
+				'Telegram notification skipped: TELEGRAM_BOT_TOKEN or TELEGRAM_CHAT_ID is not configured',
+			)
+		}
+
+		const emailStatus = await sendSmtpEmail(
+			`Новая заявка: ${form.title}`,
+			formatEmailMessage(form.title, locale, values),
+		)
+		if (emailStatus === 'failed') {
+			console.error('SMTP email notification failed')
+			return NextResponse.json({ error: 'Failed to send email notification' }, { status: 502 })
+		}
+		if (emailStatus === 'not-configured') {
+			console.info('SMTP email notification skipped: SMTP settings are not fully configured')
 		}
 
 		return NextResponse.json({ success: true, id: formRequest.id })
