@@ -10,6 +10,7 @@
 		"docker:install": "docker compose run --rm --no-deps app npm ci",
 		"docker:logs": "docker compose logs -f app",
 		"build": "cross-env NODE_OPTIONS=\"--no-deprecation --max-old-space-size=8000\" next build",
+		"buildRender": "tsc",
 		"dev": "cross-env NODE_OPTIONS=--no-deprecation next dev",
 		"devsafe": "rm -rf .next && cross-env NODE_OPTIONS=--no-deprecation next dev",
 		"generate:importmap": "cross-env NODE_OPTIONS=--no-deprecation payload generate:importmap",

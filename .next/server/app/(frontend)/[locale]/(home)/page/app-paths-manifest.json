@@ -1,0 +1,3 @@
+{
+  "/(frontend)/[locale]/(home)/page": "app/(frontend)/[locale]/(home)/page.js"
+}

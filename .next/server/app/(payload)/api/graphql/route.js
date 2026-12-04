@@ -1,0 +1,9 @@
+var R=require("../../../../chunks/[turbopack]_runtime.js")("server/app/(payload)/api/graphql/route.js")
+R.c("server/chunks/[root-of-the-server]__000qtbt._.js")
+R.c("server/chunks/[root-of-the-server]__1xgs2aw._.js")
+R.c("server/chunks/[root-of-the-server]__0fzv0kz._.js")
+R.c("server/chunks/[root-of-the-server]__101ahy5._.js")
+R.c("server/chunks/node_modules_1k2igf2._.js")
+R.c("server/chunks/_next-internal_server_app_(payload)_api_graphql_route_actions_1ne9ks_.js")
+R.m(394467)
+module.exports=R.m(394467).exports

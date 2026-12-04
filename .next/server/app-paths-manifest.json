@@ -1,0 +1,15 @@
+{
+  "/(frontend)/[locale]/(home)/page": "app/(frontend)/[locale]/(home)/page.js",
+  "/(frontend)/[locale]/[...not-found]/page": "app/(frontend)/[locale]/[...not-found]/page.js",
+  "/(frontend)/[locale]/[slug]/page": "app/(frontend)/[locale]/[slug]/page.js",
+  "/(frontend)/[locale]/cases/[slug]/page": "app/(frontend)/[locale]/cases/[slug]/page.js",
+  "/(frontend)/[locale]/cases/page": "app/(frontend)/[locale]/cases/page.js",
+  "/(payload)/admin/[[...segments]]/page": "app/(payload)/admin/[[...segments]]/page.js",
+  "/(payload)/api/[...slug]/route": "app/(payload)/api/[...slug]/route.js",
+  "/(payload)/api/graphql-playground/route": "app/(payload)/api/graphql-playground/route.js",
+  "/(payload)/api/graphql/route": "app/(payload)/api/graphql/route.js",
+  "/_global-error/page": "app/_global-error/page.js",
+  "/_not-found/page": "app/_not-found/page.js",
+  "/form-requests/route": "app/form-requests/route.js",
+  "/my-route/route": "app/my-route/route.js"
+}

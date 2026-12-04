@@ -1,0 +1,15 @@
+{
+  "/(frontend)/[locale]/(home)/page": "/[locale]",
+  "/(frontend)/[locale]/[...not-found]/page": "/[locale]/[...not-found]",
+  "/(frontend)/[locale]/[slug]/page": "/[locale]/[slug]",
+  "/(frontend)/[locale]/cases/[slug]/page": "/[locale]/cases/[slug]",
+  "/(frontend)/[locale]/cases/page": "/[locale]/cases",
+  "/(payload)/admin/[[...segments]]/page": "/admin/[[...segments]]",
+  "/(payload)/api/[...slug]/route": "/api/[...slug]",
+  "/(payload)/api/graphql-playground/route": "/api/graphql-playground",
+  "/(payload)/api/graphql/route": "/api/graphql",
+  "/_global-error/page": "/_global-error",
+  "/_not-found/page": "/_not-found",
+  "/form-requests/route": "/form-requests",
+  "/my-route/route": "/my-route"
+}

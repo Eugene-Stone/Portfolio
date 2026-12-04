@@ -1,0 +1,28 @@
+{
+  "node": {
+    "40d3aa67ab23593bc6e6ff74c457bea171bae0d84f": {
+      "workers": {
+        "app/(payload)/admin/[[...segments]]/page": {
+          "moduleId": 273652,
+          "async": true,
+          "codeHash": null
+        }
+      },
+      "filename": "src/app/(payload)/layout.tsx",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    },
+    "60f5ecb670e488b36b844a845d2258a2970dc9ec5b": {
+      "workers": {
+        "app/(payload)/admin/[[...segments]]/page": {
+          "moduleId": 273652,
+          "async": true,
+          "codeHash": null
+        }
+      },
+      "filename": "node_modules/@payloadcms/next/dist/layouts/Root/index.js",
+      "exportedName": "$$RSC_SERVER_ACTION_0"
+    }
+  },
+  "edge": {},
+  "encryptionKey": "j0kFtEtwCpIi+IqQ/iZPWbXSQqLmZXbA7zXlQBOLDu8="
+}
