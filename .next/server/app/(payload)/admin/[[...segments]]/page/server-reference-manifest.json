@@ -1,6 +1,6 @@
 {
   "node": {
-    "403e2a8ca8fb077ebc0758c93cca0f31d6fb5f5350": {
+    "4005394e483418e0ec018903da567ebc47f0980492": {
       "workers": {
         "app/(payload)/admin/[[...segments]]/page": {
           "moduleId": 273652,
@@ -11,7 +11,7 @@
       "exportedName": "$$RSC_SERVER_ACTION_0",
       "filename": "src/app/(payload)/layout.tsx"
     },
-    "6001af19d4e40d9cb092d847771d8ff7035282a062": {
+    "604b651afc5723806e3db3699712526cf04f62f518": {
       "workers": {
         "app/(payload)/admin/[[...segments]]/page": {
           "moduleId": 273652,
