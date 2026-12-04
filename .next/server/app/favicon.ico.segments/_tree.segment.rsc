@@ -1,2 +1,0 @@
-:HL["/_next/static/chunks/1ykhl7kfczb1o.css","style"]
-0:{"tree":{"name":"","param":null,"prefetchHints":5136,"slots":{"children":{"name":"(frontend)","param":null,"prefetchHints":5136,"slots":{"children":{"name":"locale","param":{"type":"d","key":"favicon.ico","siblings":["admin","api","form-requests","my-route","styles"]},"prefetchHints":5136,"slots":{"children":{"name":"(home)","param":null,"prefetchHints":5120,"slots":{"children":{"name":"__PAGE__","param":null,"prefetchHints":5120,"slots":null}}}}}}}}},"staleTime":300,"buildId":"PzwFva0jK_UyaGy_OpC3x"}

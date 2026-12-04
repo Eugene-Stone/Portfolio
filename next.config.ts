@@ -7,27 +7,28 @@ const __filename = fileURLToPath(import.meta.url)
 const dirname = path.dirname(__filename)
 
 const nextConfig: NextConfig = {
-  // Allow the frontend to load dev chunks when opened from a phone on the LAN.
-  allowedDevOrigins: ['192.168.1.250'],
-  images: {
-    localPatterns: [
-      {
-        pathname: '/api/media/file/**',
-      },
-    ],
-  },
-  webpack: (webpackConfig) => {
-    webpackConfig.resolve.extensionAlias = {
-      '.cjs': ['.cts', '.cjs'],
-      '.js': ['.ts', '.tsx', '.js', '.jsx'],
-      '.mjs': ['.mts', '.mjs'],
-    }
+	serverExternalPackages: ['pino', 'pino-pretty'],
+	// Allow the frontend to load dev chunks when opened from a phone on the LAN.
+	allowedDevOrigins: ['192.168.1.250'],
+	images: {
+		localPatterns: [
+			{
+				pathname: '/api/media/file/**',
+			},
+		],
+	},
+	webpack: (webpackConfig) => {
+		webpackConfig.resolve.extensionAlias = {
+			'.cjs': ['.cts', '.cjs'],
+			'.js': ['.ts', '.tsx', '.js', '.jsx'],
+			'.mjs': ['.mts', '.mjs'],
+		}
 
-    return webpackConfig
-  },
-  turbopack: {
-    root: path.resolve(dirname),
-  },
+		return webpackConfig
+	},
+	turbopack: {
+		root: path.resolve(dirname),
+	},
 }
 
 export default withPayload(nextConfig, { devBundleServerPackages: false })

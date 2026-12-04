@@ -336,16 +336,9 @@ self.__SERVER_FILES_MANIFEST={
     "htmlLimitedBots": "[\\w-]+-Google|Google-[\\w-]+|Chrome-Lighthouse|Slurp|DuckDuckBot|baiduspider|yandex|sogou|bitlybot|tumblr|vkShare|quora link preview|redditbot|ia_archiver|Bingbot|BingPreview|applebot|facebookexternalhit|facebookcatalog|Twitterbot|LinkedInBot|Slackbot|Discordbot|WhatsApp|SkypeUriPreview|Yeti|googleweblight",
     "bundlePagesRouterDependencies": false,
     "configFileName": "next.config.ts",
-    "turbopack": {
-      "root": "/Users/yevhen/Learning/React/Portfolio"
-    },
-    "outputFileTracingExcludes": {
-      "**/*": [
-        "drizzle-kit",
-        "drizzle-kit/api"
-      ]
-    },
     "serverExternalPackages": [
+      "pino",
+      "pino-pretty",
       "graphql",
       "drizzle-kit",
       "drizzle-kit/api",
@@ -355,6 +348,15 @@ self.__SERVER_FILES_MANIFEST={
       "json-schema-to-typescript",
       "pino"
     ],
+    "turbopack": {
+      "root": "/Users/yevhen/Learning/React/Portfolio"
+    },
+    "outputFileTracingExcludes": {
+      "**/*": [
+        "drizzle-kit",
+        "drizzle-kit/api"
+      ]
+    },
     "repoRoot": "/Users/yevhen/Learning/React/Portfolio",
     "distDirRoot": ".next"
   },
