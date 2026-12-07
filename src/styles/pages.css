@@ -75,6 +75,13 @@
 	margin-top: 20px;
 }
 
+.project-cover img {
+	display: block;
+	width: 100%;
+	aspect-ratio: 16/10;
+	object-fit: cover;
+	object-position: center top;
+}
 .project-cover {
 	margin-top: 32px;
 	border-radius: var(--radius-xl);

@@ -4,6 +4,7 @@ import { imageObj } from '@/utils/imageNormalize'
 import Image from 'next/image'
 import Link from 'next/link'
 import type { CSSProperties } from 'react'
+import Picture from '../Picture'
 
 export default async function Hero({ locale, dict, data }: PropsSection<'hero'>) {
 	const { avatar, subTitle, title, description, buttons, stats, id_anchor } = data
@@ -19,16 +20,10 @@ export default async function Hero({ locale, dict, data }: PropsSection<'hero'>)
 					<p className="eyebrow reveal">
 						<span className="eyebrow__dot" /> {subTitle}
 					</p>
-					<h1
-						className="hero__title reveal"
-						style={{ '--reveal-delay': '80ms' } as CSSProperties}
-					>
+					<h1 className="hero__title reveal" style={{ '--reveal-delay': '80ms' } as CSSProperties}>
 						{formatHighlightedText(title)}
 					</h1>
-					<p
-						className="hero__lead reveal"
-						style={{ '--reveal-delay': '160ms' } as CSSProperties}
-					>
+					<p className="hero__lead reveal" style={{ '--reveal-delay': '160ms' } as CSSProperties}>
 						{description}
 					</p>
 
@@ -77,22 +72,24 @@ export default async function Hero({ locale, dict, data }: PropsSection<'hero'>)
 						</ul>
 					)}
 				</div>
-				<div
-					className="hero__visual reveal"
-					style={{ '--reveal-delay': '200ms' } as CSSProperties}
-				>
+				<div className="hero__visual reveal" style={{ '--reveal-delay': '200ms' } as CSSProperties}>
 					<div className="profile-card">
 						<div className="profile-card__glow" aria-hidden="true" />
 						<div className="profile-card__head">
 							{avatar ? (
-								<Image
+								<Picture
 									className="profile-card__avatar"
-									src={imageObj(avatar).url}
-									alt={dict.hero.profilePhotoAlt}
+									image={imageObj(avatar)}
+									sizes="
+										(min-width: 1200px) 80px,
+										(min-width: 992px) 80px,
+										(min-width: 768px) 80px,
+										80px
+									"
+									alt={dict.firstName + ' - ' + dict.hero.role}
 									width={80}
 									height={80}
 									priority
-									fetchPriority="high"
 								/>
 							) : (
 								<img

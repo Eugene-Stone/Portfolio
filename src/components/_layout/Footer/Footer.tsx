@@ -9,6 +9,7 @@ import { usePathname } from 'next/navigation'
 import Link from 'next/link'
 import { normalizeHref } from '@/utils/normalizeHref'
 import { getRelationItem, getRelationItems, RelationItem } from '@/utils/getRelation'
+import Picture from '@/components/Picture'
 
 type Props = {
 	generalData: GeneralDatum
@@ -31,7 +32,18 @@ export default function Footer({ generalData, locale, dict }: Props) {
 					<div className="footer__top">
 						<div className="footer__brand">
 							<a className="logo logo--footer" href={`/${locale}`}>
-								<Image src={logoObj.url} alt={logoObj.alt} width={150} height={38} />
+								<Picture
+									image={logoObj}
+									sizes="
+										(min-width: 1200px) 150px,
+										(min-width: 992px) 150px,
+										(min-width: 768px) 150px,
+										150px
+									"
+									alt={generalData?.meta?.title || logoObj.alt}
+									width={150}
+									height={38}
+								/>
 							</a>
 							{description && <p className="footer__desc">{description}</p>}
 						</div>

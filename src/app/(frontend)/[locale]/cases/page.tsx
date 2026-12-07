@@ -10,6 +10,7 @@ import { Metadata } from 'next'
 import Image from 'next/image'
 import Link from 'next/link'
 import type { CSSProperties } from 'react'
+import Picture from '@/components/Picture'
 
 // Страница с проверкой сессии должна быть динамической
 export const dynamic = 'force-static' // 'force-dynamic' || 'force-static';
@@ -98,12 +99,17 @@ export default async function Page({ params }: PageProps) {
 										}
 									>
 										<Link className="project-card__media" href={caseUrl} target={target}>
-											<Image
-												src={image.url}
+											<Picture
+												image={image}
+												sizes="
+													(min-width: 1200px) 382px,
+													(min-width: 992px) 33vw,
+													(min-width: 768px) 50vw,
+													100vw
+												"
 												alt={caseItem.title}
 												width={382}
 												height={287}
-												loading="lazy"
 											/>
 											{category?.title && (
 												<span className="project-card__badge">{category.title}</span>

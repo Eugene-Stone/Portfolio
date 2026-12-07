@@ -8,6 +8,7 @@ import Link from 'next/link'
 import { useEffect, useRef, useState } from 'react'
 import { usePathname } from 'next/navigation'
 import HeaderMenu from './HeaderMenu'
+import Picture from '@/components/Picture'
 
 type Props = {
 	generalData: GeneralDatum
@@ -52,13 +53,18 @@ export default function Header({ generalData, locale, dict }: Props) {
 			<div ref={progressRef} className="scroll-progress" data-scroll-progress />
 			<div className="container header__inner">
 				<a className="logo" href={`/${locale}`}>
-					<Image
-						src={logoObj.url}
-						alt={logoObj.alt}
+					<Picture
+						image={logoObj}
+						sizes="
+							(min-width: 1200px) 150px,
+							(min-width: 992px) 150px,
+							(min-width: 768px) 150px,
+							150px
+						"
+						alt={generalData?.meta?.title || logoObj.alt}
 						width={150}
 						height={38}
 						priority
-						fetchPriority="high"
 					/>
 				</a>
 

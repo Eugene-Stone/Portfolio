@@ -6,6 +6,7 @@ import Link from 'next/link'
 import type { CSSProperties } from 'react'
 import { Case, CasesCategory } from '@/payload-types'
 import { getRelationItem, getRelationItems } from '@/utils/getRelation'
+import Picture from '../Picture'
 
 export default async function Cases({ locale, dict, data }: PropsSection<'cases'>) {
 	const { subTitle, title, allCasesUrl, id_anchor, bestCases } = data
@@ -49,8 +50,14 @@ export default async function Cases({ locale, dict, data }: PropsSection<'cases'
 							return (
 								<article key={i} className="project-card reveal">
 									<Link className="project-card__media" href={caseUrl} target={target}>
-										<Image
-											src={imageObj(caseItem.image).url}
+										<Picture
+											image={imageObj(caseItem.image)}
+											sizes="
+												(min-width: 1200px) 382px,
+												(min-width: 992px) 33vw,
+												(min-width: 768px) 50vw,
+												100vw
+											"
 											alt={caseItem.title}
 											width={382}
 											height={287}

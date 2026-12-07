@@ -4,6 +4,7 @@ import { imageObj } from '@/utils/imageNormalize'
 import Image from 'next/image'
 import Link from 'next/link'
 import type { CSSProperties } from 'react'
+import Picture from '../Picture'
 
 export default async function Services({ locale, dict, data }: PropsSection<'services'>) {
 	const { subTitle, title, description, servicesCards, id_anchor } = data
@@ -18,10 +19,7 @@ export default async function Services({ locale, dict, data }: PropsSection<'ser
 					>
 						{title}
 					</h2>
-					<p
-						className="section-sub reveal"
-						style={{ '--reveal-delay': '120ms' } as CSSProperties}
-					>
+					<p className="section-sub reveal" style={{ '--reveal-delay': '120ms' } as CSSProperties}>
 						{description}
 					</p>
 				</div>
@@ -33,11 +31,17 @@ export default async function Services({ locale, dict, data }: PropsSection<'ser
 								<article key={i} className="service-card reveal">
 									{card.image && (
 										<span className="service-card__icon">
-											<Image
-												src={imageObj(card.image).url}
+											<Picture
+												image={imageObj(card.image)}
+												sizes="
+													(min-width: 1200px) 48px,
+													(min-width: 992px) 48px,
+													(min-width: 768px) 48px,
+													48px
+												"
 												alt={imageObj(card.image).alt}
-												width="48"
-												height="48"
+												width={48}
+												height={48}
 											/>
 										</span>
 									)}

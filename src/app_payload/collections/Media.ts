@@ -79,5 +79,21 @@ export const Media: CollectionConfig = {
 		],
 		afterChange: [revalidateFrontend],
 		afterDelete: [revalidateFrontend],
+
+		// если размер не был создан, соответствующий ключ исчезнет из sizes.
+		afterRead: [
+			({ doc }) => {
+				if (doc.sizes) {
+					doc.sizes = Object.fromEntries(
+						Object.entries(doc.sizes).filter(
+							([, size]) =>
+								size && typeof size === 'object' && 'url' in size && typeof size.url === 'string',
+						),
+					)
+				}
+
+				return doc
+			},
+		],
 	},
 }

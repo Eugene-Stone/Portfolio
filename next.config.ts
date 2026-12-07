@@ -11,6 +11,7 @@ const nextConfig: NextConfig = {
 	// Allow the frontend to load dev chunks when opened from a phone on the LAN.
 	allowedDevOrigins: ['192.168.1.250'],
 	images: {
+		unoptimized: true,
 		localPatterns: [
 			{
 				pathname: '/api/media/file/**',

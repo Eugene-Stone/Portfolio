@@ -292,6 +292,9 @@
 
 .profile-card__avatar {
 	border-radius: 50%;
+	img {
+		border-radius: 50%;
+	}
 }
 
 .profile-card__name {

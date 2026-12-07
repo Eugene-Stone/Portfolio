@@ -4,6 +4,7 @@ import { imageObj } from '@/utils/imageNormalize'
 import Image from 'next/image'
 import Link from 'next/link'
 import type { CSSProperties } from 'react'
+import Picture from '../Picture'
 
 export default async function About({ locale, dict, data }: PropsSection<'about'>) {
 	const { aboutBadge, image, subTitle, title, description, paragraph, list, buttons, id_anchor } =
@@ -14,7 +15,18 @@ export default async function About({ locale, dict, data }: PropsSection<'about'
 				<div className="about">
 					<div className="about__media reveal">
 						{image && (
-							<Image src={imageObj(image).url} alt={imageObj(image).alt} width={640} height={640} />
+							<Picture
+								image={imageObj(image)}
+								sizes="
+									(min-width: 1200px) 513px,
+									(min-width: 992px) 435px,
+									(min-width: 768px) 100vw,
+									100vw
+								"
+								alt={title}
+								width={640}
+								height={640}
+							/>
 						)}
 
 						{aboutBadge && (
@@ -36,10 +48,7 @@ export default async function About({ locale, dict, data }: PropsSection<'about'
 							{description}
 						</p>
 						{paragraph && (
-							<p
-								className="reveal"
-								style={{ '--reveal-delay': '160ms' } as CSSProperties}
-							>
+							<p className="reveal" style={{ '--reveal-delay': '160ms' } as CSSProperties}>
 								{paragraph}
 							</p>
 						)}

@@ -21,6 +21,7 @@ const placeholderMedia: NormalizedMedia = {
 export function imageObj(image: ImageInput): NormalizedMedia {
 	if (typeof image === 'object' && image !== null && image.url) {
 		return {
+			...image,
 			url: image.url,
 			width: image.width || 100,
 			height: image.height || 100,

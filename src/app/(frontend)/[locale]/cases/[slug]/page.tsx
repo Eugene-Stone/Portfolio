@@ -1,4 +1,5 @@
 import { createMetadata, getAllPageSlugs, getPageData } from '@/api/api-server'
+import Picture from '@/components/Picture'
 import { SITE_TITLE } from '@/CONSTANTS'
 import { getDictionary } from '@/i18n/config'
 import { MetaProps, PageProps } from '@/TYPES'
@@ -99,13 +100,18 @@ export default async function Case({ params }: PageProps) {
 							className="project-cover reveal"
 							style={{ '--reveal-delay': '180ms' } as CSSProperties}
 						>
-							<Image
-								src={imageObj(image).url}
-								alt={imageObj(image).alt}
+							<Picture
+								image={imageObj(image)}
+								sizes="
+									(min-width: 1200px) 1200px,
+									(min-width: 992px) 100vw,
+									(min-width: 768px) 100vw,
+									100vw
+								"
+								alt={title}
 								width={1200}
-								height={675}
+								height={750}
 								priority
-								fetchPriority="high"
 							/>
 						</div>
 
