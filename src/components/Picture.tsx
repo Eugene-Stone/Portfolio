@@ -26,7 +26,8 @@ export default function Picture({
 	onClick,
 	onMouseEnter,
 }: Props) {
-	const { srcSetString } = imageSrcSet(image)
+	const { srcSetArray, srcSetString } = imageSrcSet(image)
+	const isWebp = srcSetArray.length > 0 && srcSetArray.every(({ mimeType }) => mimeType === 'image/webp')
 
 	// sizes="
 	// 	(min-width: 1200px) 550px,
@@ -37,7 +38,9 @@ export default function Picture({
 
 	return (
 		<picture className={className} onClick={onClick} onMouseEnter={onMouseEnter}>
-			{srcSetString && sizes && <source srcSet={srcSetString} sizes={sizes} />}
+			{srcSetString && sizes && (
+				<source srcSet={srcSetString} sizes={sizes} type={isWebp ? 'image/webp' : undefined} />
+			)}
 
 			{priority ? (
 				<Image

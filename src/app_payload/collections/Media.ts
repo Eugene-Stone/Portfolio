@@ -1,6 +1,12 @@
 import type { CollectionConfig } from 'payload'
 import { revalidateFrontend } from '../utils/revalidateFrontend'
 
+// Все изображения коллекции хранятся в WebP (оригинал и каждый размер).
+const webp = (quality: number) => ({
+	format: 'webp' as const,
+	options: { quality, alphaQuality: 100 },
+})
+
 function formatFilenameToAlt(filename: string): string {
 	// Убираем расширение файла и приводим дефисы/подчёркивания к пробелам
 	const withoutExtension = filename.replace(/\.[^/.]+$/, '')
@@ -26,6 +32,8 @@ export const Media: CollectionConfig = {
 	],
 	// upload: true,
 	upload: {
+		// Оригинал сохраняется в исходном формате (JPEG/PNG) как fallback для image.url.
+		// Все производные размеры конвертируются в WebP — см. formatOptions ниже.
 		imageSizes: [
 			// {
 			// 	name: 'tiny',
@@ -34,26 +42,32 @@ export const Media: CollectionConfig = {
 			{
 				name: 'thumbnail',
 				width: 320,
+				formatOptions: webp(80),
 			},
 			{
 				name: 'xsmall',
 				width: 420,
+				formatOptions: webp(80),
 			},
 			{
 				name: 'small',
 				width: 700,
+				formatOptions: webp(82),
 			},
 			{
 				name: 'medium',
 				width: 1000,
+				formatOptions: webp(82),
 			},
 			{
 				name: 'large',
 				width: 1400,
+				formatOptions: webp(82),
 			},
 			{
 				name: 'xlarge',
 				width: 1920,
+				formatOptions: webp(82),
 			},
 		],
 	},
