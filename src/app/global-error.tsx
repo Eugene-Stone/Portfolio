@@ -5,7 +5,7 @@ import Link from 'next/link'
 
 import { SITE_TITLE } from '@/CONSTANTS'
 import { clientDictionaries, useLocaleFromLocation } from '@/i18n/client'
-import { locales } from '@/i18n/config'
+import { htmlLang, locales } from '@/i18n/config'
 
 // global-error заменяет root layout, поэтому глобальные стили нужно подключать здесь.
 import '@/styles/base.css'
@@ -29,7 +29,7 @@ export default function GlobalError({ error, retry }: Props) {
 	}, [error])
 
 	return (
-		<html lang={locale}>
+		<html lang={htmlLang[locale]}>
 			<head>
 				<title>{SITE_TITLE}</title>
 			</head>

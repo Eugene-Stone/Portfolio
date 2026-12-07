@@ -1,19 +1,26 @@
 // Locales
 export type Locale = (typeof locales)[number]
 
-export const locales = ['uk', 'en'] as const
-export const defaultLocale: Locale = 'uk'
+export const locales = ['ua', 'en'] as const
+export const defaultLocale: Locale = 'ua'
 
 export const ogLocale = {
-	uk: 'uk_UA',
+	ua: 'uk_UA',
 	en: 'en_US',
+}
+
+// ISO-код языка для атрибута lang и hreflang. В URL и CMS используется 'ua',
+// но валидный код украинского языка по ISO 639-1 — 'uk'.
+export const htmlLang: Record<Locale, string> = {
+	ua: 'uk',
+	en: 'en',
 }
 
 // Dictionaries
 export type Dictionary = Awaited<ReturnType<typeof getDictionary>>
 
 const dictionaries = {
-	uk: () => import('./dictionaries/uk.json').then((m) => m.default),
+	ua: () => import('./dictionaries/ua.json').then((m) => m.default),
 	en: () => import('./dictionaries/en.json').then((m) => m.default),
 }
 

@@ -62,7 +62,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27666,
+      "htmlSize": 28558,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -91,7 +91,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27727,
+      "htmlSize": 28760,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -120,7 +120,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27958,
+      "htmlSize": 28744,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -149,7 +149,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27743,
+      "htmlSize": 28708,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -178,7 +178,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27609,
+      "htmlSize": 28503,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -207,7 +207,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28409,
+      "htmlSize": 29161,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -236,7 +236,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27658,
+      "htmlSize": 28638,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -265,7 +265,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27816,
+      "htmlSize": 28868,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -294,7 +294,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27863,
+      "htmlSize": 28874,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -323,7 +323,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27969,
+      "htmlSize": 28907,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -352,7 +352,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28560,
+      "htmlSize": 29379,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -381,7 +381,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28059,
+      "htmlSize": 28853,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -410,7 +410,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27730,
+      "htmlSize": 28624,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -439,7 +439,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27813,
+      "htmlSize": 28786,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -468,7 +468,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27567,
+      "htmlSize": 28749,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -497,7 +497,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27549,
+      "htmlSize": 28583,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -526,7 +526,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27786,
+      "htmlSize": 28655,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -555,7 +555,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27703,
+      "htmlSize": 28641,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -584,7 +584,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27743,
+      "htmlSize": 28598,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -613,7 +613,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27846,
+      "htmlSize": 28766,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -642,7 +642,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27661,
+      "htmlSize": 28631,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -671,7 +671,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27743,
+      "htmlSize": 28662,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -700,7 +700,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27912,
+      "htmlSize": 28715,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -729,7 +729,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28153,
+      "htmlSize": 29070,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -758,7 +758,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27621,
+      "htmlSize": 28614,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -787,7 +787,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27601,
+      "htmlSize": 28489,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -816,7 +816,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28566,
+      "htmlSize": 29369,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -845,7 +845,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27680,
+      "htmlSize": 28674,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -874,7 +874,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27799,
+      "htmlSize": 28830,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -903,7 +903,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27736,
+      "htmlSize": 28632,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -932,7 +932,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27755,
+      "htmlSize": 28660,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -961,7 +961,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28032,
+      "htmlSize": 28884,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -990,7 +990,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27663,
+      "htmlSize": 28540,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1019,7 +1019,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27769,
+      "htmlSize": 28706,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1048,7 +1048,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27812,
+      "htmlSize": 28773,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1077,7 +1077,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27710,
+      "htmlSize": 28557,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1106,7 +1106,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27703,
+      "htmlSize": 28678,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1135,7 +1135,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 27797,
+      "htmlSize": 28581,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1164,7 +1164,7 @@
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 31922,
+      "htmlSize": 31795,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1189,11 +1189,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/activebox": {
+    "/ua/cases/activebox": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28861,
+      "htmlSize": 29728,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1208,7 +1208,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/activebox.rsc",
+      "dataRoute": "/ua/cases/activebox.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1218,11 +1218,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/afg": {
+    "/ua/cases/afg": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28922,
+      "htmlSize": 29930,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1237,7 +1237,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/afg.rsc",
+      "dataRoute": "/ua/cases/afg.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1247,11 +1247,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/astragrid": {
+    "/ua/cases/astragrid": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 29094,
+      "htmlSize": 29898,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1266,7 +1266,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/astragrid.rsc",
+      "dataRoute": "/ua/cases/astragrid.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1276,11 +1276,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/avtoservis": {
+    "/ua/cases/avtoservis": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28956,
+      "htmlSize": 29914,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1295,7 +1295,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/avtoservis.rsc",
+      "dataRoute": "/ua/cases/avtoservis.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1305,11 +1305,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/axit": {
+    "/ua/cases/axit": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28676,
+      "htmlSize": 29673,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1324,7 +1324,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/axit.rsc",
+      "dataRoute": "/ua/cases/axit.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1334,11 +1334,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/bait": {
+    "/ua/cases/bait": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 29588,
+      "htmlSize": 30401,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1353,7 +1353,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/bait.rsc",
+      "dataRoute": "/ua/cases/bait.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1363,11 +1363,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/business": {
+    "/ua/cases/business": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28861,
+      "htmlSize": 29867,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1382,7 +1382,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/business.rsc",
+      "dataRoute": "/ua/cases/business.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1392,11 +1392,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/comedy-central": {
+    "/ua/cases/comedy-central": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 29127,
+      "htmlSize": 30111,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1411,7 +1411,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/comedy-central.rsc",
+      "dataRoute": "/ua/cases/comedy-central.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1421,11 +1421,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/crypto": {
+    "/ua/cases/crypto": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28999,
+      "htmlSize": 30041,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1440,7 +1440,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/crypto.rsc",
+      "dataRoute": "/ua/cases/crypto.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1450,11 +1450,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/cubox": {
+    "/ua/cases/cubox": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 29164,
+      "htmlSize": 30077,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1469,7 +1469,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/cubox.rsc",
+      "dataRoute": "/ua/cases/cubox.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1479,11 +1479,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/devicelab": {
+    "/ua/cases/devicelab": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 29739,
+      "htmlSize": 30533,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1498,7 +1498,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/devicelab.rsc",
+      "dataRoute": "/ua/cases/devicelab.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1508,11 +1508,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/digitalnest": {
+    "/ua/cases/digitalnest": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 29238,
+      "htmlSize": 30093,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1527,7 +1527,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/digitalnest.rsc",
+      "dataRoute": "/ua/cases/digitalnest.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1537,11 +1537,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/display": {
+    "/ua/cases/display": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28882,
+      "htmlSize": 29794,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1556,7 +1556,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/display.rsc",
+      "dataRoute": "/ua/cases/display.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1566,11 +1566,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/educational-site": {
+    "/ua/cases/educational-site": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28983,
+      "htmlSize": 30035,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1585,7 +1585,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/educational-site.rsc",
+      "dataRoute": "/ua/cases/educational-site.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1595,11 +1595,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/fox-auto": {
+    "/ua/cases/fox-auto": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28933,
+      "htmlSize": 29919,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1614,7 +1614,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/fox-auto.rsc",
+      "dataRoute": "/ua/cases/fox-auto.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1624,11 +1624,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/good-inc": {
+    "/ua/cases/good-inc": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28744,
+      "htmlSize": 29839,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1643,7 +1643,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/good-inc.rsc",
+      "dataRoute": "/ua/cases/good-inc.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1653,11 +1653,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/green-pharm": {
+    "/ua/cases/green-pharm": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28981,
+      "htmlSize": 29911,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1672,7 +1672,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/green-pharm.rsc",
+      "dataRoute": "/ua/cases/green-pharm.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1682,11 +1682,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/greenwich": {
+    "/ua/cases/greenwich": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28855,
+      "htmlSize": 29811,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1701,7 +1701,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/greenwich.rsc",
+      "dataRoute": "/ua/cases/greenwich.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1711,11 +1711,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/hope-center": {
+    "/ua/cases/hope-center": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28895,
+      "htmlSize": 29811,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1730,7 +1730,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/hope-center.rsc",
+      "dataRoute": "/ua/cases/hope-center.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1740,11 +1740,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/internet-magazin": {
+    "/ua/cases/internet-magazin": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 29000,
+      "htmlSize": 30067,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1759,7 +1759,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/internet-magazin.rsc",
+      "dataRoute": "/ua/cases/internet-magazin.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1769,11 +1769,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/irobot": {
+    "/ua/cases/irobot": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28856,
+      "htmlSize": 29844,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1788,7 +1788,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/irobot.rsc",
+      "dataRoute": "/ua/cases/irobot.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1798,11 +1798,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/kiev-guides": {
+    "/ua/cases/kiev-guides": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28938,
+      "htmlSize": 29875,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1817,7 +1817,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/kiev-guides.rsc",
+      "dataRoute": "/ua/cases/kiev-guides.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1827,11 +1827,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/kinomemory": {
+    "/ua/cases/kinomemory": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 29104,
+      "htmlSize": 29955,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1846,7 +1846,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/kinomemory.rsc",
+      "dataRoute": "/ua/cases/kinomemory.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1856,11 +1856,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/mebel-sale": {
+    "/ua/cases/mebel-sale": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 29347,
+      "htmlSize": 30367,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1875,7 +1875,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/mebel-sale.rsc",
+      "dataRoute": "/ua/cases/mebel-sale.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1885,11 +1885,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/movie-store": {
+    "/ua/cases/movie-store": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28944,
+      "htmlSize": 29784,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1904,7 +1904,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/movie-store.rsc",
+      "dataRoute": "/ua/cases/movie-store.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1914,11 +1914,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/naturetour": {
+    "/ua/cases/naturetour": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28924,
+      "htmlSize": 29702,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1933,7 +1933,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/naturetour.rsc",
+      "dataRoute": "/ua/cases/naturetour.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1943,11 +1943,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/nordwood": {
+    "/ua/cases/nordwood": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 29745,
+      "htmlSize": 30523,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1962,7 +1962,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/nordwood.rsc",
+      "dataRoute": "/ua/cases/nordwood.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -1972,11 +1972,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/online-store": {
+    "/ua/cases/online-store": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28909,
+      "htmlSize": 29912,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -1991,7 +1991,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/online-store.rsc",
+      "dataRoute": "/ua/cases/online-store.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2001,11 +2001,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/people-in-white": {
+    "/ua/cases/people-in-white": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28951,
+      "htmlSize": 30086,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2020,7 +2020,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/people-in-white.rsc",
+      "dataRoute": "/ua/cases/people-in-white.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2030,11 +2030,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/progress": {
+    "/ua/cases/progress": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28944,
+      "htmlSize": 29845,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2049,7 +2049,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/progress.rsc",
+      "dataRoute": "/ua/cases/progress.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2059,11 +2059,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/qrcode": {
+    "/ua/cases/qrcode": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28932,
+      "htmlSize": 29810,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2078,7 +2078,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/qrcode.rsc",
+      "dataRoute": "/ua/cases/qrcode.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2088,11 +2088,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/raised": {
+    "/ua/cases/raised": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 29184,
+      "htmlSize": 30097,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2107,7 +2107,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/raised.rsc",
+      "dataRoute": "/ua/cases/raised.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2117,11 +2117,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/shophia": {
+    "/ua/cases/shophia": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28858,
+      "htmlSize": 29796,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2136,7 +2136,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/shophia.rsc",
+      "dataRoute": "/ua/cases/shophia.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2146,11 +2146,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/snowboarding": {
+    "/ua/cases/snowboarding": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28964,
+      "htmlSize": 29919,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2165,7 +2165,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/snowboarding.rsc",
+      "dataRoute": "/ua/cases/snowboarding.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2175,11 +2175,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/stream-video": {
+    "/ua/cases/stream-video": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28964,
+      "htmlSize": 29913,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2194,7 +2194,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/stream-video.rsc",
+      "dataRoute": "/ua/cases/stream-video.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2204,11 +2204,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/studio": {
+    "/ua/cases/studio": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28862,
+      "htmlSize": 29770,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2223,7 +2223,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/studio.rsc",
+      "dataRoute": "/ua/cases/studio.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2233,11 +2233,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/voyage": {
+    "/ua/cases/voyage": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28941,
+      "htmlSize": 29848,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2252,7 +2252,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/voyage.rsc",
+      "dataRoute": "/ua/cases/voyage.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2262,11 +2262,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/cases/xfirecart": {
+    "/ua/cases/xfirecart": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 28976,
+      "htmlSize": 29821,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2281,7 +2281,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/cases/[slug]",
-      "dataRoute": "/uk/cases/xfirecart.rsc",
+      "dataRoute": "/ua/cases/xfirecart.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2291,11 +2291,11 @@
         "x-next-revalidate-tag-token"
       ]
     },
-    "/uk/contacts": {
+    "/ua/contacts": {
       "routeType": "page",
       "response": "complete",
       "compute": "static",
-      "htmlSize": 33403,
+      "htmlSize": 33337,
       "experimentalBypassFor": [
         {
           "type": "header",
@@ -2310,7 +2310,7 @@
       "initialRevalidateSeconds": 3600,
       "initialExpireSeconds": 31536000,
       "srcRoute": "/[locale]/[slug]",
-      "dataRoute": "/uk/contacts.rsc",
+      "dataRoute": "/ua/contacts.rsc",
       "allowHeader": [
         "host",
         "x-matched-path",
@@ -2449,8 +2449,8 @@
   },
   "notFoundRoutes": [],
   "preview": {
-    "previewModeId": "a97dee6ac549c65ee66be2c4a8c8fe09",
-    "previewModeSigningKey": "6882b6d8f8c45cad20a4ab7d79caa2c8eeea36765447cf9702a77f4d2f5feaf2",
-    "previewModeEncryptionKey": "d68ffe1961ff2c5edcf1a0dce66ca32ffb479a2ae9b5978538d0849f72997e46"
+    "previewModeId": "df4c222b2f09d4e41ceca4c283f4a4b7",
+    "previewModeSigningKey": "7dc208709850a68de23d4019161c0f6f3637f74b3134d36a19eee8f3c9988f60",
+    "previewModeEncryptionKey": "f10600f21eba90e52988875b729e43b8e0d7ade407c3cb500d7fe7fc6af79cd2"
   }
 }

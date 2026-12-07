@@ -2,7 +2,7 @@ import config from '@payload-config'
 import { getPayload } from 'payload'
 
 import { BACKEND_URL, FRONTEND_URL } from '@/CONSTANTS'
-import { defaultLocale, Locale, locales, ogLocale } from '@/i18n/config'
+import { defaultLocale, htmlLang, Locale, locales, ogLocale } from '@/i18n/config'
 import type { GeneralDatum, Page, Case } from '@/payload-types'
 import { Metadata } from 'next'
 import { SeoData } from '@/TYPES'
@@ -51,8 +51,9 @@ export function createMetadata(
 	const baseUrl = FRONTEND_URL.replace(/\/$/, '')
 	const cleanPath = pathname ? (pathname.startsWith('/') ? pathname : `/${pathname}`) : ''
 
+	// Ключ hreflang — ISO-код языка (uk/en), URL — с кодом локали (ua/en).
 	const languages = Object.fromEntries(
-		locales.map((loc) => [loc, `${baseUrl}/${loc}${cleanPath}`]),
+		locales.map((loc) => [htmlLang[loc], `${baseUrl}/${loc}${cleanPath}`]),
 	) as Record<string, string>
 
 	return {

@@ -9,7 +9,7 @@ import Footer from '@/components/_layout/Footer/Footer'
 import RevealObserver from '@/components/_layout/RevealObserver'
 
 import { MetaProps } from '@/TYPES'
-import { Locale, getDictionary } from '@/i18n/config'
+import { Locale, getDictionary, htmlLang } from '@/i18n/config'
 
 import '@/styles/base.css'
 import '@/styles/components.css'
@@ -42,7 +42,7 @@ export default async function RootLayout({ children, params }: RootProps) {
 	const dict = await getDictionary(locale as Locale)
 
 	return (
-		<html lang={locale}>
+		<html lang={htmlLang[locale as Locale] ?? locale}>
 			<body>
 				<RevealObserver />
 				<NextTopLoader

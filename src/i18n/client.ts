@@ -3,11 +3,11 @@
 import { useEffect, useState } from 'react'
 
 import en from './dictionaries/en.json'
-import uk from './dictionaries/uk.json'
+import ua from './dictionaries/ua.json'
 import { defaultLocale, locales, type Locale } from './config'
 
 // Синхронные словари для клиентских границ ошибок: их нельзя грузить через async getDictionary.
-export const clientDictionaries = { en, uk } as const
+export const clientDictionaries = { en, ua } as const
 
 export function getLocaleFromPathname(pathname: string | null | undefined): Locale {
 	const segment = pathname?.split('/').filter(Boolean)[0]

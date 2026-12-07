@@ -1,6 +1,6 @@
 'use client'
 
-import { Dictionary, Locale, locales } from '@/i18n/config'
+import { Dictionary, Locale, htmlLang, locales } from '@/i18n/config'
 import { GeneralDatum } from '@/payload-types'
 import { imageObj } from '@/utils/imageNormalize'
 import Image from 'next/image'
@@ -92,7 +92,7 @@ export default function Header({ generalData, locale, dict }: Props) {
 									key={language}
 									className="header__language-link"
 									href={href}
-									lang={language}
+									lang={htmlLang[language]}
 									aria-current={locale === language ? 'page' : undefined}
 								>
 									{language.toUpperCase()}

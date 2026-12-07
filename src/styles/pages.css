@@ -78,7 +78,7 @@
 .project-cover img {
 	display: block;
 	width: 100%;
-	aspect-ratio: 16/10;
+	/* aspect-ratio: 16/10; */
 	object-fit: cover;
 	object-position: center top;
 }
@@ -87,6 +87,19 @@
 	border-radius: var(--radius-xl);
 	overflow: hidden;
 	box-shadow: var(--shadow-lg);
+}
+
+.case-demo__link {
+	margin-top: 15px;
+}
+
+.case-demo__link a {
+	font-size: 120%;
+	font-weight: 600;
+	color: var(--brand);
+}
+.case-demo__link a:hover {
+	text-decoration: underline;
 }
 
 .project-content {

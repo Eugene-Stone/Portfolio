@@ -99,6 +99,11 @@ export default async function Page({ params }: PageProps) {
 										}
 									>
 										<Link className="project-card__media" href={caseUrl} target={target}>
+											{/* <Link
+											className="project-card__media"
+											href={`/${locale}/cases/${caseItem.slug}`}
+											target={target}
+										> */}
 											<Picture
 												image={image}
 												sizes="

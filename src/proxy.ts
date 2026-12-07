@@ -6,6 +6,21 @@ import { defaultLocale, Locale, locales } from '@/i18n/config'
 export function proxy(request: NextRequest) {
 	const { pathname } = request.nextUrl
 
+	// Совместимость со старыми ссылками: /uk → /ua (301, чтобы не терять SEO-вес).
+	if (pathname === '/uk' || pathname.startsWith('/uk/')) {
+		const url = request.nextUrl.clone()
+		url.pathname = `/ua${pathname.slice('/uk'.length)}`
+
+		const response = NextResponse.redirect(url, 301)
+		response.cookies.set('NEXT_LOCALE', 'ua', {
+			path: '/',
+			maxAge: 60 * 60 * 24 * 365,
+			sameSite: 'lax',
+		})
+
+		return response
+	}
+
 	// Извлекаем локаль из URL, если она там есть
 	const currentLocale = locales.find(
 		(locale) => pathname === `/${locale}` || pathname.startsWith(`/${locale}/`),

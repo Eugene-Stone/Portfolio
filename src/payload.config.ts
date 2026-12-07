@@ -103,10 +103,10 @@ export default buildConfig({
 			},
 			{
 				label: 'Українська',
-				code: 'uk',
+				code: 'ua',
 			},
 		],
-		defaultLocale: 'uk',
+		defaultLocale: 'ua',
 		fallback: true, // если перевод поля для текущей локали не заполнен, подставит defaultLocale
 	},
 

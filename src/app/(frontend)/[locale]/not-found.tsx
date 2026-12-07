@@ -13,7 +13,7 @@ export const revalidate = 600 // Пересборка каждые (600 sec = 10
 // иначе весь маршрут [locale]/[slug] перестаёт пре-рендериться (становится dynamic).
 
 export default async function NotFound() {
-	const [uk, en] = await Promise.all([getDictionary('uk'), getDictionary('en')])
+	const [ua, en] = await Promise.all([getDictionary('ua'), getDictionary('en')])
 
 	// const headers = await getHeaders()
 	// const payloadConfig = await config
@@ -23,16 +23,16 @@ export default async function NotFound() {
 	// const pages = await payload.find({
 	// 	collection: 'pages',
 	// 	depth: 2,
-	// 	locale: 'uk',
+	// 	locale: 'ua',
 	// 	draft: false,
 	// })
 
 	// const homePage = await payload.findGlobal({
 	// 	slug: 'homePage',
 	// 	depth: 2,
-	// 	locale: 'uk',
+	// 	locale: 'ua',
 	// 	draft: false,
 	// })
 
-	return <NotFoundContent messages={{ uk: uk.notFound, en: en.notFound }} />
+	return <NotFoundContent messages={{ ua: ua.notFound, en: en.notFound }} />
 }

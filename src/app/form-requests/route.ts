@@ -83,7 +83,7 @@ export async function POST(request: Request) {
 		const body = (await request.json()) as SubmissionBody
 		const formId = Number(body.formId)
 		const values = body.values
-		const locale = body.locale === 'en' ? 'en' : 'uk'
+		const locale = body.locale === 'en' ? 'en' : 'ua'
 
 		if (
 			!Number.isFinite(formId) ||

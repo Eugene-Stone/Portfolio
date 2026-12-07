@@ -100,7 +100,7 @@ export interface Config {
   db: {
     defaultIDType: number;
   };
-  fallbackLocale: ('false' | 'none' | 'null') | false | null | ('en' | 'uk') | ('en' | 'uk')[];
+  fallbackLocale: ('false' | 'none' | 'null') | false | null | ('en' | 'ua') | ('en' | 'ua')[];
   globals: {
     generalData: GeneralDatum;
     homePage: HomePage;
@@ -109,7 +109,7 @@ export interface Config {
     generalData: GeneralDataSelect<false> | GeneralDataSelect<true>;
     homePage: HomePageSelect<false> | HomePageSelect<true>;
   };
-  locale: 'en' | 'uk';
+  locale: 'en' | 'ua';
   widgets: {
     collections: CollectionsWidget;
   };

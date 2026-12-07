@@ -53,7 +53,7 @@ export default async function Case({ params }: PageProps) {
 	if (!dataPage) notFound()
 
 	const structuredData = dataPage.meta?.structuredData
-	const { title, description, image, typeProject, tags, textHtml } = dataPage
+	const { title, description, image, typeProject, tags, textHtml, link } = dataPage
 
 	const category = getRelationItem(typeProject)
 	const tagItems = getRelationItems(tags)
@@ -114,6 +114,12 @@ export default async function Case({ params }: PageProps) {
 								priority
 							/>
 						</div>
+
+						{link && (
+							<div className="case-demo__link">
+								<a href={link}>Watch the demo</a>
+							</div>
+						)}
 
 						<RichText className="project-content">{textHtml}</RichText>
 					</div>

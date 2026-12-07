@@ -162,7 +162,7 @@ export const Cases: CollectionConfig = {
 				const defaultLocale =
 					localization && typeof localization === 'object' && 'defaultLocale' in localization
 						? (localization as { defaultLocale?: string }).defaultLocale
-						: 'uk'
+						: 'ua'
 
 				const currentLocale = args.req.locale || defaultLocale
 
