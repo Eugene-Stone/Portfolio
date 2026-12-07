@@ -15,6 +15,7 @@ import { en } from '@payloadcms/translations/languages/en'
 import { ru } from '@payloadcms/translations/languages/ru'
 
 // Plugins
+import { nodemailerAdapter } from '@payloadcms/email-nodemailer'
 import { translator, openAIResolver } from '@payload-enchants/translator'
 import { geminiResolver, openRouterResolver } from './utils/translatorResolvers'
 
@@ -74,6 +75,20 @@ export default buildConfig({
 		FormRequests,
 	],
 	globals: [GeneralData, HomePage],
+
+	// Если нужно, чтобы Payload отправлял письма (например, сброс пароля в /admin, подтверждение email)
+	email: nodemailerAdapter({
+		defaultFromAddress: process.env.SMTP_FROM || 'no-reply@example.com',
+		defaultFromName: 'Portfolio',
+		transportOptions: {
+			host: process.env.SMTP_HOST,
+			port: Number(process.env.SMTP_PORT || 587),
+			auth: {
+				user: process.env.SMTP_USERNAME,
+				pass: process.env.SMTP_PASSWORD,
+			},
+		},
+	}),
 
 	// Конфигурация едитора с верхней панелью
 	editor: lexicalEditor({

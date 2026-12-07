@@ -277,3 +277,42 @@ export async function getAllPageSlugs(
 	// поэтому для каждой локали генерируем один и тот же набор slug'ов.
 	return locales.flatMap((locale) => slugs.map((slug) => ({ locale, slug })))
 }
+
+export type SitemapSlug = {
+	slug: string
+	updatedAt: string
+}
+
+// Функция для sitemap: возвращает slug'и и даты обновления опубликованных документов.
+export async function getSitemapSlugs(collection: 'pages' | 'cases'): Promise<SitemapSlug[]> {
+	const payloadConfig = await config
+	const payload = await getPayload({ config: payloadConfig })
+
+	const query = {
+		depth: 0,
+		draft: false,
+		limit: 0,
+		pagination: false,
+		where: { slug: { exists: true } },
+	}
+
+	const response =
+		collection === 'pages'
+			? await payload.find({
+					...query,
+					collection: 'pages',
+					select: { slug: true, updatedAt: true },
+				})
+			: await payload.find({
+					...query,
+					collection: 'cases',
+					select: { slug: true, updatedAt: true },
+				})
+
+	return response.docs
+		.filter((doc) => typeof doc.slug === 'string' && doc.slug.length > 0)
+		.map((doc) => ({
+			slug: doc.slug as string,
+			updatedAt: doc.updatedAt,
+		}))
+}

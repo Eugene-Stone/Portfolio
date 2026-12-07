@@ -1,0 +1,9 @@
+User-Agent: *
+Allow: /
+Disallow: /admin
+Disallow: /api
+Disallow: /form-requests
+Disallow: /my-route
+
+Host: https://eugene-stone.onrender.com
+Sitemap: https://eugene-stone.onrender.com/sitemap.xml
